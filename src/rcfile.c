@@ -1001,7 +1001,7 @@ void parse_one_include(char *file, syntaxtype *syntax)
 		lineno = extra->lineno;
 
 		if (!parse_syntax_commands(keyword, therest))
-			jot_error(N_("Command \"%s\" not understood"), keyword);
+			jot_error(N_("Command '%s' not understood"), keyword);
 
 		extra = extra->next;
 	}
@@ -1563,7 +1563,7 @@ void parse_rcfile(FILE *rcstream, bool just_syntax, bool intros_only)
 								strcmp(keyword, "include") == 0 ||
 								strcmp(keyword, "extendsyntax") == 0)) {
 			if (intros_only)
-				jot_error(N_("Command \"%s\" not allowed in included file"), keyword);
+				jot_error(N_("Command '%s' not allowed in included file"), keyword);
 			else
 				break;
 		} else if (intros_only && (strcmp(keyword, "color") == 0 ||
@@ -1592,7 +1592,7 @@ void parse_rcfile(FILE *rcstream, bool just_syntax, bool intros_only)
 		else if (strcmp(keyword, "unbind") == 0)
 			parse_binding(ptr, FALSE);
 		else if (intros_only)
-			jot_error(N_("Command \"%s\" not understood"), keyword);
+			jot_error(N_("Command '%s' not understood"), keyword);
 
 #ifdef ENABLE_COLOR
 		if (drop_open)
