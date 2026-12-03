@@ -326,17 +326,16 @@ char *do_lockfile(const char *filename, bool ask_the_user)
 }
 #endif /* !NANO_TINY */
 
-/* Perform a stat call on the given filename, allocating a stat struct
- * if necessary.  On success, *pstat points to the stat's result.  On
- * failure, *pstat is freed and made NULL. */
-void stat_with_alloc(const char *filename, struct stat **pstat)
+/* Stat the given filename, allocating a struct when needed.  On success,
+ * *info points to the result; on failure, *info is freed and made NULL. */
+void stat_with_alloc(const char *filename, struct stat **info)
 {
-	if (*pstat == NULL)
-		*pstat = nmalloc(sizeof(struct stat));
+	if (*info == NULL)
+		*info = nmalloc(sizeof(struct stat));
 
-	if (stat(filename, *pstat) < 0) {
-		free(*pstat);
-		*pstat = NULL;
+	if (stat(filename, *info) < 0) {
+		free(*info);
+		*info = NULL;
 	}
 }
 
