@@ -2277,31 +2277,30 @@ char *expand_leading_tilde(const char *path)
 	if (i == 1) {
 		get_homedir();
 		if (homedir)
-			home = copy_of(homedir);
+			home = homedir;
 		else
 			return copy_of(path);
 	} else {
 #ifdef HAVE_PWD_H
+		char *username = measured_copy(path + 1, i - 1);
 		const struct passwd *userdata;
-
-		home = measured_copy(path, i);
 
 		do {
 			userdata = getpwent();
-		} while (userdata && strcmp(userdata->pw_name, home + 1) != 0);
+		} while (userdata && strcmp(userdata->pw_name, username) != 0);
+
+		free(username);
 		endpwent();
 
 		if (userdata)
-			home = reuse_with_copy(home, userdata->pw_dir);
-#else
-		home = copy_of("");
+			home = userdata->pw_dir;
+		else
 #endif
+			return copy_of(path);
 	}
 
 	detilded = nmalloc(strlen(home) + strlen(path + i) + 1);
 	sprintf(detilded, "%s%s", home, path + i);
-
-	free(home);
 
 	return detilded;
 }
