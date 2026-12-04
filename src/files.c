@@ -2276,7 +2276,10 @@ char *expand_leading_tilde(const char *path)
 
 	if (i == 1) {
 		get_homedir();
-		home = copy_of(homedir);
+		if (homedir)
+			home = copy_of(homedir);
+		else
+			return copy_of(path);
 	} else {
 #ifdef HAVE_PWD_H
 		const struct passwd *userdata;
