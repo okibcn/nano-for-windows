@@ -212,9 +212,10 @@ bool have_statedir(void)
 			registername = concatenate(statedir, POSITION_HISTORY);
 			return TRUE;
 		}
+
+		free(statedir);
 	}
 
-	free(statedir);
 	xdgdatadir = getenv("XDG_DATA_HOME");
 
 	if (homedir == NULL && xdgdatadir == NULL)
