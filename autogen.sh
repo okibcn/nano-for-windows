@@ -24,7 +24,7 @@ modules="
 	strcase
 	strcasestr-simple
 	strnlen
-	sys_wait
+	sys_wait-h
 	vsnprintf-posix
 	wchar-h
 	wctype-h
