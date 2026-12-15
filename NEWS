@@ -1,3 +1,9 @@
+2026.12.17 - GNU nano 9.4 "Oncilla"
+• Modern bindings can be activated by putting 'set modernbindings'
+  near the start of your nanorc file (before any 'bind' command).
+• With 'set arrowcolor' the inverse-video `<` and `>` continuation
+  markers at the terminal's edge can be colored differently.
+
 2026.10.21 - GNU nano 9.3 "Damiana"
 • On the mini bar, an overlong filename gets properly clipped.
 • The keypad operator keys produce their inscribed characters.

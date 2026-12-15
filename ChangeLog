@@ -1,3 +1,106 @@
+Changes between v9.3 and v9.4:
+------------------------------
+
+Benno Schulenberg (94):
+      bindings: assign a different key to `newer` when ^N is not possible
+      bindings: let modern shortcuts replace the classic ones in the list
+      build: correct a symbol name that has been wrong for nine years
+      build: exclude multibuffer stuff from Linter in tiny version
+      build: raise the required version of gettext to 0.21, to avoid a warning
+      build: use the new name of a gnulib module, to silence a warning
+      build: when enabled, properly include Linter and friends in tiny version
+      bump version numbers and add a news item for the 9.4 release
+      docs: add a description of 'set modernbindings'
+      docs: add a detail to the description of --autoindent
+      docs: concisely describe 'set modernbindings' in the sample nanorc
+      docs: condense the descriptions of ten more options in the sample nanorc
+      docs: condense the descriptions of three options in the sample nanorc
+      docs: correct the description of 'set wordchars' in the sample nanorc
+      docs: describe the new option 'set arrowcolor'
+      docs: raise the required versions of gettext and autopoint
+      docs: say thanks to the Afrikaans translator
+      docs: trim explicit "modern" bindings from tail of sample nanorc
+      feedback: condense a linter message, so it fits on an 80-column terminal
+      feedback: in the hint, use a shortcut that is shown in the help lines
+      feedback: make an error message clearer, by echoing the precise command
+      feedback: show a hint for the first ^H at the head of the buffer
+      feedback: use single quotes around a command name, like elsewhere
+      feedback: use single quotes around a filename, like elsewhere
+      feedback: use single quotes around a filename, like in preceding strings
+      feedback: use single quotes around an option name
+      files: don't bother determining the absolute path when opening a file
+      files: expand a leading tilde only at the places where they can occur
+      files: when expanding a tilde, do not crash when there is no home folder
+      general: add a record element that stores the file's absolute path
+      general: include the mtime and inode check also in the tiny version
+      general: make use of the stored absolute path, where easily possible
+      gnulib: update to its current upstream state
+      help: give a concise and non-tautological description of --operatingdir
+      help: mention M-, and M-. for buffer switching, not Meta-< and Meta->
+      linter: compare absolute paths instead of inode numbers
+      linter: do not wipe the "No messages" feedback unnecessarily
+      linter: ensure the multidata is initialized upon opening another file
+      memory: prevent a small leak
+      options: accept 'set modernbindings' in a nanorc file
+      rcfile: allow colorizing the `<` and `>` markers with 'set arrowcolor'
+      rcfile: allow using 'unset modernbindings'
+      rcfile: complain when there is a bind command before 'set modernbindings'
+      rcfile: find each given option via binary search, not linear search
+      syntax: c: add a simple linter command
+      syntax: nanorc: colorize 'arrowcolor' and 'modernbindings' as valid
+      tweaks: add a 'const' marker, to avoid a warning
+      tweaks: add a few 'const' markers, to avoid a bunch of warnings
+      tweaks: adjust the whitespace after the previous change
+      tweaks: avoid needless calls of expand_leading_tilde()
+      tweaks: avoid using a variable for two purposes
+      tweaks: check for unlikely options later, for likely options earlier
+      tweaks: condense a comment while broadening it, and add another comment
+      tweaks: condense an assignment, to be similar to another elsewhere
+      tweaks: condense an if-else chain by moving the elses
+      tweaks: harmonize the single-line conditionals somewhat
+      tweaks: make a bunch of less common key bindings a little later
+      tweaks: make use of an existing auxiliary variable
+      tweaks: move and duplicate two key-binding calls, in preparation
+      tweaks: move a statement to where it needs to be
+      tweaks: move five rarely used shortcuts further down the list
+      tweaks: move making of specific old/modern bindings to separate functions
+      tweaks: move nine lesser used shortcuts further down the list
+      tweaks: move two blocks of cursor-movement shortcuts further up the list
+      tweaks: order the array of rcfile options strictly alphabetically
+      tweaks: remove a mistaken duplicate macro call
+      tweaks: remove a redundant #endif and #ifndef
+      tweaks: remove a redundant setting of `refresh_needed`
+      tweaks: rename a function, to make more sense
+      tweaks: rename a parameter (away from an abbrev), and condense a comment
+      tweaks: rename a variable, and condense a fragment of code
+      tweaks: rename a variable, away from a single letter
+      tweaks: rename a variable, to be more fitting, and add a comment
+      tweaks: rename a variable, to distinguish it more from a record element
+      tweaks: rename three variables, away from a single letter
+      tweaks: rename two parameters, away from abbreviations
+      tweaks: rename two parameters, to be simpler and more fitting
+      tweaks: rename two variables, to make more sense
+      tweaks: reshuffle a line, to elide an 'if', and improve a comment
+      tweaks: reshuffle eight key-binding calls, to group them better
+      tweaks: reshuffle four braces, to make all those 'else' branches the same
+      tweaks: reshuffle four conditional bindings, in preparation
+      tweaks: reshuffle six key-binding calls, in preparation
+      tweaks: reshuffle some record elements, grouping them better
+      tweaks: reshuffle the Speller help text, into a more logical order
+      tweaks: reshuffle three key-binding calls, to group them better
+      tweaks: reshuffle twelve key-binding calls, to group them better
+      tweaks: reshuffle two lines of code to a better place, eliding two ifs
+      tweaks: simplify an option description
+      tweaks: slightly rename a record element, eliding an underscore
+      tweaks: slightly reword the description of an option, for variety
+      tweaks: use 'flag' part of options array to encode interface element
+      tweaks: use memcpy() instead of strncpy(), as there are no NUL bytes
+      weeding: remove an overprotective check on invalid UTF-8 sequences
+
+Nikolai Kalabin (1):
+      display: show the </> markers in inverse video also when fully colorless
+
+
 Changes between v9.2 and v9.3:
 ------------------------------
 
