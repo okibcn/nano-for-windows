@@ -2,7 +2,7 @@
 # Generate configure & friends for GIT users.
 
 gnulib_url="git://git.sv.gnu.org/gnulib.git"
-gnulib_hash="d89ea630c1318a1a595aa3aff169586f4e626274"
+gnulib_hash="97f07f576bd18ea9f0d84617f184146d0fc3e835"
 
 modules="
 	canonicalize-lgpl
