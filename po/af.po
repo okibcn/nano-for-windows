@@ -1,0 +1,3155 @@
+# Afrikaans translation for GNU nano.
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the nano package.
+# Stéfan Driaan Turvey <stefanturvey1912@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nano 9.3-pre1\n"
+"Report-Msgid-Bugs-To: nano-devel@gnu.org\n"
+"POT-Creation-Date: 2026-12-17 08:26+0100\n"
+"PO-Revision-Date: 2026-11-28 11:20+0200\n"
+"Last-Translator: Stéfan Driaan Turvey <stefanturvey1912@gmail.com>\n"
+"Language-Team: Afrikaans <i18n@af.org.za>\n"
+"Language: af\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Language-Team-Website: https://translationproject.org/team/af.html\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. TRANSLATORS: Anything more than 7 cells gets clipped.
+#: src/browser.c:186 src/browser.c:193
+msgid "(dir)"
+msgstr "(gids)"
+
+#. TRANSLATORS: Anything more than 12 cells gets clipped.
+#: src/browser.c:190
+msgid "(parent dir)"
+msgstr "(oudergids)"
+
+#. TRANSLATORS: Anything more than 7 cells gets clipped.
+#. * If necessary, you can leave out the parentheses.
+#: src/browser.c:220
+msgid "(huge)"
+msgstr "(groot)"
+
+#: src/browser.c:269 src/browser.c:274 src/search.c:257
+msgid "Search Wrapped"
+msgstr "Soektog het omgeloop"
+
+#: src/browser.c:281 src/search.c:441
+msgid "This is the only occurrence"
+msgstr "Dit is die enigste voorkoms"
+
+#. TRANSLATORS: This is the main search prompt.
+#: src/browser.c:314 src/search.c:99
+msgid "Search"
+msgstr "Soek"
+
+#. TRANSLATORS: A modifier of the Search prompt.
+#: src/browser.c:316 src/search.c:103
+msgid " [Backwards]"
+msgstr " [Agteruit]"
+
+#: src/browser.c:322 src/browser.c:563 src/files.c:1098 src/files.c:1191
+#: src/files.c:2080 src/nano.c:321 src/search.c:113 src/search.c:292
+#: src/search.c:726 src/search.c:793 src/text.c:2641 src/text.c:2838
+#: src/winio.c:98
+msgid "Cancelled"
+msgstr "Gekanselleer"
+
+#: src/browser.c:349 src/search.c:376
+msgid "No current search pattern"
+msgstr "Geen huidige soekpatroon nie"
+
+#: src/browser.c:404
+#, c-format
+msgid "Cannot open directory: %s"
+msgstr "Kan nie gids oopmaak nie: %s"
+
+#: src/browser.c:444
+msgid "No entries"
+msgstr "Geen inskrywings nie"
+
+#. TRANSLATORS: This is a prompt.
+#: src/browser.c:562
+msgid "Go To Directory"
+msgstr "Gaan na gids"
+
+#. TRANSLATORS: This refers to the confining effect of
+#. * the option --operatingdir, not of --restricted.
+#: src/browser.c:579 src/browser.c:610
+#, c-format
+msgid "Can't go outside of %s"
+msgstr "Kan nie buite %s gaan nie"
+
+#: src/browser.c:601
+msgid "Can't move up a directory"
+msgstr "Kan nie na die ouergids gaan nie"
+
+#: src/browser.c:616 src/files.c:857 src/files.c:863 src/files.c:1747
+#: src/files.c:1759 src/history.c:265 src/history.c:293 src/history.c:400
+#: src/history.c:454 src/rcfile.c:970 src/rcfile.c:1751
+#, c-format
+msgid "Error reading %s: %s"
+msgstr "Fout met lees van %s: %s"
+
+#: src/browser.c:643 src/help.c:496
+msgid "Paste is ignored"
+msgstr "Plak word geïgnoreer"
+
+#: src/browser.c:691 src/files.c:359
+msgid "The working directory has disappeared"
+msgstr "Die werkgids het verdwyn"
+
+#: src/color.c:156
+#, c-format
+msgid "Unknown syntax name: %s"
+msgstr "Onbekende sintaksisnaam: %s"
+
+#: src/color.c:191
+#, c-format
+msgid "magic_load() failed: %s"
+msgstr "magic_load() het misluk: %s"
+
+#: src/color.c:195
+#, c-format
+msgid "magic_file(%s) failed: %s"
+msgstr "magic_file(%s) het misluk: %s"
+
+#: src/cut.c:155 src/help.c:574
+msgid "^F = Ctrl+F    M-F = Alt+F"
+msgstr "^F = Ctrl+F    M-F = Alt+F"
+
+#: src/cut.c:178 src/cut.c:242 src/cut.c:572
+msgid "Nothing was cut"
+msgstr "Niks is geknip nie"
+
+#: src/cut.c:622 src/cut.c:676
+msgid "Copied nothing"
+msgstr "Niks gekopieer nie"
+
+#: src/cut.c:741
+msgid "Cutbuffer is empty"
+msgstr "Knipbuffer is leeg"
+
+#: src/files.c:135
+#, c-format
+msgid "Error deleting lock file %s: %s"
+msgstr "Fout met skrap van sluitlêer %s: %s"
+
+#. TRANSLATORS: Keep the next seven messages at most 76 characters.
+#: src/files.c:163
+msgid "Couldn't determine my identity for lock file"
+msgstr "Kon nie my identiteit vir sluitlêer bepaal nie"
+
+#: src/files.c:168
+#, c-format
+msgid "Couldn't determine hostname: %s"
+msgstr "Kon nie gasheernaam bepaal nie: %s"
+
+#: src/files.c:184 src/files.c:226
+#, c-format
+msgid "Error writing lock file %s: %s"
+msgstr "Fout met skryf van sluitlêer %s: %s"
+
+#: src/files.c:252
+msgid "Someone else is also editing this file"
+msgstr "Iemand anders redigeer ook hierdie lêer"
+
+#: src/files.c:261
+#, c-format
+msgid "Error opening lock file %s: %s"
+msgstr "Fout met oopmaak van sluitlêer %s: %s"
+
+#: src/files.c:275
+#, c-format
+msgid "Bad lock file is ignored: %s"
+msgstr "Slegte sluitlêer word geïgnoreer: %s"
+
+#. TRANSLATORS: The second %s is the name of the user, the third that of the editor.
+#: src/files.c:296
+#, c-format
+msgid "File %s is being edited by %s (with %s, PID %s); open anyway?"
+msgstr "Lêer %s word geredigeer deur %s (met %s, PID %s); tog oopmaak?"
+
+#. TRANSLATORS: Keep the next ten messages at most 76 characters.
+#: src/files.c:363
+#, c-format
+msgid "Directory '%s' does not exist"
+msgstr "Gids '%s' bestaan nie"
+
+#: src/files.c:365
+#, c-format
+msgid "Path '%s': %s"
+msgstr "Pad '%s': %s"
+
+#: src/files.c:367
+#, c-format
+msgid "Path '%s' is not a directory"
+msgstr "Pad '%s' is nie 'n gids nie"
+
+#: src/files.c:369
+#, c-format
+msgid "Path '%s' is not accessible"
+msgstr "Pad '%s' is nie toeganklik nie"
+
+#: src/files.c:372
+#, c-format
+msgid "Directory '%s' is not writable"
+msgstr "Gids '%s' is nie skryfbaar nie"
+
+#: src/files.c:397
+#, c-format
+msgid "Can't read file from outside of %s"
+msgstr "Kan nie lêer van buite %s lees nie"
+
+#: src/files.c:405 src/rcfile.c:946
+#, c-format
+msgid "'%s' is a directory"
+msgstr "'%s' is 'n gids"
+
+#: src/files.c:409 src/rcfile.c:947
+#, c-format
+msgid "'%s' is a device file"
+msgstr "'%s' is 'n toestelleêr"
+
+#: src/files.c:414
+#, c-format
+msgid "'%s' is a FIFO"
+msgstr "'%s' is 'n FIFO"
+
+#: src/files.c:419
+#, c-format
+msgid "'%s' is meant to be read-only"
+msgstr "'%s' is bedoel om leesalleen te wees"
+
+#: src/files.c:422
+#, c-format
+msgid "'%s' is an invalid filename"
+msgstr "'%s' is 'n ongeldige lêernaam"
+
+#. TRANSLATORS: First %s is file name, second %s is file format.
+#: src/files.c:528
+#, c-format
+msgid "%s -- %zu line (%s)"
+msgid_plural "%s -- %zu lines (%s)"
+msgstr[0] "%s -- %zu reël (%s)"
+msgstr[1] "%s -- %zu reëls (%s)"
+
+#: src/files.c:530 src/files.c:535 src/global.c:1238 src/winio.c:2055
+msgid "New Buffer"
+msgstr "Nuwe buffer"
+
+#: src/files.c:530 src/winio.c:2202
+msgid "DOS"
+msgstr "DOS"
+
+#: src/files.c:533
+#, c-format
+msgid "%s -- %zu line"
+msgid_plural "%s -- %zu lines"
+msgstr[0] "%s -- %zu reël"
+msgstr[1] "%s -- %zu reëls"
+
+#: src/files.c:543
+msgid "No more open file buffers"
+msgstr "Geen verdere oop lêerbuffers nie"
+
+#: src/files.c:758 src/files.c:855 src/files.c:1797
+msgid "Interrupted"
+msgstr "Onderbreek"
+
+#: src/files.c:783
+#, c-format
+msgid "File '%s' is unwritable"
+msgstr "Lêer '%s' is onskryfbaar"
+
+#. TRANSLATORS: Keep the next two messages at most 78 characters.
+#: src/files.c:789
+#, c-format
+msgid "Read %zu line (converted from DOS format)"
+msgid_plural "Read %zu lines (converted from DOS format)"
+msgstr[0] "%zu reël gelees (omgeskakel van DOS-formaat)"
+msgstr[1] "%zu reëls gelees (omgeskakel van DOS-formaat)"
+
+#: src/files.c:793
+#, c-format
+msgid "Read %zu line"
+msgid_plural "Read %zu lines"
+msgstr[0] "%zu reël gelees"
+msgstr[1] "%zu reëls gelees"
+
+#: src/files.c:829
+msgid "New File"
+msgstr "Nuwe lêer"
+
+#: src/files.c:832
+#, c-format
+msgid "File '%s' not found"
+msgstr "Lêer '%s' nie gevind nie"
+
+#: src/files.c:839
+msgid "Reading from FIFO..."
+msgstr "Lees tans van FIFO..."
+
+#: src/files.c:867
+msgid "Reading..."
+msgstr "Lees tans..."
+
+#: src/files.c:972 src/text.c:2365 src/text.c:2649
+#, c-format
+msgid "Could not create pipe: %s"
+msgstr "Kon nie pyp skep nie: %s"
+
+#: src/files.c:1013 src/files.c:1057 src/text.c:2179 src/text.c:2445
+#: src/text.c:2684
+#, c-format
+msgid "Could not fork: %s"
+msgstr "Kon nie 'n nuwe proses skep nie: %s"
+
+#: src/files.c:1018
+msgid "Executing..."
+msgstr "Voer tans uit..."
+
+#. TRANSLATORS: This one goes with Undid/Redid messages.
+#: src/files.c:1038 src/files.c:1088
+msgid "filtering"
+msgstr "filtrering"
+
+#: src/files.c:1081
+#, c-format
+msgid "Failed to open pipe: %s"
+msgstr "Kon nie pyp oopmaak nie: %s"
+
+#: src/files.c:1099
+#, c-format
+msgid "Error: %s"
+msgstr "Fout: %s"
+
+#: src/files.c:1104
+msgid "Piping failed"
+msgstr "Pypwerk het misluk"
+
+#. TRANSLATORS: The next six messages are prompts.
+#: src/files.c:1153
+msgid "Command to execute in new buffer"
+msgstr "Opdrag om in nuwe buffer uit te voer"
+
+#: src/files.c:1156
+msgid "Command to execute"
+msgstr "Opdrag om uit te voer"
+
+#: src/files.c:1164
+#, c-format
+msgid "File to read unconverted into new buffer [from %s]"
+msgstr "Lêer om onomgeskakel in nuwe buffer te lees [vanaf %s]"
+
+#: src/files.c:1167
+#, c-format
+msgid "File to read into new buffer [from %s]"
+msgstr "Lêer om in nuwe buffer te lees [vanaf %s]"
+
+#: src/files.c:1172
+#, c-format
+msgid "File to insert unconverted [from %s]"
+msgstr "Lêer om onomgeskakel in te voeg [vanaf %s]"
+
+#: src/files.c:1175
+#, c-format
+msgid "File to insert [from %s]"
+msgstr "Lêer om in te voeg [vanaf %s]"
+
+#: src/files.c:1451
+#, c-format
+msgid "Invalid operating directory: %s\n"
+msgstr "Ongeldige bedryfsgids: %s\n"
+
+#: src/files.c:1494
+#, c-format
+msgid "Invalid backup directory: %s\n"
+msgstr "Ongeldige rugsteungids: %s\n"
+
+#: src/files.c:1545
+msgid "Making backup..."
+msgstr "Maak tans rugsteun..."
+
+#: src/files.c:1577
+msgid "Too many existing backup files"
+msgstr "Te veel bestaande rugsteunlêers"
+
+#: src/files.c:1625
+msgid "Cannot read original file"
+msgstr "Kan nie oorspronklike lêer lees nie"
+
+#: src/files.c:1659
+msgid "Cannot make regular backup"
+msgstr "Kan nie gewone rugsteun maak nie"
+
+#: src/files.c:1660
+msgid "Trying again in your home directory"
+msgstr "Probeer weer in jou tuisgids"
+
+#: src/files.c:1672
+msgid "Cannot make backup"
+msgstr "Kan nie rugsteun maak nie"
+
+#. TRANSLATORS: Try to keep this message at most 76 characters.
+#: src/files.c:1683
+msgid "Cannot make backup; continue and save actual file? "
+msgstr "Kan nie rugsteun maak nie; gaan voort en stoor die werklike lêer? "
+
+#. TRANSLATORS: The %s is the reason of failure.
+#: src/files.c:1688
+#, c-format
+msgid "Cannot make backup: %s"
+msgstr "Kan nie rugsteun maak nie: %s"
+
+#: src/files.c:1721
+#, c-format
+msgid "Can't write outside of %s"
+msgstr "Kan nie buite %s skryf nie"
+
+#: src/files.c:1740 src/files.c:1799 src/files.c:1810 src/files.c:1831
+#: src/files.c:1851 src/files.c:1874 src/files.c:1885 src/files.c:1892
+#: src/history.c:332 src/history.c:343 src/history.c:346 src/history.c:471
+#: src/history.c:485 src/history.c:499 src/history.c:505
+#, c-format
+msgid "Error writing %s: %s"
+msgstr "Fout met skryf van %s: %s"
+
+#: src/files.c:1763 src/text.c:2570 src/text.c:2984
+#, c-format
+msgid "Error writing temp file: %s"
+msgstr "Fout met skryf van tydelike lêer: %s"
+
+#: src/files.c:1770
+msgid "Writing to FIFO..."
+msgstr "Skryf tans na FIFO..."
+
+#: src/files.c:1817
+msgid "Writing..."
+msgstr "Skryf tans..."
+
+#: src/files.c:1870
+#, c-format
+msgid "Error reading temp file: %s"
+msgstr "Fout met lees van tydelike lêer: %s"
+
+#. TRANSLATORS: This warns for data loss when the disk is full.
+#: src/files.c:1899
+msgid "File on disk has been truncated!"
+msgstr "Lêer op skyf is afgekap!"
+
+#. TRANSLATORS: This is a suggestion to the user,
+#. * where "resume" means resuming from suspension.
+#. * Try to keep this at most 76 characters.
+#: src/files.c:1904
+msgid "Maybe ^T^Z, make room on disk, resume, then ^S^X"
+msgstr "Dalk ^T^Z, maak plek op skyf, hervat, dan ^S^X"
+
+#: src/files.c:1964
+#, c-format
+msgid "Wrote %zu line"
+msgid_plural "Wrote %zu lines"
+msgstr[0] "%zu reël geskryf"
+msgstr[1] "%zu reëls geskryf"
+
+#: src/files.c:2045
+msgid " [DOS Format]"
+msgstr " [DOS-formaat]"
+
+#: src/files.c:2046
+msgid " [Backup]"
+msgstr " [Rugsteun]"
+
+#. TRANSLATORS: The next six strings are prompts.
+#: src/files.c:2053
+msgid "Prepend Selection to File"
+msgstr "Plaas seleksie voor in lêer"
+
+#: src/files.c:2054
+msgid "Append Selection to File"
+msgstr "Voeg seleksie agter aan lêer"
+
+#: src/files.c:2055
+msgid "Write Selection to File"
+msgstr "Skryf seleksie na lêer"
+
+#. TRANSLATORS: Next three prompts are analogous to the above three.
+#: src/files.c:2058
+msgid "Prepend to File"
+msgstr "Plaas voor in lêer"
+
+#: src/files.c:2058
+msgid "Append to File"
+msgstr "Voeg agter aan lêer"
+
+#: src/files.c:2061
+msgid "Write to File"
+msgstr "Skryf na lêer"
+
+#. TRANSLATORS: Concisely say the screen is too small.
+#: src/files.c:2138 src/nano.c:1087 src/nano.c:1096
+msgid "Too tiny"
+msgstr "Te klein"
+
+#. TRANSLATORS: Restricted mode forbids overwriting.
+#: src/files.c:2167
+msgid "File exists -- cannot overwrite"
+msgstr "Lêer bestaan -- kan nie oorskryf nie"
+
+#: src/files.c:2176
+msgid "Save file under DIFFERENT NAME? "
+msgstr "Stoor lêer onder 'n ANDER NAAM? "
+
+#: src/files.c:2183
+#, c-format
+msgid "File '%s' exists; OVERWRITE? "
+msgstr "Lêer '%s' bestaan; OORSKRYF? "
+
+#: src/files.c:2205
+msgid "File on disk has changed"
+msgstr "Lêer op skyf het verander"
+
+#. TRANSLATORS: Try to keep this at most 76 characters.
+#: src/files.c:2208
+msgid "File was modified since you opened it; continue saving? "
+msgstr "Lêer is gewysig sedert jy dit oopgemaak het; gaan voort met stoor? "
+
+#: src/files.c:2586
+msgid "(more)"
+msgstr "(meer)"
+
+#. TRANSLATORS: Try to keep the next two strings at most 10 characters.
+#: src/global.c:682
+msgid "Exit"
+msgstr "Verlaat"
+
+#: src/global.c:683
+msgid "Close"
+msgstr "Sluit"
+
+#. TRANSLATORS: The next long series of strings are shortcut descriptions;
+#. * they are best kept shorter than 56 characters, but may be longer.
+#: src/global.c:691
+msgid "Cancel the current function"
+msgstr "Kanselleer die huidige funksie"
+
+#: src/global.c:692
+msgid "Display this help text"
+msgstr "Vertoon hierdie hulpteks"
+
+#: src/global.c:693
+msgid "Close the current buffer / Exit from nano"
+msgstr "Sluit die huidige buffer / Verlaat nano"
+
+#: src/global.c:695
+msgid "Write the current buffer (or the marked region) to disk"
+msgstr "Skryf die huidige buffer (of gemerkte streek) na skyf"
+
+#: src/global.c:697
+msgid "Insert another file into current buffer (or into new buffer)"
+msgstr "Voeg 'n ander lêer in huidige buffer in (of in nuwe buffer)"
+
+#: src/global.c:699
+msgid "Search forward for a string or a regular expression"
+msgstr "Soek vorentoe na 'n string of 'n gewone uitdrukking"
+
+#: src/global.c:701
+msgid "Search backward for a string or a regular expression"
+msgstr "Soek agtertoe na 'n string of 'n gewone uitdrukking"
+
+#: src/global.c:703
+msgid "Cut current line (or marked region) and store it in cutbuffer"
+msgstr "Knip huidige reël (of gemerkte streek) en stoor dit in knipbuffer"
+
+#: src/global.c:705
+msgid "Copy current line (or marked region) and store it in cutbuffer"
+msgstr "Kopieer huidige reël (of gemerkte streek) en stoor dit in knipbuffer"
+
+#: src/global.c:707
+msgid "Paste the contents of cutbuffer at current cursor position"
+msgstr "Plak die inhoud van knipbuffer by huidige wyserposisie"
+
+#: src/global.c:708
+msgid "Display the position of the cursor"
+msgstr "Vertoon die posisie van die wyser"
+
+#: src/global.c:710
+msgid "Invoke the spell checker, if available"
+msgstr "Roep die speltoetser op, indien beskikbaar"
+
+#: src/global.c:712
+msgid "Replace a string or a regular expression"
+msgstr "Vervang 'n string of 'n gewone uitdrukking"
+
+#: src/global.c:713
+msgid "Go to line and column number"
+msgstr "Gaan na reël- en kolomnommer"
+
+#: src/global.c:715
+msgid "Go to the matching bracket"
+msgstr "Gaan na die bypassende hakie"
+
+#: src/global.c:716
+msgid "Mark text starting from the cursor position"
+msgstr "Merk teks vanaf die wyserposisie"
+
+#: src/global.c:717
+msgid "Throw away the current line (or marked region)"
+msgstr "Gooi die huidige reël (of gemerkte streek) weg"
+
+#: src/global.c:718
+msgid "Indent the current line (or marked lines)"
+msgstr "Keep die huidige reël in (of gemerkte reëls)"
+
+#: src/global.c:719
+msgid "Unindent the current line (or marked lines)"
+msgstr "Ontkeep die huidige reël (of gemerkte reëls)"
+
+#: src/global.c:720
+msgid "Undo the last operation"
+msgstr "Ontdoen die laaste bewerking"
+
+#: src/global.c:721
+msgid "Redo the last undone operation"
+msgstr "Herdoen die laaste ontdane bewerking"
+
+#: src/global.c:723
+msgid "Go back one character"
+msgstr "Gaan een karakter terug"
+
+#: src/global.c:724
+msgid "Go forward one character"
+msgstr "Gaan een karakter vorentoe"
+
+#: src/global.c:725
+msgid "Go back one word"
+msgstr "Gaan een woord terug"
+
+#: src/global.c:726
+msgid "Go forward one word"
+msgstr "Gaan een woord vorentoe"
+
+#: src/global.c:727
+msgid "Go to previous line"
+msgstr "Gaan na vorige reël"
+
+#: src/global.c:728
+msgid "Go to next line"
+msgstr "Gaan na volgende reël"
+
+#: src/global.c:729
+msgid "Go to beginning of current line"
+msgstr "Gaan na begin van huidige reël"
+
+#: src/global.c:730
+msgid "Go to end of current line"
+msgstr "Gaan na einde van huidige reël"
+
+#: src/global.c:731
+msgid "Go to previous block of text"
+msgstr "Gaan na vorige teksblok"
+
+#: src/global.c:732
+msgid "Go to next block of text"
+msgstr "Gaan na volgende teksblok"
+
+#: src/global.c:735
+msgid "Go to beginning of paragraph; then of previous paragraph"
+msgstr "Gaan na begin van paragraaf; dan van vorige paragraaf"
+
+#: src/global.c:737
+msgid "Go just beyond end of paragraph; then of next paragraph"
+msgstr "Gaan net verby einde van paragraaf; dan van volgende paragraaf"
+
+#: src/global.c:740
+msgid "Go to first row in the viewport"
+msgstr "Gaan na eerste ry in die kykvenster"
+
+#: src/global.c:741
+msgid "Go to last row in the viewport"
+msgstr "Gaan na laaste ry in die kykvenster"
+
+#: src/global.c:742
+msgid "Center the line where the cursor is"
+msgstr "Sentreer die reël waar die wyser is"
+
+#: src/global.c:743
+msgid "Push the cursor line to the center, then top, then bottom"
+msgstr "Skuif die wyserreël na die middel, dan bo, dan onder"
+
+#: src/global.c:745
+msgid "Go one screenful up"
+msgstr "Gaan een skermvol op"
+
+#: src/global.c:746
+msgid "Go one screenful down"
+msgstr "Gaan een skermvol af"
+
+#: src/global.c:747
+msgid "Go to the first line of the file"
+msgstr "Gaan na die eerste reël van die lêer"
+
+#: src/global.c:748
+msgid "Go to the last line of the file"
+msgstr "Gaan na die laaste reël van die lêer"
+
+#: src/global.c:750
+msgid "Scroll the viewport a tabsize to the left"
+msgstr "Rol die kykvenster 'n tabgrootte na links"
+
+#: src/global.c:751
+msgid "Scroll the viewport a tabsize to the right"
+msgstr "Rol die kykvenster 'n tabgrootte na regs"
+
+#: src/global.c:755
+msgid "Scroll up one line without moving the cursor textually"
+msgstr "Rol een reël op sonder om die wyser tekstueel te skuif"
+
+#: src/global.c:757
+msgid "Scroll down one line without moving the cursor textually"
+msgstr "Rol een reël af sonder om die wyser tekstueel te skuif"
+
+#: src/global.c:760
+msgid "Switch to the previous file buffer"
+msgstr "Wissel na die vorige lêerbuffer"
+
+#: src/global.c:761
+msgid "Switch to the next file buffer"
+msgstr "Wissel na die volgende lêerbuffer"
+
+#: src/global.c:763
+msgid "Insert the next keystroke verbatim"
+msgstr "Voeg die volgende toetsaanslag letterlik in"
+
+#: src/global.c:764
+msgid "Insert a tab at the cursor position (or indent marked lines)"
+msgstr "Voeg 'n tab by die wyserposisie in (of keep gemerkte reëls in)"
+
+#: src/global.c:765
+msgid "Insert a newline at the cursor position"
+msgstr "Voeg 'n nuwe reël by die wyserposisie in"
+
+#: src/global.c:766
+msgid "Delete the character under the cursor"
+msgstr "Skrap die karakter onder die wyser"
+
+#: src/global.c:768
+msgid "Delete the character to the left of the cursor"
+msgstr "Skrap die karakter links van die wyser"
+
+#: src/global.c:771
+msgid "Delete backward from cursor to word start"
+msgstr "Skrap agteruit vanaf wyser tot woordbegin"
+
+#: src/global.c:773
+msgid "Delete forward from cursor to next word start"
+msgstr "Skrap vorentoe vanaf wyser tot volgende woordbegin"
+
+#: src/global.c:775
+msgid "Cut from the cursor position to the end of the file"
+msgstr "Knip vanaf die wyserposisie tot die einde van die lêer"
+
+#: src/global.c:778
+msgid "Justify the current paragraph"
+msgstr "Vul die huidige paragraaf uit"
+
+#: src/global.c:779
+msgid "Justify the entire file"
+msgstr "Vul die hele lêer uit"
+
+#: src/global.c:783
+msgid "Count the number of lines, words, and characters"
+msgstr "Tel die aantal reëls, woorde en karakters"
+
+#: src/global.c:784
+msgid "Suspend the editor (return to the shell)"
+msgstr "Skort die redigeerder op (keer terug na die dop)"
+
+#: src/global.c:786
+msgid "Refresh (redraw) the current screen"
+msgstr "Verfris (herteken) die huidige skerm"
+
+#: src/global.c:788
+msgid "Try and complete the current word"
+msgstr "Probeer om die huidige woord te voltooi"
+
+#: src/global.c:792
+msgid "Comment/uncomment the current line (or marked lines)"
+msgstr ""
+"Voeg kommentaarmerke in of verwyder dit (op die huidige reël of gemerkte "
+"reëls)"
+
+#: src/global.c:794
+msgid "Save file without prompting"
+msgstr "Stoor lêer sonder om te vra"
+
+#: src/global.c:795
+msgid "Search next occurrence backward"
+msgstr "Soek volgende voorkoms agtertoe"
+
+#: src/global.c:796
+msgid "Search next occurrence forward"
+msgstr "Soek volgende voorkoms vorentoe"
+
+#: src/global.c:798
+msgid "Start/stop recording a macro"
+msgstr "Begin/stop opname van 'n makro"
+
+#: src/global.c:799
+msgid "Run the last recorded macro"
+msgstr "Voer die laaste opgeneemde makro uit"
+
+#: src/global.c:800
+msgid "Place or remove an anchor at the current line"
+msgstr "Plaas of verwyder 'n anker by die huidige reël"
+
+#: src/global.c:801
+msgid "Jump backward to the nearest anchor"
+msgstr "Spring agtertoe na die naaste anker"
+
+#: src/global.c:802
+msgid "Jump forward to the nearest anchor"
+msgstr "Spring vorentoe na die naaste anker"
+
+#: src/global.c:804
+msgid "Toggle the case sensitivity of the search"
+msgstr "Wissel die hooflettergevoeligheid van die soektog"
+
+#: src/global.c:805
+msgid "Reverse the direction of the search"
+msgstr "Keer die rigting van die soektog om"
+
+#: src/global.c:806
+msgid "Toggle the use of regular expressions"
+msgstr "Wissel die gebruik van gewone uitdrukkings"
+
+#: src/global.c:808
+msgid "Recall the previous search/replace string"
+msgstr "Herroep die vorige soek-/vervangstring"
+
+#: src/global.c:809
+msgid "Recall the next search/replace string"
+msgstr "Herroep die volgende soek-/vervangstring"
+
+#: src/global.c:812
+msgid "Toggle the use of DOS format"
+msgstr "Wissel die gebruik van DOS-formaat"
+
+#: src/global.c:813
+msgid "Toggle appending"
+msgstr "Wissel agteraanvoeging"
+
+#: src/global.c:814
+msgid "Toggle prepending"
+msgstr "Wissel vooraanvoeging"
+
+#: src/global.c:815
+msgid "Toggle backing up of the original file"
+msgstr "Wissel rugsteun van die oorspronklike lêer"
+
+#: src/global.c:816
+msgid "Execute a function or an external command"
+msgstr "Voer 'n funksie of 'n eksterne opdrag uit"
+
+#: src/global.c:818
+msgid "Pipe the current buffer (or marked region) to the command"
+msgstr "Pyp die huidige buffer (of gemerkte streek) na die opdrag"
+
+#: src/global.c:820
+msgid "Recall the previous command"
+msgstr "Herroep die vorige opdrag"
+
+#: src/global.c:821
+msgid "Recall the next command"
+msgstr "Herroep die volgende opdrag"
+
+#: src/global.c:823
+msgid "Do not convert from DOS format"
+msgstr "Moenie van DOS-formaat omskakel nie"
+
+#: src/global.c:826
+msgid "Toggle the use of a new buffer"
+msgstr "Wissel die gebruik van 'n nuwe buffer"
+
+#: src/global.c:828
+msgid "Close buffer without saving it"
+msgstr "Sluit buffer sonder om dit te stoor"
+
+#: src/global.c:830
+msgid "Go to file browser"
+msgstr "Gaan na lêerblaaier"
+
+#: src/global.c:831
+msgid "Exit from the file browser"
+msgstr "Verlaat die lêerblaaier"
+
+#: src/global.c:832
+msgid "Go to the first file in the list"
+msgstr "Gaan na die eerste lêer in die lys"
+
+#: src/global.c:833
+msgid "Go to the last file in the list"
+msgstr "Gaan na die laaste lêer in die lys"
+
+#: src/global.c:834
+msgid "Go to the previous file in the list"
+msgstr "Gaan na die vorige lêer in die lys"
+
+#: src/global.c:835
+msgid "Go to the next file in the list"
+msgstr "Gaan na die volgende lêer in die lys"
+
+#: src/global.c:837
+msgid "Go to lefthand column"
+msgstr "Gaan na linkerkolom"
+
+#: src/global.c:838
+msgid "Go to righthand column"
+msgstr "Gaan na regterkolom"
+
+#: src/global.c:839
+msgid "Go to first row in this column"
+msgstr "Gaan na eerste ry in hierdie kolom"
+
+#: src/global.c:840
+msgid "Go to last row in this column"
+msgstr "Gaan na laaste ry in hierdie kolom"
+
+#: src/global.c:842
+msgid "Search forward for a string"
+msgstr "Soek vorentoe na 'n string"
+
+#: src/global.c:843
+msgid "Search backward for a string"
+msgstr "Soek agtertoe na 'n string"
+
+#: src/global.c:844
+msgid "Refresh the file list"
+msgstr "Verfris die lêerlys"
+
+#: src/global.c:845
+msgid "Go to directory"
+msgstr "Gaan na gids"
+
+#: src/global.c:848
+msgid "Invoke the linter, if available"
+msgstr "Roep die linter op, indien beskikbaar"
+
+#: src/global.c:849
+msgid "Go to previous linter msg"
+msgstr "Gaan na vorige linterboodskap"
+
+#: src/global.c:850
+msgid "Go to next linter msg"
+msgstr "Gaan na volgende linterboodskap"
+
+#: src/global.c:854
+msgid "Invoke a program to format/arrange/manipulate the buffer"
+msgstr "Roep 'n program op om die buffer te formateer/rangskik/manipuleer"
+
+#. TRANSLATORS: Try to keep the next thirteen strings at most 10 characters.
+#: src/global.c:868
+msgid "Help"
+msgstr "Hulp"
+
+#: src/global.c:872 src/prompt.c:706
+msgid "Cancel"
+msgstr "Kanselleer"
+
+#: src/global.c:892
+msgid "Write Out"
+msgstr "Skryf uit"
+
+#: src/global.c:900
+msgid "Read File"
+msgstr "Lees lêer"
+
+#: src/global.c:904 src/global.c:943
+msgid "Justify"
+msgstr "Uitvul"
+
+#: src/global.c:910 src/global.c:1004 src/global.c:1222
+msgid "Refresh"
+msgstr "Verfris"
+
+#: src/global.c:915 src/global.c:1007
+msgid "Where Is"
+msgstr "Waar is"
+
+#: src/global.c:918 src/global.c:980
+msgid "Replace"
+msgstr "Vervang"
+
+#: src/global.c:931
+msgid "Cut"
+msgstr "Knip"
+
+#: src/global.c:934
+msgid "Paste"
+msgstr "Plak"
+
+#: src/global.c:939 src/global.c:1214
+msgid "Execute"
+msgstr "Voer uit"
+
+#. TRANSLATORS: This refers to the position of the cursor.
+#: src/global.c:949
+msgid "Location"
+msgstr "Ligging"
+
+#: src/global.c:955 src/global.c:1122
+msgid "Go To Line"
+msgstr "Gaan na reël"
+
+#. TRANSLATORS: Try to keep the next four strings at most 12 characters.
+#: src/global.c:961
+msgid "Undo"
+msgstr "Ontdoen"
+
+#: src/global.c:963
+msgid "Redo"
+msgstr "Herdoen"
+
+#: src/global.c:966
+msgid "Set Mark"
+msgstr "Stel merk"
+
+#: src/global.c:968 src/global.c:1156
+msgid "Copy"
+msgstr "Kopieer"
+
+#. TRANSLATORS: Try to keep the next four strings at most 16 characters.
+#: src/global.c:973
+msgid "Case sensitive"
+msgstr "Hfltrgevoelig"
+
+#: src/global.c:975
+msgid "Reg.expression"
+msgstr "Gew.uitdrukking"
+
+#: src/global.c:977
+msgid "Backwards"
+msgstr "Agteruit"
+
+#: src/global.c:982
+msgid "No Replace"
+msgstr "Geen vervang"
+
+#. TRANSLATORS: Try to keep the next two strings at most 10 characters.
+#: src/global.c:987 src/global.c:992
+msgid "Older"
+msgstr "Ouer"
+
+#: src/global.c:989 src/global.c:994
+msgid "Newer"
+msgstr "Nuwer"
+
+#. TRANSLATORS: Try to keep the next four strings at most 10 characters.
+#: src/global.c:1001
+msgid "Go To Dir"
+msgstr "Na gids"
+
+#. TRANSLATORS: This starts a backward search.
+#: src/global.c:1009 src/global.c:1028
+msgid "Where Was"
+msgstr "Waar was"
+
+#. TRANSLATORS: This refers to searching the preceding occurrence.
+#: src/global.c:1012 src/global.c:1032
+msgid "Previous"
+msgstr "Vorige"
+
+#: src/global.c:1014 src/global.c:1034
+msgid "Next"
+msgstr "Volgende"
+
+#: src/global.c:1024
+msgid "To Bracket"
+msgstr "Na hakie"
+
+#. TRANSLATORS: This means move the cursor one character back.
+#: src/global.c:1039 src/global.c:1044
+msgid "Back"
+msgstr "Terug"
+
+#: src/global.c:1041 src/global.c:1046
+msgid "Forward"
+msgstr "Vorentoe"
+
+#. TRANSLATORS: Try to keep the next four strings at most 13 characters.
+#: src/global.c:1052
+msgid "Prev Word"
+msgstr "Vorige woord"
+
+#: src/global.c:1054
+msgid "Next Word"
+msgstr "Volg. woord"
+
+#. TRANSLATORS: These two mean: "to beginning of line", "to end of line".
+#: src/global.c:1058
+msgid "Home"
+msgstr "Begin"
+
+#: src/global.c:1060
+msgid "End"
+msgstr "Einde"
+
+#. TRANSLATORS: Try to keep the next two strings at most 13 characters.
+#: src/global.c:1064
+msgid "Scroll Left"
+msgstr "Rol links"
+
+#: src/global.c:1066
+msgid "Scroll Right"
+msgstr "Rol regs"
+
+#. TRANSLATORS: Try to keep the next two strings at most 10 characters.
+#: src/global.c:1071
+msgid "Prev Line"
+msgstr "Vor. reël"
+
+#: src/global.c:1073
+msgid "Next Line"
+msgstr "Volg. reël"
+
+#. TRANSLATORS: Try to keep the next four strings at most 13 characters.
+#: src/global.c:1077
+msgid "Scroll Up"
+msgstr "Rol op"
+
+#: src/global.c:1079
+msgid "Scroll Down"
+msgstr "Rol af"
+
+#: src/global.c:1083
+msgid "Prev Block"
+msgstr "Vorige blok"
+
+#: src/global.c:1085
+msgid "Next Block"
+msgstr "Volg. blok"
+
+#. TRANSLATORS: Try to keep these two strings at most 23 characters.
+#: src/global.c:1089
+msgid "Start of Paragraph"
+msgstr "Begin van paragraaf"
+
+#: src/global.c:1091
+msgid "End of Paragraph"
+msgstr "Einde van paragraaf"
+
+#: src/global.c:1096 src/global.c:1321
+msgid "Top Row"
+msgstr "Boonste ry"
+
+#: src/global.c:1098 src/global.c:1323
+msgid "Bottom Row"
+msgstr "Onderste ry"
+
+#. TRANSLATORS: Try to keep the next four strings at most 10 characters.
+#: src/global.c:1103 src/global.c:1306
+msgid "Prev Page"
+msgstr "Vor. blad"
+
+#: src/global.c:1105 src/global.c:1308
+msgid "Next Page"
+msgstr "Volg. blad"
+
+#: src/global.c:1108
+msgid "First Line"
+msgstr "Eerste reël"
+
+#: src/global.c:1110
+msgid "Last Line"
+msgstr "Laaste reël"
+
+#. TRANSLATORS: Try to keep these two strings at most 14 characters.
+#: src/global.c:1115
+msgid "Prev File"
+msgstr "Vorige lêer"
+
+#: src/global.c:1117
+msgid "Next File"
+msgstr "Volgende lêer"
+
+#. TRANSLATORS: The next four strings are names of keyboard keys.
+#: src/global.c:1127
+msgid "Tab"
+msgstr "Tab"
+
+#: src/global.c:1129
+msgid "Enter"
+msgstr "Enter"
+
+#: src/global.c:1132
+msgid "Backspace"
+msgstr "Backspace"
+
+#: src/global.c:1134
+msgid "Delete"
+msgstr "Delete"
+
+#. TRANSLATORS: The next two strings refer to deleting words.
+#: src/global.c:1139
+msgid "Chop Left"
+msgstr "Kap links"
+
+#: src/global.c:1141
+msgid "Chop Right"
+msgstr "Kap regs"
+
+#: src/global.c:1143 src/global.c:1289
+msgid "Cut Till End"
+msgstr "Knip tot einde"
+
+#: src/global.c:1148 src/global.c:1255
+msgid "Full Justify"
+msgstr "Voluitvul"
+
+#: src/global.c:1153
+msgid "Word Count"
+msgstr "Woordtelling"
+
+#: src/global.c:1160
+msgid "Verbatim"
+msgstr "Letterlik"
+
+#: src/global.c:1167
+msgid "Indent"
+msgstr "Inkeep"
+
+#: src/global.c:1169
+msgid "Unindent"
+msgstr "Ontkeep"
+
+#: src/global.c:1173
+msgid "Comment Lines"
+msgstr "Kommentaarreëls"
+
+#: src/global.c:1177
+msgid "Complete"
+msgstr "Voltooi"
+
+#: src/global.c:1182
+msgid "Record"
+msgstr "Neem op"
+
+#: src/global.c:1184
+msgid "Run Macro"
+msgstr "Speel makro"
+
+#. TRANSLATORS: This refers to deleting a line or marked region.
+#: src/global.c:1188
+msgid "Zap"
+msgstr "Wis uit"
+
+#: src/global.c:1191
+msgid "Anchor"
+msgstr "Anker"
+
+#: src/global.c:1193
+msgid "Up to anchor"
+msgstr "Op na anker"
+
+#: src/global.c:1195
+msgid "Down to anchor"
+msgstr "Af na anker"
+
+#. TRANSLATORS: Try to keep the next four strings at most 10 characters.
+#: src/global.c:1200 src/global.c:1247
+msgid "Spell Check"
+msgstr "Speltoets"
+
+#: src/global.c:1204 src/global.c:1251
+msgid "Linter"
+msgstr "Linter"
+
+#: src/global.c:1208 src/global.c:1259
+msgid "Formatter"
+msgstr "Opmaak"
+
+#: src/global.c:1217 src/global.c:1292
+msgid "Suspend"
+msgstr "Skort op"
+
+#: src/global.c:1226
+msgid "Center"
+msgstr "Sentreer"
+
+#: src/global.c:1228
+msgid "Cycle"
+msgstr "Roteer"
+
+#: src/global.c:1232
+msgid "Save"
+msgstr "Stoor"
+
+#: src/global.c:1242
+msgid "Pipe Text"
+msgstr "Pyp teks"
+
+#: src/global.c:1264
+msgid "DOS Format"
+msgstr "DOS-formaat"
+
+#: src/global.c:1272
+msgid "Backup File"
+msgstr "Rugsteunlêer"
+
+#: src/global.c:1275
+msgid "Append"
+msgstr "Agteraan"
+
+#: src/global.c:1277
+msgid "Prepend"
+msgstr "Vooraan"
+
+#: src/global.c:1281
+msgid "No Conversion"
+msgstr "Geen omskakeling"
+
+#: src/global.c:1286
+msgid "Execute Command"
+msgstr "Voer opdrag uit"
+
+#: src/global.c:1296
+msgid "Discard buffer"
+msgstr "Gooi buffer weg"
+
+#. TRANSLATORS: This invokes the file browser.
+#: src/global.c:1303
+msgid "Browse"
+msgstr "Blaai"
+
+#: src/global.c:1311
+msgid "First File"
+msgstr "Eerste lêer"
+
+#: src/global.c:1313
+msgid "Last File"
+msgstr "Laaste lêer"
+
+#: src/global.c:1317
+msgid "Left Column"
+msgstr "Linkerkolom"
+
+#: src/global.c:1319
+msgid "Right Column"
+msgstr "Regterkolom"
+
+#. TRANSLATORS: The next two strings may be up to 37 characters each.
+#: src/global.c:1330
+msgid "Previous Linter message"
+msgstr "Vorige linterboodskap"
+
+#: src/global.c:1332
+msgid "Next Linter message"
+msgstr "Volgende linterboodskap"
+
+#. TRANSLATORS: The next thirteen strings are toggle descriptions;
+#. * they are best kept shorter than 40 characters, but may be longer.
+#: src/global.c:1670
+msgid "Hidden interface"
+msgstr "Versteekte koppelvlak"
+
+#: src/global.c:1672
+msgid "Help mode"
+msgstr "Hulpmodus"
+
+#: src/global.c:1674
+msgid "Constant cursor position display"
+msgstr "Konstante vertoning van wyserposisie"
+
+#: src/global.c:1676
+msgid "Line numbering"
+msgstr "Reëlnommering"
+
+#: src/global.c:1678
+msgid "Whitespace display"
+msgstr "Vertoning van witspasie"
+
+#: src/global.c:1680
+msgid "Color syntax highlighting"
+msgstr "Kleursintaksisuitligting"
+
+#: src/global.c:1682
+msgid "Soft wrapping of overlong lines"
+msgstr "Sagte omvouing van te lang reëls"
+
+#: src/global.c:1684
+msgid "Hard wrapping of overlong lines"
+msgstr "Harde omvouing van te lang reëls"
+
+#: src/global.c:1686
+msgid "Conversion of typed tabs to spaces"
+msgstr "Omskakeling van getikte tabs na spasies"
+
+#: src/global.c:1688
+msgid "Auto indent"
+msgstr "Outo-inkeping"
+
+#: src/global.c:1690
+msgid "Smart home key"
+msgstr "Slim Home-sleutel"
+
+#: src/global.c:1692
+msgid "Cut to end"
+msgstr "Knip tot einde"
+
+#: src/global.c:1694
+msgid "Mouse support"
+msgstr "Muisondersteuning"
+
+#: src/help.c:53
+msgid ""
+"Search Command Help Text\n"
+"\n"
+" Enter the words or characters you would like to search for, and then press "
+"Enter.  If there is a match for the text you entered, the screen will be "
+"updated to the location of the nearest match for the search string.\n"
+"\n"
+" The previous search string will be shown in brackets after the search "
+"prompt.  Hitting Enter without entering any text will perform the previous "
+"search.  "
+msgstr ""
+"Hulpteks vir soekopdrag\n"
+"\n"
+" Tik die woorde of karakters waarna jy wil soek, en druk dan Enter.  As daar "
+"'n treffer is vir die teks wat jy ingetik het, sal die skerm bygewerk word "
+"na die ligging van die naaste treffer vir die soekstring.\n"
+"\n"
+" Die vorige soekstring sal tussen hakies na die soekaanporboodskap gewys "
+"word.  As jy Enter druk sonder om enige teks in te tik, sal die vorige "
+"soektog uitgevoer word.  "
+
+#: src/help.c:62
+msgid ""
+"If you have selected text with the mark and then search to replace, only "
+"matches in the selected text will be replaced.\n"
+"\n"
+" The following function keys are available in Search mode:\n"
+"\n"
+msgstr ""
+"As jy teks met die merk geselekteer het en dan soek om te vervang, sal slegs "
+"treffers in die geselekteerde teks vervang word.\n"
+"\n"
+" Die volgende funksiesleutels is beskikbaar in soekmodus:\n"
+"\n"
+
+#: src/help.c:68
+msgid ""
+"=== Replacement ===\n"
+"\n"
+" Type the characters that should replace what you typed at the previous "
+"prompt, and press Enter.\n"
+"\n"
+msgstr ""
+"=== Vervanging ===\n"
+"\n"
+" Tik die karakters wat moet vervang wat jy by die vorige aanpor ingetik het, "
+"en druk Enter.\n"
+"\n"
+
+#: src/help.c:71 src/help.c:134 src/help.c:159 src/help.c:170
+msgid ""
+" The following function keys are available at this prompt:\n"
+"\n"
+msgstr ""
+" Die volgende funksiesleutels is beskikbaar by hierdie aanpor:\n"
+"\n"
+
+#: src/help.c:75
+msgid ""
+"Go To Line Help Text\n"
+"\n"
+" Enter the line number that you wish to go to and hit Enter.  If there are "
+"fewer lines of text than the number you entered, you will be brought to the "
+"last line of the file.\n"
+"\n"
+" The following function keys are available in Go To Line mode:\n"
+"\n"
+msgstr ""
+"Hulpteks vir Gaan na reël\n"
+"\n"
+" Tik die reëlnommer waarheen jy wil gaan en druk Enter.  As daar minder "
+"teksreëls is as die getal wat jy ingetik het, sal jy na die laaste reël van "
+"die lêer geneem word.\n"
+"\n"
+" Die volgende funksiesleutels is beskikbaar in Gaan-na-reël-modus:\n"
+"\n"
+
+#: src/help.c:84
+msgid ""
+"Insert File Help Text\n"
+"\n"
+" Type in the name of a file to be inserted into the current file buffer at "
+"the current cursor location.\n"
+"\n"
+" If you have compiled nano with multiple file buffer support, and enable "
+"multiple file buffers with the -F or --multibuffer command line flags, the M-"
+"F toggle, or a nanorc file, inserting a file will cause it to be loaded into "
+"a separate buffer (use M-, and M-. to switch between file buffers).  "
+msgstr ""
+"Hulpteks vir Voeg lêer in\n"
+"\n"
+" Tik die naam van 'n lêer wat by die huidige wyserligging in die huidige "
+"lêerbuffer ingevoeg moet word.\n"
+"\n"
+" As jy nano met ondersteuning vir veelvuldige lêerbuffers gekompileer het, "
+"en veelvuldige lêerbuffers aangeskakel het met die -F of --multibuffer "
+"opdragreëlvlae, die M-F-wisselaar, of 'n nanorc-lêer, sal die invoeging van "
+"'n lêer veroorsaak dat dit in 'n aparte buffer gelaai word (gebruik M-, en "
+"M-. om tussen lêerbuffers te wissel).  "
+
+#: src/help.c:93
+msgid ""
+"If you need another blank buffer, do not enter any filename, or type in a "
+"nonexistent filename at the prompt and press Enter.\n"
+"\n"
+" The following function keys are available in Insert File mode:\n"
+"\n"
+msgstr ""
+"As jy nog 'n leë buffer nodig het, moenie enige lêernaam intik nie, of tik "
+"'n nie-bestaande lêernaam by die aanpor en druk Enter.\n"
+"\n"
+" Die volgende funksiesleutels is beskikbaar in Voeg-lêer-in-modus:\n"
+"\n"
+
+#: src/help.c:99
+msgid ""
+"Write File Help Text\n"
+"\n"
+" Type the name that you wish to save the current file as and press Enter to "
+"save the file.\n"
+"\n"
+" If you have selected text with the mark, you will be prompted to save only "
+"the selected portion to a separate file.  To reduce the chance of "
+"overwriting the current file with just a portion of it, the current filename "
+"is not the default in this mode.\n"
+"\n"
+" The following function keys are available in Write File mode:\n"
+"\n"
+msgstr ""
+"Hulpteks vir Skryf lêer\n"
+"\n"
+" Tik die naam waaronder jy die huidige lêer wil stoor en druk Enter om die "
+"lêer te stoor.\n"
+"\n"
+" As jy teks met die merk geselekteer het, sal jy gevra word om slegs die "
+"geselekteerde gedeelte na 'n aparte lêer te stoor.  Om die kans te verminder "
+"dat die huidige lêer met net 'n gedeelte daarvan oorskryf word, is die "
+"huidige lêernaam nie die verstek in hierdie modus nie.\n"
+"\n"
+" Die volgende funksiesleutels is beskikbaar in Skryf-lêer-modus:\n"
+"\n"
+
+#: src/help.c:112
+msgid ""
+"File Browser Help Text\n"
+"\n"
+" The file browser is used to visually browse the directory structure to "
+"select a file for reading or writing.  You may use the arrow keys or Page Up/"
+"Down to browse through the files, and S or Enter to choose the selected file "
+"or enter the selected directory.  To move up one level, select the directory "
+"called \"..\" at the top of the file list.\n"
+"\n"
+" The following function keys are available in the file browser:\n"
+"\n"
+msgstr ""
+"Hulpteks vir lêerblaaier\n"
+"\n"
+" Die lêerblaaier word gebruik om visueel deur die gidsstruktuur te blaai om "
+"'n lêer te kies om te lees of te skryf.  Jy kan die pyltjiesleutels of "
+"Bladsy op/af gebruik om deur die lêers te blaai, en S of Enter om die "
+"geselekteerde lêer te kies of die geselekteerde gids te betree.  Om een vlak "
+"op te beweeg, kies die gids genaamd \"..\" boaan die lêerlys.\n"
+"\n"
+" Die volgende funksiesleutels is beskikbaar in die lêerblaaier:\n"
+"\n"
+
+#: src/help.c:125
+msgid ""
+"Browser Search Command Help Text\n"
+"\n"
+" Enter the words or characters you would like to search for, and then press "
+"Enter.  If there is a match for the text you entered, the screen will be "
+"updated to the location of the nearest match for the search string.\n"
+"\n"
+" The previous search string will be shown in brackets after the search "
+"prompt.  Hitting Enter without entering any text will perform the previous "
+"search.\n"
+"\n"
+msgstr ""
+"Hulpteks vir blaaier-soekopdrag\n"
+"\n"
+" Tik die woorde of karakters waarna jy wil soek, en druk dan Enter.  As daar "
+"'n treffer is vir die teks wat jy ingetik het, sal die skerm bygewerk word "
+"na die ligging van die naaste treffer vir die soekstring.\n"
+"\n"
+" Die vorige soekstring sal tussen hakies na die soekaanporboodskap gewys "
+"word.  As jy Enter druk sonder om enige teks in te tik, sal die vorige "
+"soektog uitgevoer word.\n"
+"\n"
+
+#: src/help.c:138
+msgid ""
+"Browser Go To Directory Help Text\n"
+"\n"
+" Enter the name of the directory you would like to browse to.\n"
+"\n"
+" If tab completion has not been disabled, you can use the Tab key to "
+"(attempt to) automatically complete the directory name.\n"
+"\n"
+" The following function keys are available in Browser Go To Directory mode:\n"
+"\n"
+msgstr ""
+"Hulpteks vir blaaier Gaan na gids\n"
+"\n"
+" Tik die naam van die gids waarheen jy wil blaai.\n"
+"\n"
+" As tabvoltooiing nie gedeaktiveer is nie, kan jy die Tab-sleutel gebruik om "
+"(te probeer om) die gidsnaam outomaties te voltooi.\n"
+"\n"
+" Die volgende funksiesleutels is beskikbaar in blaaier se Gaan-na-gids-"
+"modus:\n"
+"\n"
+
+#: src/help.c:150
+msgid ""
+"Execute Command Help Text\n"
+"\n"
+" This mode allows you to insert the output of a command run by the shell "
+"into the current buffer (or into a new buffer).  If the command is preceded "
+"by '|' (the pipe symbol), the current contents of the buffer (or marked "
+"region) will be piped to the command.  "
+msgstr ""
+"Hulpteks vir Voer opdrag uit\n"
+"\n"
+" Hierdie modus laat jou toe om die uitvoer van 'n opdrag wat deur die dop "
+"uitgevoer word in die huidige buffer (of in 'n nuwe buffer) in te voeg.  As "
+"die opdrag deur '|' (die pypsimbool) voorafgegaan word, sal die huidige "
+"inhoud van die buffer (of gemerkte streek) na die opdrag gepyp word.  "
+
+#: src/help.c:156
+msgid ""
+"If you just need another blank buffer, do not enter any command.\n"
+"\n"
+" You can also pick one of four tools, or cut a large piece of the buffer, or "
+"put the editor to sleep.\n"
+"\n"
+msgstr ""
+"As jy net nog 'n leë buffer nodig het, moenie enige opdrag intik nie.\n"
+"\n"
+" Jy kan ook een van vier gereedskappe kies, of 'n groot stuk van die buffer "
+"knip, of die redigeerder aan die slaap sit.\n"
+"\n"
+
+#: src/help.c:164
+msgid ""
+"=== Spelling correction ===\n"
+"\n"
+" The spell checker has examined the spelling of all text in the current "
+"buffer or marked region.  An unknown word has been encountered -- it is "
+"highlighted and a replacement can now be edited.  After this you will be "
+"asked whether to replace each instance of that unknown word.\n"
+"\n"
+msgstr ""
+"=== Spellingkorreksie ===\n"
+"\n"
+" Die speltoetser het die spelling van alle teks in die huidige buffer of "
+"gemerkte streek nagegaan.  'n Onbekende woord is teëgekom -- dit is uitgelig "
+"en 'n vervanging kan nou geredigeer word.  Daarna sal jy gevra word of elke "
+"voorkoms van daardie onbekende woord vervang moet word.\n"
+"\n"
+
+#: src/help.c:176
+msgid ""
+"=== Linter ===\n"
+"\n"
+" In this mode, the status bar shows an error message or warning, and the "
+"cursor is put at the corresponding position in the file.  With PageUp and "
+"PageDown you can switch to earlier and later messages.\n"
+"\n"
+msgstr ""
+"=== Linter ===\n"
+"\n"
+" In hierdie modus wys die statusbalk 'n foutboodskap of waarskuwing, en die "
+"wyser word op die ooreenstemmende posisie in die lêer geplaas.  Met PageUp "
+"en PageDown kan jy na vroeëre en latere boodskappe wissel.\n"
+"\n"
+
+#: src/help.c:181
+msgid ""
+" The following function keys are available in Linter mode:\n"
+"\n"
+msgstr ""
+" Die volgende funksiesleutels is beskikbaar in Linter-modus:\n"
+"\n"
+
+#: src/help.c:186
+msgid ""
+"Main nano help text\n"
+"\n"
+" The nano editor is designed to emulate the functionality and ease-of-use of "
+"the UW Pico text editor.  There are four main sections of the editor.  The "
+"top line shows the program version, the current filename being edited, and "
+"whether or not the file has been modified.  Next is the main editor window "
+"showing the file being edited.  The status line is the third line from the "
+"bottom and shows important messages.  "
+msgstr ""
+"Hoof-hulpteks van nano\n"
+"\n"
+" Die nano-redigeerder is ontwerp om die funksionaliteit en gebruiksgemak van "
+"die UW Pico-teksredigeerder na te boots.  Daar is vier hoofafdelings in die "
+"redigeerder.  Die boonste reël wys die programweergawe, die huidige lêernaam "
+"wat geredigeer word, en of die lêer gewysig is of nie.  Daarna is die "
+"hoofredigeervenster wat die lêer wys wat geredigeer word.  Die statusreël is "
+"die derde reël van onder af en wys belangrike boodskappe.  "
+
+#: src/help.c:196
+msgid ""
+"The bottom two lines show the most commonly used shortcuts in the editor.\n"
+"\n"
+" Shortcuts are written as follows: Control-key sequences are notated with a "
+"'^' and can be entered either by using the Ctrl key or pressing the Esc key "
+"twice.  Meta-key sequences are notated with 'M-' and can be entered using "
+"either the Alt, Cmd, or Esc key, depending on your keyboard setup.  "
+msgstr ""
+"Die onderste twee reëls wys die kortpaaie wat die meeste in die redigeerder "
+"gebruik word.\n"
+"\n"
+" Kortpaaie word soos volg geskryf: Control-sleutelreekse word met 'n '^' "
+"aangedui en kan ingevoer word deur óf die Ctrl-sleutel te gebruik óf die Esc-"
+"sleutel twee keer te druk.  Meta-sleutelreekse word met 'M-' aangedui en kan "
+"ingevoer word met die Alt-, Cmd- of Esc-sleutel, afhangende van jou "
+"sleutelbordopstelling.  "
+
+#: src/help.c:203
+msgid ""
+"Also, pressing Esc twice and then typing a three-digit decimal number from "
+"000 to 255 will enter the character with the corresponding value.  The "
+"following keystrokes are available in the main editor window.  Alternative "
+"keys are shown in parentheses:\n"
+"\n"
+msgstr ""
+"Verder, as jy Esc twee keer druk en dan 'n driesyfer-desimale getal van 000 "
+"tot 255 intik, sal die karakter met die ooreenstemmende waarde ingevoer "
+"word.  Die volgende toetsaanslae is beskikbaar in die hoofredigeervenster.  "
+"Alternatiewe sleutels word tussen hakies gewys:\n"
+"\n"
+
+#: src/help.c:229 src/help.c:293
+msgid "enable/disable"
+msgstr "aktiveer/deaktiveer"
+
+#: src/history.c:239
+#, c-format
+msgid ""
+"Unable to create directory %s: %s\n"
+"It is required for saving/loading search history or cursor positions.\n"
+msgstr ""
+"Kan nie gids %s skep nie: %s\n"
+"Dit word benodig om soekgeskiedenis of wyserposisies te stoor/laai.\n"
+
+#: src/history.c:246
+#, c-format
+msgid ""
+"Path %s is not a directory and needs to be.\n"
+"Nano will be unable to load or save search history or cursor positions.\n"
+msgstr ""
+"Pad %s is nie 'n gids nie en moet een wees.\n"
+"Nano sal nie soekgeskiedenis of wyserposisies kan laai of stoor nie.\n"
+
+#: src/history.c:339 src/history.c:477
+#, c-format
+msgid "Cannot limit permissions on %s: %s"
+msgstr "Kan nie toestemmings op %s beperk nie: %s"
+
+#. TRANSLATORS: The %s is the name of an option.
+#: src/move.c:694 src/move.c:718
+#, c-format
+msgid "Not possible with '%s'"
+msgstr "Nie moontlik met '%s' nie"
+
+#: src/nano.c:201
+msgid "Key is invalid in view mode"
+msgstr "Sleutel is ongeldig in kykmodus"
+
+#: src/nano.c:208
+msgid "This function is disabled in restricted mode"
+msgstr "Hierdie funksie is gedeaktiveer in beperkte modus"
+
+#: src/nano.c:223
+msgid "To suspend, type ^T^Z"
+msgstr "Om op te skort, tik ^T^Z"
+
+#: src/nano.c:312
+msgid "No file name"
+msgstr "Geen lêernaam nie"
+
+#: src/nano.c:314
+msgid "Save modified buffer? "
+msgstr "Stoor gewysigde buffer? "
+
+#: src/nano.c:339
+#, c-format
+msgid ""
+"\n"
+"Too many .save files\n"
+msgstr ""
+"\n"
+"Te veel .save-lêers\n"
+
+#: src/nano.c:341
+#, c-format
+msgid ""
+"\n"
+"Buffer written to %s\n"
+msgstr ""
+"\n"
+"Buffer geskryf na %s\n"
+
+#: src/nano.c:492
+#, c-format
+msgid ""
+"Usage: nano [OPTIONS] [[+LINE[,COLUMN]] FILE]...\n"
+"\n"
+msgstr ""
+"Gebruik: nano [OPSIES] [[+REËL[,KOLOM]] LÊER]...\n"
+"\n"
+
+#. TRANSLATORS: The next two strings are part of the --help output.
+#. * It's best to keep its lines within 80 characters.
+#: src/nano.c:496
+#, c-format
+msgid ""
+"To place the cursor on a specific line of a file, put the line number with\n"
+"a '+' before the filename.  The column number can be added after a comma.\n"
+msgstr ""
+"Om die wyser op 'n spesifieke reël van 'n lêer te plaas, sit die reëlnommer\n"
+"met 'n '+' voor die lêernaam.  Die kolomnommer kan na 'n komma bygevoeg "
+"word.\n"
+
+#: src/nano.c:498
+#, c-format
+msgid ""
+"When a filename is '-', nano reads data from standard input.\n"
+"\n"
+msgstr ""
+"Wanneer 'n lêernaam '-' is, lees nano data van standaardinvoer.\n"
+"\n"
+
+#. TRANSLATORS: The next three are column headers of the --help output.
+#: src/nano.c:500
+msgid "Option"
+msgstr "Opsie"
+
+#: src/nano.c:500
+msgid "Long option"
+msgstr "Lang opsie"
+
+#: src/nano.c:500
+msgid "Meaning"
+msgstr "Betekenis"
+
+#. TRANSLATORS: The next forty or so strings are option descriptions
+#. * for the --help output.  Try to keep them at most 40 characters.
+#: src/nano.c:503
+msgid "Enable smart home key"
+msgstr "Aktiveer slim Home-sleutel"
+
+#: src/nano.c:505
+msgid "Save backups of existing files"
+msgstr "Stoor rugsteun van bestaande lêers"
+
+#: src/nano.c:506
+msgid "-C <dir>"
+msgstr "-C <gids>"
+
+#: src/nano.c:506
+msgid "--backupdir=<dir>"
+msgstr "--backupdir=<gids>"
+
+#: src/nano.c:507
+msgid "Directory for saving unique backup files"
+msgstr "Gids vir stoor van unieke rugsteunlêers"
+
+#: src/nano.c:510
+msgid "Use bold instead of reverse video text"
+msgstr "Gebruik vet i.p.v. omgekeerde videoteks"
+
+#: src/nano.c:512
+msgid "Convert typed tabs to spaces"
+msgstr "Skakel getikte tabs na spasies om"
+
+#: src/nano.c:516
+msgid "Read a file into a new buffer by default"
+msgstr "Lees by verstek 'n lêer in 'n nuwe buffer"
+
+#: src/nano.c:519
+msgid "Use (vim-style) lock files"
+msgstr "Gebruik (vim-styl) sluitlêers"
+
+#: src/nano.c:523
+msgid "Save & reload old search/replace strings"
+msgstr "Stoor & herlaai ou soek-/vervangstringe"
+
+#: src/nano.c:526
+msgid "Don't look at nanorc files"
+msgstr "Moenie na nanorc-lêers kyk nie"
+
+#: src/nano.c:529
+msgid "-J <number>"
+msgstr "-J <getal>"
+
+#: src/nano.c:529
+msgid "--guidestripe=<number>"
+msgstr "--guidestripe=<getal>"
+
+#: src/nano.c:530
+msgid "Show a guiding bar at this column"
+msgstr "Wys 'n gidsstreep by hierdie kolom"
+
+#: src/nano.c:532
+msgid "Fix numeric keypad key confusion problem"
+msgstr "Herstel numeriese-sleutelbord-verwarring"
+
+#: src/nano.c:534
+msgid "Don't add an automatic newline"
+msgstr "Moenie 'n outomatiese nuwe reël byvoeg nie"
+
+#: src/nano.c:537
+msgid "Trim tail spaces when hard-wrapping"
+msgstr "Snoei agterste spasies by harde omvouing"
+
+#: src/nano.c:540
+msgid "Don't convert files from DOS format"
+msgstr "Moenie lêers van DOS-formaat omskakel nie"
+
+#: src/nano.c:541
+msgid "Leading whitespace means new paragraph"
+msgstr "Voorste witspasie beteken nuwe paragraaf"
+
+#: src/nano.c:545
+msgid "Save & restore position of the cursor"
+msgstr "Stoor & herstel posisie van die wyser"
+
+#: src/nano.c:548
+msgid "-Q <regex>"
+msgstr "-Q <regex>"
+
+#: src/nano.c:548
+msgid "--quotestr=<regex>"
+msgstr "--quotestr=<regex>"
+
+#. TRANSLATORS: This refers to email quoting,
+#. * like the > in: > quoted text.
+#: src/nano.c:551
+msgid "Regular expression to match quoting"
+msgstr "Gewone uitdrukking om aanhaling te pas"
+
+#: src/nano.c:554
+msgid "Restrict access to the filesystem"
+msgstr "Beperk toegang tot die lêerstelsel"
+
+#: src/nano.c:556
+msgid "Display overlong lines on multiple rows"
+msgstr "Vertoon te lang reëls oor veelvuldige rye"
+
+#: src/nano.c:557
+msgid "-T <number>"
+msgstr "-T <getal>"
+
+#: src/nano.c:557
+msgid "--tabsize=<number>"
+msgstr "--tabsize=<getal>"
+
+#: src/nano.c:558
+msgid "Make a tab this number of columns wide"
+msgstr "Maak 'n tab hierdie aantal kolomme wyd"
+
+#: src/nano.c:560
+msgid "Wipe status bar upon next keystroke"
+msgstr "Vee statusbalk uit by volgende toetsaanslag"
+
+#: src/nano.c:561
+msgid "Print version information and exit"
+msgstr "Druk weergawe-inligting en sluit af"
+
+#: src/nano.c:563
+msgid "Detect word boundaries more accurately"
+msgstr "Bespeur woordgrense meer akkuraat"
+
+#: src/nano.c:564
+msgid "-X <string>"
+msgstr "-X <string>"
+
+#: src/nano.c:564
+msgid "--wordchars=<string>"
+msgstr "--wordchars=<string>"
+
+#: src/nano.c:565
+msgid "Which other characters are word parts"
+msgstr "Watter ander karakters is woorddele"
+
+#: src/nano.c:568
+msgid "-Y <name>"
+msgstr "-Y <naam>"
+
+#: src/nano.c:568
+msgid "--syntax=<name>"
+msgstr "--syntax=<naam>"
+
+#: src/nano.c:569
+msgid "Syntax definition to use for coloring"
+msgstr "Sintaksisdefinisie om vir kleur te gebruik"
+
+#: src/nano.c:572
+msgid "Let Bsp and Del erase a marked region"
+msgstr "Laat Bsp en Del 'n gemerkte streek uitvee"
+
+#: src/nano.c:573
+msgid "When soft-wrapping, do it at whitespace"
+msgstr "Vou sag om by witspasie"
+
+#: src/nano.c:576
+msgid "Automatically hard-wrap overlong lines"
+msgstr "Vou te lang reëls outomaties hard om"
+
+#: src/nano.c:578
+msgid "Constantly show cursor position"
+msgstr "Wys wyserposisie voortdurend"
+
+#: src/nano.c:579
+msgid "Fix Backspace/Delete confusion problem"
+msgstr "Herstel Backspace/Delete-verwarring"
+
+#: src/nano.c:581
+msgid "Keep the line below the title bar empty"
+msgstr "Hou die reël onder die titelbalk leeg"
+
+#: src/nano.c:584
+msgid "-f <file>"
+msgstr "-f <lêer>"
+
+#: src/nano.c:584
+msgid "--rcfile=<file>"
+msgstr "--rcfile=<lêer>"
+
+#: src/nano.c:585
+msgid "Use only this file for configuring nano"
+msgstr "Gebruik slegs hierdie lêer om nano op te stel"
+
+#: src/nano.c:588
+msgid "Show cursor in file browser & help text"
+msgstr "Wys wyser in lêerblaaier & hulpteks"
+
+#: src/nano.c:590
+msgid "Show this help text and exit"
+msgstr "Wys hierdie hulpteks en sluit af"
+
+#: src/nano.c:592
+msgid "Automatically indent new lines"
+msgstr "Keep nuwe reëls outomaties in"
+
+#: src/nano.c:593
+msgid "Scroll per half-screen, not per line"
+msgstr "Rol per halwe skerm, nie per reël nie"
+
+#: src/nano.c:594
+msgid "Cut from cursor to end of line"
+msgstr "Knip van wyser tot einde van reël"
+
+#: src/nano.c:597
+msgid "Show line numbers in front of the text"
+msgstr "Wys reëlnommers voor die teks"
+
+#: src/nano.c:600
+msgid "Enable the use of the mouse"
+msgstr "Aktiveer die gebruik van die muis"
+
+#: src/nano.c:603
+msgid "Do not read the file (only write it)"
+msgstr "Moenie die lêer lees nie (skryf dit net)"
+
+#: src/nano.c:606
+msgid "-o <dir>"
+msgstr "-o <gids>"
+
+#: src/nano.c:606
+msgid "--operatingdir=<dir>"
+msgstr "--operatingdir=<gids>"
+
+#: src/nano.c:607
+msgid "Stay within this directory"
+msgstr ""
+
+#: src/nano.c:609
+msgid "Preserve XON (^Q) and XOFF (^S) keys"
+msgstr "Behou XON- (^Q) en XOFF- (^S) sleutels"
+
+#: src/nano.c:611
+msgid "Show a position+portion indicator"
+msgstr "Wys 'n posisie+gedeelte-aanwyser"
+
+#: src/nano.c:614
+msgid "-r <number>"
+msgstr "-r <getal>"
+
+#: src/nano.c:614
+msgid "--fill=<number>"
+msgstr "--fill=<getal>"
+
+#: src/nano.c:615
+msgid "Set width for hard-wrap and justify"
+msgstr "Stel breedte vir harde omvouing en uitvulling"
+
+#: src/nano.c:619
+msgid "-s <program>"
+msgstr "-s <program>"
+
+#: src/nano.c:619
+msgid "--speller=<program>"
+msgstr "--speller=<program>"
+
+#: src/nano.c:620
+msgid "Use this alternative spell checker"
+msgstr "Gebruik hierdie alternatiewe speltoetser"
+
+#: src/nano.c:622
+msgid "Save changes on exit, don't prompt"
+msgstr "Stoor veranderinge by uitgang, moenie vra nie"
+
+#: src/nano.c:624
+msgid "Save a file by default in Unix format"
+msgstr "Stoor 'n lêer by verstek in Unix-formaat"
+
+#: src/nano.c:626
+msgid "View mode (read-only)"
+msgstr "Kykmodus (leesalleen)"
+
+#: src/nano.c:628
+msgid "Don't hard-wrap long lines [default]"
+msgstr "Moenie lang reëls hard omvou nie [verstek]"
+
+#: src/nano.c:630
+msgid "Don't show the two help lines"
+msgstr "Moenie die twee hulpreëls wys nie"
+
+#: src/nano.c:632
+msgid "Make Ctrl+Right stop at word ends"
+msgstr "Laat Ctrl+Regs by woordeindes stop"
+
+#: src/nano.c:635
+msgid "List the names of available syntaxes"
+msgstr "Lys die name van beskikbare sintaksisse"
+
+#: src/nano.c:638
+msgid "Also try magic to determine syntax"
+msgstr "Probeer ook 'magic' om sintaksis te bepaal"
+
+#: src/nano.c:641
+msgid "Accept 'filename:linenumber' notation"
+msgstr "Aanvaar 'lêernaam:reëlnommer'-notasie"
+
+#: src/nano.c:642
+msgid "Show some states on the title bar"
+msgstr "Wys sommige toestande op die titelbalk"
+
+#: src/nano.c:643
+msgid "Show a feedback bar at the bottom"
+msgstr "Wys 'n terugvoerbalk onderaan"
+
+#: src/nano.c:644
+msgid "Hide all bars, use whole terminal"
+msgstr "Versteek alle balke, gebruik hele terminaal"
+
+#: src/nano.c:645
+msgid "Scroll only the current line sideways"
+msgstr "Rol slegs die huidige reël sywaarts"
+
+#: src/nano.c:647
+msgid "Use better-known key bindings"
+msgstr "Gebruik beter bekende sleutelbindings"
+
+#: src/nano.c:657
+#, c-format
+msgid " GNU nano, version %s\n"
+msgstr " GNU nano, weergawe %s\n"
+
+#. TRANSLATORS: The %s is the year of the latest release.
+#: src/nano.c:661
+#, c-format
+msgid " (C) %s the Free Software Foundation and various contributors\n"
+msgstr " (C) %s die Free Software Foundation en verskeie bydraers\n"
+
+#: src/nano.c:663
+#, c-format
+msgid " Compiled options:"
+msgstr " Gekompileerde opsies:"
+
+#: src/nano.c:798
+#, c-format
+msgid "Available syntaxes:\n"
+msgstr "Beskikbare sintaksisse:\n"
+
+#: src/nano.c:845
+msgid "Could not reconnect stdin to keyboard\n"
+msgstr "Kon nie stdin weer aan sleutelbord koppel nie\n"
+
+#: src/nano.c:863
+#, c-format
+msgid "Reading data from keyboard; type ^D or ^D^D to finish.\n"
+msgstr "Lees tans data van sleutelbord; tik ^D of ^D^D om klaar te maak.\n"
+
+#: src/nano.c:872
+#, c-format
+msgid "Failed to open stdin: %s"
+msgstr "Kon nie stdin oopmaak nie: %s"
+
+#: src/nano.c:954
+msgid "Received SIGHUP or SIGTERM\n"
+msgstr "SIGHUP of SIGTERM ontvang\n"
+
+#: src/nano.c:961
+#, c-format
+msgid "Sorry! Nano crashed!  Code: %d.  Please report a bug.\n"
+msgstr ""
+"Jammer! Nano het ineengestort!  Kode: %d.  Rapporteer asseblief 'n fout.\n"
+
+#: src/nano.c:977
+#, c-format
+msgid "Use \"fg\" to return to nano.\n"
+msgstr "Gebruik \"fg\" om na nano terug te keer.\n"
+
+#: src/nano.c:1120
+msgid "Current syntax determines Tab"
+msgstr "Huidige sintaksis bepaal Tab"
+
+#: src/nano.c:1147
+msgid "enabled"
+msgstr "geaktiveer"
+
+#: src/nano.c:1147
+msgid "disabled"
+msgstr "gedeaktiveer"
+
+#. TRANSLATORS: This refers to a sequence of escape codes
+#. * (from the keyboard) that nano does not recognize.
+#: src/nano.c:1290
+msgid "Unknown sequence"
+msgstr "Onbekende reeks"
+
+#: src/nano.c:1293 src/rcfile.c:871
+#, c-format
+msgid "Unknown function: %s"
+msgstr "Onbekende funksie: %s"
+
+#: src/nano.c:1295
+msgid "Missing }"
+msgstr "Ontbrekende }"
+
+#. TRANSLATORS: This refers to an unbound function key.
+#: src/nano.c:1300
+#, c-format
+msgid "Unbound key: F%i"
+msgstr "Ongebinde sleutel: F%i"
+
+#: src/nano.c:1303
+msgid "Unbound key"
+msgstr "Ongebinde sleutel"
+
+#: src/nano.c:1307
+#, c-format
+msgid "Unbindable key: M-^%c"
+msgstr "Onbindbare sleutel: M-^%c"
+
+#: src/nano.c:1312 src/nano.c:1315 src/nano.c:1319 src/nano.c:1322
+#, c-format
+msgid "Unbound key: %s%c"
+msgstr "Ongebinde sleutel: %s%c"
+
+#: src/nano.c:1317
+msgid "Unbindable key: ^["
+msgstr "Onbindbare sleutel: ^["
+
+#: src/nano.c:1457
+msgid "Flawed paste"
+msgstr "Gebrekkige plak"
+
+#: src/nano.c:1918 src/rcfile.c:1678
+#, c-format
+msgid "Guide column \"%s\" is invalid"
+msgstr "Gidskolom \"%s\" is ongeldig"
+
+#: src/nano.c:1964 src/rcfile.c:1683
+#, c-format
+msgid "Requested tab size \"%s\" is invalid"
+msgstr "Versoekte tabgrootte \"%s\" is ongeldig"
+
+#: src/nano.c:2068 src/rcfile.c:1666
+#, c-format
+msgid "Requested fill size \"%s\" is invalid"
+msgstr "Versoekte vulgrootte \"%s\" is ongeldig"
+
+#: src/nano.c:2143
+#, c-format
+msgid "Type '%s -h' for a list of available options.\n"
+msgstr "Tik '%s -h' vir 'n lys van beskikbare opsies.\n"
+
+#: src/nano.c:2154
+msgid "Standard output is not a terminal\n"
+msgstr "Standaarduitvoer is nie 'n terminaal nie\n"
+
+#: src/nano.c:2349
+#, c-format
+msgid "Bad quoting regex \"%s\": %s\n"
+msgstr "Slegte aanhalings-regex \"%s\": %s\n"
+
+#: src/nano.c:2527
+#, c-format
+msgid "Invalid search modifier '%c'"
+msgstr "Ongeldige soekwysiger '%c'"
+
+#: src/nano.c:2538
+msgid "Empty search string"
+msgstr "Leë soekstring"
+
+#: src/nano.c:2547 src/search.c:804
+msgid "Invalid line or column number"
+msgstr "Ongeldige reël- of kolomnommer"
+
+#: src/nano.c:2584
+msgid "Invalid number\n"
+msgstr "Ongeldige getal\n"
+
+#: src/nano.c:2633
+msgid "Standard input is not a terminal\n"
+msgstr "Standaardinvoer is nie 'n terminaal nie\n"
+
+#: src/nano.c:2652
+msgid "Can open just one file\n"
+msgstr "Kan net een lêer oopmaak\n"
+
+#: src/nano.c:2670
+msgid "Welcome to nano.  For basic help, type Ctrl+G."
+msgstr "Welkom by nano.  Vir basiese hulp, tik Ctrl+G."
+
+#: src/nano.c:2717
+msgid "Byte Order Mark"
+msgstr "Greepvolgordemerk"
+
+#. TRANSLATORS: For the next three strings, specify the starting letters
+#. * of the translations for "Yes"/"No"/"All".  The first letter of each of
+#. * these strings MUST be a single-byte letter; others may be multi-byte.
+#: src/prompt.c:665
+msgid "Yy"
+msgstr "JjYy"
+
+#: src/prompt.c:666
+msgid "Nn"
+msgstr "Nn"
+
+#: src/prompt.c:667
+msgid "Aa"
+msgstr "Aa"
+
+#: src/prompt.c:693
+msgid "Yes"
+msgstr "Ja"
+
+#: src/prompt.c:697
+msgid "No"
+msgstr "Nee"
+
+#: src/prompt.c:702
+msgid "All"
+msgstr "Alles"
+
+#: src/rcfile.c:245
+#, c-format
+msgid "Mistakes in '%s'"
+msgstr "Foute in '%s'"
+
+#: src/rcfile.c:249
+msgid "Problems with history file"
+msgstr "Probleme met geskiedenislêer"
+
+#: src/rcfile.c:253
+#, c-format
+msgid "Error in %s on line %zu: "
+msgstr "Fout in %s op reël %zu: "
+
+#: src/rcfile.c:620
+#, c-format
+msgid "Argument '%s' has an unterminated \""
+msgstr "Argument '%s' het 'n onafgeslote \""
+
+#: src/rcfile.c:641 src/rcfile.c:651
+msgid "Regex strings must begin and end with a \" character"
+msgstr "Regex-stringe moet met 'n \" karakter begin en eindig"
+
+#: src/rcfile.c:656
+msgid "Empty regex string"
+msgstr "Leë regex-string"
+
+#: src/rcfile.c:681 src/search.c:45
+#, c-format
+msgid "Bad regex \"%s\": %s"
+msgstr "Slegte regex \"%s\": %s"
+
+#: src/rcfile.c:701
+msgid "Missing syntax name"
+msgstr "Ontbrekende sintaksisnaam"
+
+#: src/rcfile.c:709
+msgid "Unpaired quote in syntax name"
+msgstr "Ongepaarde aanhalingsteken in sintaksisnaam"
+
+#: src/rcfile.c:721
+msgid "The \"none\" syntax is reserved"
+msgstr "Die \"none\"-sintaksis is gereserveer"
+
+#: src/rcfile.c:752
+msgid "The \"default\" syntax does not accept extensions"
+msgstr "Die \"default\"-sintaksis aanvaar nie uitbreidings nie"
+
+#: src/rcfile.c:770
+#, c-format
+msgid "Syntax \"%s\" has no color commands"
+msgstr "Sintaksis \"%s\" het geen kleuropdragte nie"
+
+#: src/rcfile.c:803
+msgid "Missing key name"
+msgstr "Ontbrekende sleutelnaam"
+
+#: src/rcfile.c:820 src/rcfile.c:827
+#, c-format
+msgid "Key name %s is invalid"
+msgstr "Sleutelnaam %s is ongeldig"
+
+#: src/rcfile.c:836
+msgid "Must specify a function to bind the key to"
+msgstr "Moet 'n funksie spesifiseer om die sleutel aan te bind"
+
+#. TRANSLATORS: Do not translate the word "all".
+#: src/rcfile.c:847
+msgid "Must specify a menu (or \"all\") in which to bind/unbind the key"
+msgstr ""
+"Moet 'n kieslys (of \"all\") spesifiseer waarin die sleutel gebind/ontbind "
+"word"
+
+#: src/rcfile.c:853
+#, c-format
+msgid "Unknown menu: %s"
+msgstr "Onbekende kieslys: %s"
+
+#: src/rcfile.c:910
+#, c-format
+msgid "Function '%s' does not exist in menu '%s'"
+msgstr "Funksie '%s' bestaan nie in kieslys '%s' nie"
+
+#: src/rcfile.c:920
+#, c-format
+msgid "Keystroke %s may not be rebound"
+msgstr "Toetsaanslag %s mag nie herbind word nie"
+
+#: src/rcfile.c:1004 src/rcfile.c:1595
+#, c-format
+msgid "Command '%s' not understood"
+msgstr "Opdrag '%s' nie verstaan nie"
+
+#: src/rcfile.c:1032
+msgid "Path is too long"
+msgstr "Pad is te lank"
+
+#: src/rcfile.c:1046
+#, c-format
+msgid "Error expanding %s: %s"
+msgstr "Fout met uitbreiding van %s: %s"
+
+#: src/rcfile.c:1116 src/rcfile.c:1127
+#, c-format
+msgid "Color '%s' takes no prefix"
+msgstr "Kleur '%s' neem geen voorvoegsel nie"
+
+#: src/rcfile.c:1135
+#, c-format
+msgid "Color \"%s\" not understood"
+msgstr "Kleur \"%s\" nie verstaan nie"
+
+#: src/rcfile.c:1151 src/rcfile.c:1162
+msgid "An attribute requires a subsequent comma"
+msgstr "'n Eienskap vereis 'n daaropvolgende komma"
+
+#: src/rcfile.c:1206
+msgid "Missing color name"
+msgstr "Ontbrekende kleurnaam"
+
+#: src/rcfile.c:1217 src/rcfile.c:1317
+#, c-format
+msgid "Missing regex string after '%s' command"
+msgstr "Ontbrekende regex-string na '%s'-opdrag"
+
+#: src/rcfile.c:1243
+msgid "\"start=\" requires a corresponding \"end=\""
+msgstr "\"start=\" vereis 'n ooreenstemmende \"end=\""
+
+#: src/rcfile.c:1306 src/rcfile.c:1576
+#, c-format
+msgid "A '%s' command requires a preceding 'syntax' command"
+msgstr "'n '%s'-opdrag vereis 'n voorafgaande 'syntax'-opdrag"
+
+#: src/rcfile.c:1312
+#, c-format
+msgid "The \"default\" syntax does not accept '%s' regexes"
+msgstr "Die \"default\"-sintaksis aanvaar nie '%s'-regexe nie"
+
+#: src/rcfile.c:1359
+#, c-format
+msgid "Missing argument after '%s'"
+msgstr "Ontbrekende argument na '%s'"
+
+#: src/rcfile.c:1369
+#, c-format
+msgid "Argument of '%s' lacks closing \""
+msgstr "Argument van '%s' kort sluitende \""
+
+#: src/rcfile.c:1419
+#, c-format
+msgid "No key is bound to function '%s' in menu '%s'.  Exiting.\n"
+msgstr ""
+"Geen sleutel is aan funksie '%s' in kieslys '%s' gebind nie.  Sluit af.\n"
+
+#: src/rcfile.c:1421
+msgid ""
+"If needed, use nano with the -I option to adjust your nanorc settings.\n"
+msgstr ""
+"Indien nodig, gebruik nano met die -I-opsie om jou nanorc-instellings aan te "
+"pas.\n"
+
+#: src/rcfile.c:1509
+#, c-format
+msgid "Could not find syntax \"%s\" to extend"
+msgstr "Kon nie sintaksis \"%s\" vind om uit te brei nie"
+
+#: src/rcfile.c:1566
+#, c-format
+msgid "Command '%s' not allowed in included file"
+msgstr "Opdrag '%s' nie toegelaat in ingeslote lêer nie"
+
+#: src/rcfile.c:1607
+msgid "Missing option"
+msgstr "Ontbrekende opsie"
+
+#: src/rcfile.c:1617
+#, c-format
+msgid "Unknown option: %s"
+msgstr "Onbekende opsie: %s"
+
+#: src/rcfile.c:1625
+#, c-format
+msgid "Put '%s %s' before first 'bind' command"
+msgstr ""
+
+#: src/rcfile.c:1643
+#, c-format
+msgid "Cannot unset option '%s'"
+msgstr "Kan nie opsie '%s' afskakel nie"
+
+#: src/rcfile.c:1648
+#, c-format
+msgid "Option '%s' requires an argument"
+msgstr "Opsie '%s' vereis 'n argument"
+
+#: src/rcfile.c:1688 src/rcfile.c:1699 src/rcfile.c:1704
+msgid "Non-blank characters required"
+msgstr "Nie-leë karakters vereis"
+
+#: src/rcfile.c:1690
+msgid "Even number of characters required"
+msgstr "Ewe aantal karakters vereis"
+
+#: src/rcfile.c:1721
+msgid "Two single-column characters required"
+msgstr "Twee enkelkolom-karakters vereis"
+
+#: src/rcfile.c:1773
+msgid "Specified rcfile does not exist\n"
+msgstr "Gespesifiseerde rc-lêer bestaan nie\n"
+
+#: src/rcfile.c:1792
+msgid "I can't find my home directory!  Wah!"
+msgstr "Ek kan nie my tuisgids vind nie!  Wê!"
+
+#. TRANSLATORS: The next four modify the search prompt.
+#: src/search.c:101
+msgid " [Case sensitive]"
+msgstr " [Hooflettergevoelig]"
+
+#: src/search.c:102
+msgid " [Reg.exp.]"
+msgstr " [Reg.uitdr.]"
+
+#: src/search.c:106
+msgid " (to replace) in selection"
+msgstr " (om te vervang) in seleksie"
+
+#: src/search.c:108
+msgid " (to replace)"
+msgstr " (om te vervang)"
+
+#. TRANSLATORS: This is shown when searching takes
+#. * more than half a second.
+#: src/search.c:233 src/search.c:306
+msgid "Searching..."
+msgstr "Soek tans..."
+
+#: src/search.c:415
+#, c-format
+msgid "\"%.*s%s\" not found"
+msgstr "\"%.*s%s\" nie gevind nie"
+
+#. TRANSLATORS: This is a prompt.
+#: src/search.c:601
+msgid "Replace this instance?"
+msgstr "Vervang hierdie voorkoms?"
+
+#. TRANSLATORS: This is a prompt.
+#: src/search.c:712
+msgid "Replace with"
+msgstr "Vervang met"
+
+#: src/search.c:742
+#, c-format
+msgid "Replaced %zd occurrence"
+msgid_plural "Replaced %zd occurrences"
+msgstr[0] "%zd voorkoms vervang"
+msgstr[1] "%zd voorkomste vervang"
+
+#. TRANSLATORS: This is a prompt.
+#: src/search.c:781
+msgid "Enter line number, column number"
+msgstr "Tik reëlnommer, kolomnommer"
+
+#: src/search.c:958
+msgid "Not a bracket"
+msgstr "Nie 'n hakie nie"
+
+#: src/search.c:1000
+msgid "No matching bracket"
+msgstr "Geen bypassende hakie nie"
+
+#: src/search.c:1019
+msgid "Placed anchor"
+msgstr "Anker geplaas"
+
+#: src/search.c:1021
+msgid "Removed anchor"
+msgstr "Anker verwyder"
+
+#: src/search.c:1040
+msgid "Jumped to anchor"
+msgstr "Na anker gespring"
+
+#: src/search.c:1042
+msgid "This is the only anchor"
+msgstr "Dit is die enigste anker"
+
+#: src/search.c:1044
+msgid "There are no anchors"
+msgstr "Daar is geen ankers nie"
+
+#: src/text.c:43
+msgid "Mark Set"
+msgstr "Merk gestel"
+
+#: src/text.c:46
+msgid "Mark Unset"
+msgstr "Merk ongestel"
+
+#: src/text.c:376
+msgid "Commenting is not supported for this file type"
+msgstr "Kommentaar word nie vir hierdie lêertipe ondersteun nie"
+
+#: src/text.c:386
+msgid "Cannot comment past end of file"
+msgstr "Kan nie verby die einde van die lêer kommentaar byvoeg nie"
+
+#: src/text.c:506
+msgid "Nothing to undo"
+msgstr "Niks om te ontdoen nie"
+
+#. TRANSLATORS: The next thirteen strings describe actions
+#. * that are undone or redone.  They are all nouns, not verbs.
+#: src/text.c:517 src/text.c:577 src/text.c:702 src/text.c:762
+msgid "addition"
+msgstr "byvoeging"
+
+#: src/text.c:525 src/text.c:714
+msgid "line break"
+msgstr "reëlbreuk"
+
+#: src/text.c:542 src/text.c:724
+msgid "deletion"
+msgstr "skrapping"
+
+#: src/text.c:552 src/text.c:730
+msgid "line join"
+msgstr "reëlsamevoeging"
+
+#: src/text.c:569 src/text.c:746
+msgid "replacement"
+msgstr "vervanging"
+
+#: src/text.c:587 src/text.c:766
+msgid "erasure"
+msgstr "uitwissing"
+
+#. TRANSLATORS: Remember: these are nouns, NOT verbs.
+#: src/text.c:593 src/text.c:771
+msgid "cut"
+msgstr "knipsel"
+
+#: src/text.c:597 src/text.c:775
+msgid "paste"
+msgstr "plakking"
+
+#: src/text.c:604 src/text.c:779
+msgid "insertion"
+msgstr "invoeging"
+
+#: src/text.c:633 src/text.c:802
+msgid "indent"
+msgstr "inkeping"
+
+#: src/text.c:637 src/text.c:806
+msgid "unindent"
+msgstr "ontkeping"
+
+#: src/text.c:642 src/text.c:811
+msgid "comment"
+msgstr "kommentaar"
+
+#: src/text.c:646 src/text.c:815
+msgid "uncomment"
+msgstr "kommentaarverwydering"
+
+#: src/text.c:654
+#, c-format
+msgid "Undid %s"
+msgstr "%s ontdoen"
+
+#: src/text.c:689
+msgid "Nothing to redo"
+msgstr "Niks om te herdoen nie"
+
+#: src/text.c:823
+#, c-format
+msgid "Redid %s"
+msgstr "%s herdoen"
+
+#. TRANSLATORS: This one goes with Undid/Redid messages.
+#: src/text.c:1782 src/text.c:2002
+msgid "justification"
+msgstr "uitvulling"
+
+#: src/text.c:1793 src/text.c:2131
+msgid "Selection is empty"
+msgstr "Seleksie is leeg"
+
+#: src/text.c:2006
+msgid "Justified selection"
+msgstr "Seleksie uitgevul"
+
+#: src/text.c:2010
+msgid "Justified file"
+msgstr "Lêer uitgevul"
+
+#: src/text.c:2012
+msgid "Justified paragraph"
+msgstr "Paragraaf uitgevul"
+
+#: src/text.c:2134
+msgid "Buffer is empty"
+msgstr "Buffer is leeg"
+
+#: src/text.c:2146
+msgid "Invoking formatter..."
+msgstr "Roep tans formateerder op..."
+
+#: src/text.c:2183 src/text.c:2534 src/text.c:2536 src/text.c:2538
+#: src/text.c:2787
+#, c-format
+msgid "Error invoking '%s'"
+msgstr "Fout met oproep van '%s'"
+
+#: src/text.c:2187
+#, c-format
+msgid "Program '%s' complained"
+msgstr "Program '%s' het gekla"
+
+#: src/text.c:2195
+msgid "Nothing changed"
+msgstr "Niks het verander nie"
+
+#. TRANSLATORS: The next two go with Undid/Redid messages.
+#: src/text.c:2220
+msgid "spelling correction"
+msgstr "spellingkorreksie"
+
+#: src/text.c:2220
+msgid "formatting"
+msgstr "formatering"
+
+#: src/text.c:2238 src/text.c:2542
+msgid "Finished checking spelling"
+msgstr "Klaar met speltoetsing"
+
+#: src/text.c:2240
+msgid "Buffer has been processed"
+msgstr "Buffer is verwerk"
+
+#: src/text.c:2284
+#, c-format
+msgid "Unfindable word: %s"
+msgstr "Onvindbare woord: %s"
+
+#. TRANSLATORS: This is a prompt.
+#: src/text.c:2303
+msgid "Edit a replacement"
+msgstr "Redigeer 'n vervanging"
+
+#. TRANSLATORS: Shown after fixing misspellings in one word.
+#: src/text.c:2316
+msgid "Next word..."
+msgstr "Volgende woord..."
+
+#: src/text.c:2369
+msgid "Invoking spell checker..."
+msgstr "Roep tans speltoetser op..."
+
+#: src/text.c:2454 src/text.c:2693
+msgid "Could not get size of pipe buffer"
+msgstr "Kon nie grootte van pypbuffer kry nie"
+
+#: src/text.c:2540 src/text.c:2792
+#, c-format
+msgid "Error reading pipe: %s"
+msgstr "Fout met lees van pyp: %s"
+
+#: src/text.c:2628
+msgid "No linter is defined for this type of file"
+msgstr "Geen linter is vir hierdie tipe lêer gedefinieer nie"
+
+#: src/text.c:2638
+msgid "Save modified buffer before linting?"
+msgstr "Stoor gewysigde buffer voor die linter loop?"
+
+#: src/text.c:2655
+msgid "Invoking linter..."
+msgstr "Roep tans linter op..."
+
+#: src/text.c:2797
+#, c-format
+msgid "Zero messages from '%s'"
+msgstr "Nul boodskappe van '%s'"
+
+#: src/text.c:2832
+#, c-format
+msgid "Message for '%s'. Open this file? "
+msgstr ""
+
+#: src/text.c:2868
+msgid "No messages for this file"
+msgstr "Geen boodskappe vir hierdie lêer nie"
+
+#: src/text.c:2918
+msgid "At first message"
+msgstr "By eerste boodskap"
+
+#: src/text.c:2928
+msgid "At last message"
+msgstr "By laaste boodskap"
+
+#: src/text.c:2970
+msgid "No formatter is defined for this type of file"
+msgstr "Geen formateerder is vir hierdie tipe lêer gedefinieer nie"
+
+#: src/text.c:3045
+#, c-format
+msgid "%s%zd %s,  %zu %s,  %zu %s"
+msgstr "%s%zd %s,  %zu %s,  %zu %s"
+
+#: src/text.c:3046
+msgid "In Selection:  "
+msgstr "In seleksie:  "
+
+#: src/text.c:3047
+msgid "line"
+msgid_plural "lines"
+msgstr[0] "reël"
+msgstr[1] "reëls"
+
+#: src/text.c:3048
+msgid "word"
+msgid_plural "words"
+msgstr[0] "woord"
+msgstr[1] "woorde"
+
+#: src/text.c:3049
+msgid "character"
+msgid_plural "characters"
+msgstr[0] "karakter"
+msgstr[1] "karakters"
+
+#. TRANSLATORS: Shown when the next keystroke will be inserted verbatim.
+#: src/text.c:3067
+msgid "Verbatim Input"
+msgstr "Letterlike invoer"
+
+#. TRANSLATORS: An invalid verbatim Unicode code was typed.
+#: src/text.c:3091
+msgid "Invalid code"
+msgstr "Ongeldige kode"
+
+#. TRANSLATORS: Shown when no text is directly left of the cursor.
+#: src/text.c:3178
+msgid "No word fragment"
+msgstr "Geen woordfragment nie"
+
+#: src/text.c:3281
+msgid "No further matches"
+msgstr "Geen verdere treffers nie"
+
+#. TRANSLATORS: Shown when there are zero possible completions.
+#: src/text.c:3284
+msgid "No matches"
+msgstr "Geen treffers nie"
+
+#: src/utils.c:288 src/utils.c:299
+msgid "Nano is out of memory!\n"
+msgstr "Nano het nie meer geheue nie!\n"
+
+#: src/winio.c:93
+msgid "Recording a macro..."
+msgstr "Neem tans 'n makro op..."
+
+#: src/winio.c:103
+msgid "Stopped recording"
+msgstr "Opname gestop"
+
+#: src/winio.c:123
+msgid "Cannot run macro while recording"
+msgstr "Kan nie makro uitvoer terwyl opgeneem word nie"
+
+#: src/winio.c:129
+msgid "Macro is empty"
+msgstr "Makro is leeg"
+
+#: src/winio.c:144
+msgid "Too much input at once\n"
+msgstr "Te veel invoer op een slag\n"
+
+#: src/winio.c:257
+msgid "Too many errors from stdin\n"
+msgstr "Te veel foute van stdin\n"
+
+#. TRANSLATORS: This is shown while a six-digit hexadecimal
+#. * Unicode character code (%s) is being typed in.
+#: src/winio.c:1420
+#, c-format
+msgid "Unicode Input: %s"
+msgstr "Unicode-invoer: %s"
+
+#. TRANSLATORS: The next five are "labels" in the title bar.
+#: src/winio.c:2034
+msgid "Linting --"
+msgstr "Lint tans --"
+
+#: src/winio.c:2040
+msgid "DIR:"
+msgstr "GIDS:"
+
+#: src/winio.c:2060
+msgid "View"
+msgstr "Kyk"
+
+#: src/winio.c:2066 src/winio.c:2070
+msgid "Modified"
+msgstr "Gewysig"
+
+#: src/winio.c:2068
+msgid "Restricted"
+msgstr "Beperk"
+
+#: src/winio.c:2165
+msgid "(nameless)"
+msgstr "(naamloos)"
+
+#: src/winio.c:2199
+#, c-format
+msgid " (%zu line)"
+msgid_plural " (%zu lines)"
+msgstr[0] " (%zu reël)"
+msgstr[1] " (%zu reëls)"
+
+#: src/winio.c:2201
+#, c-format
+msgid " (%zu line, %s)"
+msgid_plural " (%zu lines, %s)"
+msgstr[0] " (%zu reël, %s)"
+msgstr[1] " (%zu reëls, %s)"
+
+#: src/winio.c:3510
+#, c-format
+msgid "line %*zd/%zd (%2d%%), col %2zu/%2zu (%3d%%), char %*zu/%zu (%2d%%)"
+msgstr "reël %*zd/%zd (%2d%%), kol %2zu/%2zu (%3d%%), kar %*zu/%zu (%2d%%)"
+
+#: src/winio.c:3664
+msgid "The nano text editor"
+msgstr "Die nano-teksredigeerder"
+
+#: src/winio.c:3665
+msgid "version"
+msgstr "weergawe"
+
+#: src/winio.c:3666
+msgid "Brought to you by:"
+msgstr "Aangebied deur:"
+
+#: src/winio.c:3667
+msgid "Special thanks to:"
+msgstr "Spesiale dank aan:"
+
+#: src/winio.c:3668
+msgid "The Free Software Foundation"
+msgstr "Die Free Software Foundation"
+
+#: src/winio.c:3669
+msgid "the many translators and the TP"
+msgstr "die vele vertalers en die TP"
+
+#: src/winio.c:3670
+msgid "For ncurses:"
+msgstr "Vir ncurses:"
+
+#: src/winio.c:3671
+msgid "and anyone else we forgot..."
+msgstr "en enigiemand anders wat ons vergeet het..."
+
+#: src/winio.c:3672
+msgid "Thank you for using nano!"
+msgstr "Dankie dat jy nano gebruik!"
+
+#: lib/getopt.c:283
+#, c-format
+msgid "%s: option '%s%s' is ambiguous\n"
+msgstr "%s: opsie '%s%s' is dubbelsinnig\n"
+
+#: lib/getopt.c:289
+#, c-format
+msgid "%s: option '%s%s' is ambiguous; possibilities:"
+msgstr "%s: opsie '%s%s' is dubbelsinnig; moontlikhede:"
+
+#: lib/getopt.c:323
+#, c-format
+msgid "%s: unrecognized option '%s%s'\n"
+msgstr "%s: onherkende opsie '%s%s'\n"
+
+#: lib/getopt.c:349
+#, c-format
+msgid "%s: option '%s%s' doesn't allow an argument\n"
+msgstr "%s: opsie '%s%s' laat nie 'n argument toe nie\n"
+
+#: lib/getopt.c:364
+#, c-format
+msgid "%s: option '%s%s' requires an argument\n"
+msgstr "%s: opsie '%s%s' vereis 'n argument\n"
+
+#: lib/getopt.c:624
+#, c-format
+msgid "%s: invalid option -- '%c'\n"
+msgstr "%s: ongeldige opsie -- '%c'\n"
+
+#: lib/getopt.c:639 lib/getopt.c:685
+#, c-format
+msgid "%s: option requires an argument -- '%c'\n"
+msgstr "%s: opsie vereis 'n argument -- '%c'\n"
+
+#: lib/regcomp.c:128
+msgid "Success"
+msgstr "Sukses"
+
+#: lib/regcomp.c:131
+msgid "No match"
+msgstr "Geen treffer nie"
+
+#: lib/regcomp.c:134
+msgid "Invalid regular expression"
+msgstr "Ongeldige gewone uitdrukking"
+
+#: lib/regcomp.c:137
+msgid "Invalid collation character"
+msgstr "Ongeldige kollasiekarakter"
+
+#: lib/regcomp.c:140
+msgid "Invalid character class name"
+msgstr "Ongeldige karakterklasnaam"
+
+#: lib/regcomp.c:143
+msgid "Trailing backslash"
+msgstr "Agterste trustreep"
+
+#: lib/regcomp.c:146
+msgid "Invalid back reference"
+msgstr "Ongeldige terugverwysing"
+
+#: lib/regcomp.c:149
+msgid "Unmatched [, [^, [:, [., or [="
+msgstr "Ongepaarde [, [^, [:, [., of [="
+
+#: lib/regcomp.c:152
+msgid "Unmatched ( or \\("
+msgstr "Ongepaarde ( of \\("
+
+#: lib/regcomp.c:155
+msgid "Unmatched \\{"
+msgstr "Ongepaarde \\{"
+
+#: lib/regcomp.c:158
+msgid "Invalid content of \\{\\}"
+msgstr "Ongeldige inhoud van \\{\\}"
+
+#: lib/regcomp.c:161
+msgid "Invalid range end"
+msgstr "Ongeldige bereikeinde"
+
+#: lib/regcomp.c:164
+msgid "Memory exhausted"
+msgstr "Geheue uitgeput"
+
+#: lib/regcomp.c:167
+msgid "Invalid preceding regular expression"
+msgstr "Ongeldige voorafgaande gewone uitdrukking"
+
+#: lib/regcomp.c:170
+msgid "Premature end of regular expression"
+msgstr "Voortydige einde van gewone uitdrukking"
+
+#: lib/regcomp.c:173
+msgid "Regular expression too big"
+msgstr "Gewone uitdrukking te groot"
+
+#: lib/regcomp.c:176
+msgid "Unmatched ) or \\)"
+msgstr "Ongepaarde ) of \\)"
+
+#: lib/regcomp.c:680
+msgid "No previous regular expression"
+msgstr "Geen vorige gewone uitdrukking nie"

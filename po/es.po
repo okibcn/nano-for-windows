@@ -10,11 +10,11 @@
 # Antonio Ceballos <aceballos@gmail.com>, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: nano-9.3-pre1\n"
+"Project-Id-Version: nano-9.4-pre1\n"
 "Report-Msgid-Bugs-To: nano-devel@gnu.org\n"
-"POT-Creation-Date: 2026-10-21 08:38+0200\n"
-"PO-Revision-Date: 2026-10-11 12:28+0200\n"
-"Last-Translator: Benno Schulenberg <vertaling@coevern.nl>\n"
+"POT-Creation-Date: 2026-12-17 08:26+0100\n"
+"PO-Revision-Date: 2026-12-12 10:20+0200\n"
+"Last-Translator: Antonio Ceballos <aceballos@gmail.com>\n"
 "Language-Team: Spanish <es@tp.org.es>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
@@ -57,9 +57,9 @@ msgstr "Buscar"
 msgid " [Backwards]"
 msgstr " [hacia atrás]"
 
-#: src/browser.c:322 src/browser.c:563 src/files.c:1120 src/files.c:1213
-#: src/files.c:2101 src/nano.c:321 src/search.c:113 src/search.c:292
-#: src/search.c:726 src/search.c:793 src/text.c:2640 src/text.c:2841
+#: src/browser.c:322 src/browser.c:563 src/files.c:1098 src/files.c:1191
+#: src/files.c:2080 src/nano.c:321 src/search.c:113 src/search.c:292
+#: src/search.c:726 src/search.c:793 src/text.c:2641 src/text.c:2838
 #: src/winio.c:98
 msgid "Cancelled"
 msgstr "Cancelado"
@@ -93,14 +93,14 @@ msgstr "No se puede salir de %s"
 msgid "Can't move up a directory"
 msgstr "No se puede ascender de directorio"
 
-#: src/browser.c:616 src/files.c:877 src/files.c:883 src/files.c:1767
-#: src/files.c:1779 src/history.c:264 src/history.c:292 src/history.c:399
-#: src/history.c:453 src/rcfile.c:916 src/rcfile.c:1701
+#: src/browser.c:616 src/files.c:857 src/files.c:863 src/files.c:1747
+#: src/files.c:1759 src/history.c:265 src/history.c:293 src/history.c:400
+#: src/history.c:454 src/rcfile.c:970 src/rcfile.c:1751
 #, c-format
 msgid "Error reading %s: %s"
 msgstr "Error leyendo «%s»: %s"
 
-#: src/browser.c:643 src/help.c:506
+#: src/browser.c:643 src/help.c:496
 msgid "Paste is ignored"
 msgstr "Pegado es ignorado"
 
@@ -113,64 +113,68 @@ msgstr "El directorio de trabajo ha desaparecido"
 msgid "Unknown syntax name: %s"
 msgstr "Nombre de sintaxis desconocido: %s"
 
-#: src/color.c:196
+#: src/color.c:191
 #, c-format
 msgid "magic_load() failed: %s"
 msgstr "magic_load() ha fallado: %s"
 
-#: src/color.c:200
+#: src/color.c:195
 #, c-format
 msgid "magic_file(%s) failed: %s"
 msgstr "magic_file(%s) ha fallado: %s"
 
-#: src/cut.c:173 src/cut.c:237 src/cut.c:571
+#: src/cut.c:155 src/help.c:574
+msgid "^F = Ctrl+F    M-F = Alt+F"
+msgstr "^F = Ctrl+F    M-F = Alt+F"
+
+#: src/cut.c:178 src/cut.c:242 src/cut.c:572
 msgid "Nothing was cut"
 msgstr "No se ha cortado nada"
 
-#: src/cut.c:621 src/cut.c:675
+#: src/cut.c:622 src/cut.c:676
 msgid "Copied nothing"
 msgstr "No se ha copiado nada"
 
-#: src/cut.c:740
+#: src/cut.c:741
 msgid "Cutbuffer is empty"
 msgstr "El búfer de cortado está vacío"
 
-#: src/files.c:134
+#: src/files.c:135
 #, c-format
 msgid "Error deleting lock file %s: %s"
 msgstr "Error al eliminar el fichero de bloqueo «%s»: %s"
 
 #. TRANSLATORS: Keep the next seven messages at most 76 characters.
-#: src/files.c:162
+#: src/files.c:163
 msgid "Couldn't determine my identity for lock file"
 msgstr "No se pudo determinar mi identidad para el fichero de bloqueo"
 
-#: src/files.c:167
+#: src/files.c:168
 #, c-format
 msgid "Couldn't determine hostname: %s"
 msgstr "No se pudo determinar el nombre del equipo: %s"
 
-#: src/files.c:183 src/files.c:225
+#: src/files.c:184 src/files.c:226
 #, c-format
 msgid "Error writing lock file %s: %s"
 msgstr "Error al escribir el fichero de bloqueo «%s»: %s"
 
-#: src/files.c:251
+#: src/files.c:252
 msgid "Someone else is also editing this file"
 msgstr "Hay alguien más editando este mismo fichero"
 
-#: src/files.c:260
+#: src/files.c:261
 #, c-format
 msgid "Error opening lock file %s: %s"
 msgstr "Error al abrir el fichero de bloqueo «%s»: %s"
 
-#: src/files.c:274
+#: src/files.c:275
 #, c-format
 msgid "Bad lock file is ignored: %s"
 msgstr "Se descarta fichero de bloqueo incorrecto: %s"
 
 #. TRANSLATORS: The second %s is the name of the user, the third that of the editor.
-#: src/files.c:295
+#: src/files.c:296
 #, c-format
 msgid "File %s is being edited by %s (with %s, PID %s); open anyway?"
 msgstr ""
@@ -203,1231 +207,1231 @@ msgstr "No hay acceso a la ruta «%s»"
 msgid "Directory '%s' is not writable"
 msgstr "El directorio «%s» no es de escritura"
 
-#: src/files.c:399
+#: src/files.c:397
 #, c-format
 msgid "Can't read file from outside of %s"
 msgstr "No se puede leer un fichero desde fuera de %s"
 
 # Aquí pegaría poner "El fichero...", como en el mensaje siguiente. sv
-#: src/files.c:409 src/rcfile.c:892
+#: src/files.c:405 src/rcfile.c:946
 #, c-format
 msgid "'%s' is a directory"
 msgstr "«%s» es un directorio"
 
-#: src/files.c:414 src/rcfile.c:893
+#: src/files.c:409 src/rcfile.c:947
 #, c-format
 msgid "'%s' is a device file"
 msgstr "«%s» es un fichero de dispositivo"
 
-#: src/files.c:420
+#: src/files.c:414
 #, c-format
 msgid "'%s' is a FIFO"
 msgstr "«%s» es una FIFO"
 
-#: src/files.c:426
+#: src/files.c:419
 #, c-format
 msgid "'%s' is meant to be read-only"
-msgstr "«%s» está pensado para solo lectura"
+msgstr "«%s» está pensado para sólo lectura"
 
-#: src/files.c:429
+#: src/files.c:422
 #, c-format
 msgid "'%s' is an invalid filename"
 msgstr "«%s» no es un nombre de fichero válido"
 
 #. TRANSLATORS: First %s is file name, second %s is file format.
-#: src/files.c:541
+#: src/files.c:528
 #, c-format
 msgid "%s -- %zu line (%s)"
 msgid_plural "%s -- %zu lines (%s)"
 msgstr[0] "%s -- %zu línea (%s)"
 msgstr[1] "%s -- %zu líneas (%s)"
 
-#: src/files.c:543 src/files.c:548 src/global.c:1147 src/winio.c:2056
+#: src/files.c:530 src/files.c:535 src/global.c:1238 src/winio.c:2055
 msgid "New Buffer"
 msgstr "Búfer nuevo"
 
-#: src/files.c:543 src/winio.c:2203
+#: src/files.c:530 src/winio.c:2202
 msgid "DOS"
 msgstr "DOS"
 
-#: src/files.c:546
+#: src/files.c:533
 #, c-format
 msgid "%s -- %zu line"
 msgid_plural "%s -- %zu lines"
 msgstr[0] "%s -- %zu línea"
 msgstr[1] "%s -- %zu líneas"
 
-#: src/files.c:556
+#: src/files.c:543
 msgid "No more open file buffers"
 msgstr "No hay más búferes de ficheros abiertos"
 
-#: src/files.c:770 src/files.c:875 src/files.c:1817
+#: src/files.c:758 src/files.c:855 src/files.c:1797
 msgid "Interrupted"
 msgstr "Interrumpido"
 
-#: src/files.c:795
+#: src/files.c:783
 #, c-format
 msgid "File '%s' is unwritable"
 msgstr "El fichero «%s» no es de escritura"
 
 #. TRANSLATORS: Keep the next two messages at most 78 characters.
-#: src/files.c:801
+#: src/files.c:789
 #, c-format
 msgid "Read %zu line (converted from DOS format)"
 msgid_plural "Read %zu lines (converted from DOS format)"
 msgstr[0] "%zu línea leída (convertida desde formato DOS)"
 msgstr[1] "%zu líneas leídas (convertidas desde formato DOS)"
 
-#: src/files.c:805
+#: src/files.c:793
 #, c-format
 msgid "Read %zu line"
 msgid_plural "Read %zu lines"
 msgstr[0] "%zu línea leída"
 msgstr[1] "%zu líneas leídas"
 
-#: src/files.c:849
+#: src/files.c:829
 msgid "New File"
 msgstr "Nuevo fichero"
 
-#: src/files.c:852
+#: src/files.c:832
 #, c-format
-msgid "File \"%s\" not found"
+msgid "File '%s' not found"
 msgstr "No se ha encontrado el fichero «%s»"
 
-#: src/files.c:859
+#: src/files.c:839
 msgid "Reading from FIFO..."
 msgstr "Leyendo de FIFO..."
 
-#: src/files.c:887
+#: src/files.c:867
 msgid "Reading..."
 msgstr "Leyendo..."
 
-#: src/files.c:994 src/text.c:2365 src/text.c:2648
+#: src/files.c:972 src/text.c:2365 src/text.c:2649
 #, c-format
 msgid "Could not create pipe: %s"
 msgstr "No se pudo crear una tubería («pipe»): %s"
 
-#: src/files.c:1035 src/files.c:1079 src/text.c:2179 src/text.c:2445
-#: src/text.c:2683
+#: src/files.c:1013 src/files.c:1057 src/text.c:2179 src/text.c:2445
+#: src/text.c:2684
 #, c-format
 msgid "Could not fork: %s"
 msgstr "No se pudo crear otro proceso: %s"
 
-#: src/files.c:1040
+#: src/files.c:1018
 msgid "Executing..."
 msgstr "Ejecutando..."
 
 #. TRANSLATORS: This one goes with Undid/Redid messages.
-#: src/files.c:1060 src/files.c:1110
+#: src/files.c:1038 src/files.c:1088
 msgid "filtering"
 msgstr "filtrado"
 
-#: src/files.c:1103
+#: src/files.c:1081
 #, c-format
 msgid "Failed to open pipe: %s"
 msgstr "No se ha podido abrir la tubería: %s"
 
-#: src/files.c:1121
+#: src/files.c:1099
 #, c-format
 msgid "Error: %s"
 msgstr "Error: %s"
 
-#: src/files.c:1126
+#: src/files.c:1104
 msgid "Piping failed"
 msgstr "Fallo en la tubería"
 
 #. TRANSLATORS: The next six messages are prompts.
-#: src/files.c:1175
+#: src/files.c:1153
 msgid "Command to execute in new buffer"
 msgstr "Ejecutar la orden en un nuevo búfer"
 
-#: src/files.c:1178
+#: src/files.c:1156
 msgid "Command to execute"
 msgstr "Ejecutar la orden"
 
-#: src/files.c:1186
+#: src/files.c:1164
 #, c-format
 msgid "File to read unconverted into new buffer [from %s]"
 msgstr "Fichero para leer sin convertir en un nuevo búfer [desde %s]"
 
-#: src/files.c:1189
+#: src/files.c:1167
 #, c-format
 msgid "File to read into new buffer [from %s]"
 msgstr "Fichero para leer en un nuevo búfer [desde %s]"
 
-#: src/files.c:1194
+#: src/files.c:1172
 #, c-format
 msgid "File to insert unconverted [from %s]"
 msgstr "Fichero para insertar sin convertir [desde %s]"
 
-#: src/files.c:1197
+#: src/files.c:1175
 #, c-format
 msgid "File to insert [from %s]"
 msgstr "Fichero que insertar [desde %s]"
 
-#: src/files.c:1469
+#: src/files.c:1451
 #, c-format
 msgid "Invalid operating directory: %s\n"
 msgstr "Directorio de operación no válido: %s\n"
 
-#: src/files.c:1512
+#: src/files.c:1494
 #, c-format
 msgid "Invalid backup directory: %s\n"
 msgstr "Directorio de respaldo no válido: %s\n"
 
-#: src/files.c:1563
+#: src/files.c:1545
 msgid "Making backup..."
 msgstr "Haciendo copia de respaldo..."
 
-#: src/files.c:1595
+#: src/files.c:1577
 msgid "Too many existing backup files"
 msgstr "Demasiados ficheros de respaldo existentes"
 
-#: src/files.c:1643
+#: src/files.c:1625
 msgid "Cannot read original file"
 msgstr "No se puede leer el fichero original"
 
-#: src/files.c:1677
+#: src/files.c:1659
 msgid "Cannot make regular backup"
 msgstr "No se puede hacer copia de respaldo normal"
 
-#: src/files.c:1678
+#: src/files.c:1660
 msgid "Trying again in your home directory"
 msgstr "Intentando de nuevo en su directorio de inicio"
 
-#: src/files.c:1690
+#: src/files.c:1672
 msgid "Cannot make backup"
 msgstr "No se puede hacer copia de respaldo"
 
 #. TRANSLATORS: Try to keep this message at most 76 characters.
-#: src/files.c:1701
+#: src/files.c:1683
 msgid "Cannot make backup; continue and save actual file? "
 msgstr ""
 "No se puede hacer copia de respaldo; ¿continuar y guardar el fichero real?"
 
 #. TRANSLATORS: The %s is the reason of failure.
-#: src/files.c:1706
+#: src/files.c:1688
 #, c-format
 msgid "Cannot make backup: %s"
 msgstr "No se puede hacer copia de respaldo: %s"
 
-#: src/files.c:1741
+#: src/files.c:1721
 #, c-format
 msgid "Can't write outside of %s"
 msgstr "No se puede escribir fuera de %s"
 
-#: src/files.c:1760 src/files.c:1819 src/files.c:1830 src/files.c:1851
-#: src/files.c:1871 src/files.c:1894 src/files.c:1905 src/files.c:1912
-#: src/history.c:331 src/history.c:342 src/history.c:345 src/history.c:470
-#: src/history.c:484 src/history.c:498 src/history.c:504
+#: src/files.c:1740 src/files.c:1799 src/files.c:1810 src/files.c:1831
+#: src/files.c:1851 src/files.c:1874 src/files.c:1885 src/files.c:1892
+#: src/history.c:332 src/history.c:343 src/history.c:346 src/history.c:471
+#: src/history.c:485 src/history.c:499 src/history.c:505
 #, c-format
 msgid "Error writing %s: %s"
 msgstr "Error al escribir «%s»: %s"
 
-#: src/files.c:1783 src/text.c:2570 src/text.c:2983
+#: src/files.c:1763 src/text.c:2570 src/text.c:2984
 #, c-format
 msgid "Error writing temp file: %s"
 msgstr "Error al escribir en fichero temporal: %s"
 
-#: src/files.c:1790
+#: src/files.c:1770
 msgid "Writing to FIFO..."
 msgstr "Escribiendo en FIFO..."
 
-#: src/files.c:1837
+#: src/files.c:1817
 msgid "Writing..."
 msgstr "Escribiendo..."
 
-#: src/files.c:1890
+#: src/files.c:1870
 #, c-format
 msgid "Error reading temp file: %s"
 msgstr "Error al leer el fichero temporal: %s"
 
 #. TRANSLATORS: This warns for data loss when the disk is full.
-#: src/files.c:1919
+#: src/files.c:1899
 msgid "File on disk has been truncated!"
 msgstr "¡El fichero en disco se ha truncado!"
 
 #. TRANSLATORS: This is a suggestion to the user,
 #. * where "resume" means resuming from suspension.
 #. * Try to keep this at most 76 characters.
-#: src/files.c:1924
+#: src/files.c:1904
 msgid "Maybe ^T^Z, make room on disk, resume, then ^S^X"
 msgstr ""
 "Puede probar ^T^Z, hacer sitio en el disco, reanudar y, finalmente, ^S^X"
 
-#: src/files.c:1984
+#: src/files.c:1964
 #, c-format
 msgid "Wrote %zu line"
 msgid_plural "Wrote %zu lines"
 msgstr[0] "%zu línea escrita"
 msgstr[1] "%zu líneas escritas"
 
-#: src/files.c:2066
+#: src/files.c:2045
 msgid " [DOS Format]"
 msgstr " [Formato DOS]"
 
-#: src/files.c:2067
+#: src/files.c:2046
 msgid " [Backup]"
 msgstr " [Respaldo]"
 
 #. TRANSLATORS: The next six strings are prompts.
-#: src/files.c:2074
+#: src/files.c:2053
 msgid "Prepend Selection to File"
 msgstr "Anteponer selección al fichero"
 
-#: src/files.c:2075
+#: src/files.c:2054
 msgid "Append Selection to File"
 msgstr "Añadir selección al fichero"
 
-#: src/files.c:2076
+#: src/files.c:2055
 msgid "Write Selection to File"
 msgstr "Escribir selección al fichero"
 
 #. TRANSLATORS: Next three prompts are analogous to the above three.
-#: src/files.c:2079
+#: src/files.c:2058
 msgid "Prepend to File"
 msgstr "Anteponer al fichero"
 
-#: src/files.c:2079
+#: src/files.c:2058
 msgid "Append to File"
 msgstr "Añadir al fichero"
 
-#: src/files.c:2082
+#: src/files.c:2061
 msgid "Write to File"
 msgstr "Escribir al fichero"
 
 #. TRANSLATORS: Concisely say the screen is too small.
-#: src/files.c:2159 src/nano.c:1087 src/nano.c:1096
+#: src/files.c:2138 src/nano.c:1087 src/nano.c:1096
 msgid "Too tiny"
 msgstr "Demasiado pequeño"
 
 #. TRANSLATORS: Restricted mode forbids overwriting.
-#: src/files.c:2191
+#: src/files.c:2167
 msgid "File exists -- cannot overwrite"
-msgstr "El fichero existe -- no se puede sobreescribir"
+msgstr "El fichero existe -- no se puede sobrescribir"
 
-#: src/files.c:2200
+#: src/files.c:2176
 msgid "Save file under DIFFERENT NAME? "
 msgstr "¿Guardar el fichero con un NOMBRE DIFERENTE? "
 
-#: src/files.c:2207
+#: src/files.c:2183
 #, c-format
-msgid "File \"%s\" exists; OVERWRITE? "
-msgstr "El fichero «%s» ya existe; ¿SOBREESCRIBIR? "
+msgid "File '%s' exists; OVERWRITE? "
+msgstr "El fichero «%s» ya existe; ¿SOBRESCRIBIR? "
 
-#: src/files.c:2231
+#: src/files.c:2205
 msgid "File on disk has changed"
 msgstr "El fichero en disco ha cambiado"
 
 #. TRANSLATORS: Try to keep this at most 76 characters.
-#: src/files.c:2234
+#: src/files.c:2208
 msgid "File was modified since you opened it; continue saving? "
 msgstr ""
 "Se ha modificado el fichero desde que lo abrió, ¿continuar guardándolo? "
 
-#: src/files.c:2609
+#: src/files.c:2586
 msgid "(more)"
 msgstr "(más)"
 
 #. TRANSLATORS: Try to keep the next two strings at most 10 characters.
-#: src/global.c:585
+#: src/global.c:682
 msgid "Exit"
 msgstr "Salir"
 
-#: src/global.c:586
+#: src/global.c:683
 msgid "Close"
 msgstr "Cerrar"
 
 #. TRANSLATORS: The next long series of strings are shortcut descriptions;
 #. * they are best kept shorter than 56 characters, but may be longer.
-#: src/global.c:594
+#: src/global.c:691
 msgid "Cancel the current function"
 msgstr "Cancelar la función actual"
 
-#: src/global.c:595
+#: src/global.c:692
 msgid "Display this help text"
 msgstr "Mostrar esta ayuda"
 
-#: src/global.c:596
+#: src/global.c:693
 msgid "Close the current buffer / Exit from nano"
 msgstr "Cerrar el búfer actual / Salir de nano"
 
-#: src/global.c:598
+#: src/global.c:695
 msgid "Write the current buffer (or the marked region) to disk"
 msgstr "Escribir el búfer actual (o la región marcada) a disco"
 
-#: src/global.c:600
+#: src/global.c:697
 msgid "Insert another file into current buffer (or into new buffer)"
 msgstr "Insertar otro fichero en el búfer actual (o en un nuevo búfer)"
 
-#: src/global.c:602
+#: src/global.c:699
 msgid "Search forward for a string or a regular expression"
 msgstr "Buscar hacia delante una cadena o expresión regular"
 
-#: src/global.c:604
+#: src/global.c:701
 msgid "Search backward for a string or a regular expression"
 msgstr "Buscar hacia atrás una cadena o expresión regular"
 
-#: src/global.c:606
+#: src/global.c:703
 msgid "Cut current line (or marked region) and store it in cutbuffer"
 msgstr ""
 "Cortar la línea actual (o la región marcada) y guardarla en el cutbuffer"
 
-#: src/global.c:608
+#: src/global.c:705
 msgid "Copy current line (or marked region) and store it in cutbuffer"
 msgstr ""
 "Copiar la línea actual (o la región marcada) y guardarla en el cutbuffer"
 
-#: src/global.c:610
+#: src/global.c:707
 msgid "Paste the contents of cutbuffer at current cursor position"
 msgstr "Pegar el contenido del cutbuffer en la posición del cursor"
 
-#: src/global.c:611
+#: src/global.c:708
 msgid "Display the position of the cursor"
 msgstr "Mostrar la posición del cursor"
 
-#: src/global.c:613
+#: src/global.c:710
 msgid "Invoke the spell checker, if available"
 msgstr "Invocar el corrector ortográfico (si está disponible)"
 
-#: src/global.c:615
+#: src/global.c:712
 msgid "Replace a string or a regular expression"
 msgstr "Reemplazar una cadena o expresión regular"
 
-#: src/global.c:616
+#: src/global.c:713
 msgid "Go to line and column number"
 msgstr "Ir a una línea y columna"
 
-#: src/global.c:618
+#: src/global.c:715
 msgid "Go to the matching bracket"
 msgstr "Ir a la llave correspondiente"
 
-#: src/global.c:619
+#: src/global.c:716
 msgid "Mark text starting from the cursor position"
 msgstr "Marcar texto desde la posición actual del cursor"
 
-#: src/global.c:620
+#: src/global.c:717
 msgid "Throw away the current line (or marked region)"
 msgstr "Desechar la línea actual (o la región marcada)"
 
-#: src/global.c:621
+#: src/global.c:718
 msgid "Indent the current line (or marked lines)"
 msgstr "Sangrar la línea actual (o las líneas marcadas)"
 
-#: src/global.c:622
+#: src/global.c:719
 msgid "Unindent the current line (or marked lines)"
 msgstr "Quitar sangrado de la línea actual (o las líneas marcadas)"
 
-#: src/global.c:623
+#: src/global.c:720
 msgid "Undo the last operation"
 msgstr "Deshacer la última operación"
 
-#: src/global.c:624
+#: src/global.c:721
 msgid "Redo the last undone operation"
 msgstr "Rehacer la última operación deshecha"
 
-#: src/global.c:626
+#: src/global.c:723
 msgid "Go back one character"
 msgstr "Ir hacia atrás un carácter"
 
-#: src/global.c:627
+#: src/global.c:724
 msgid "Go forward one character"
 msgstr "Ir hacia delante un carácter"
 
-#: src/global.c:628
+#: src/global.c:725
 msgid "Go back one word"
 msgstr "Ir hacia atrás una palabra"
 
-#: src/global.c:629
+#: src/global.c:726
 msgid "Go forward one word"
 msgstr "Ir hacia delante una palabra"
 
-#: src/global.c:630
+#: src/global.c:727
 msgid "Go to previous line"
 msgstr "Ir a la línea anterior"
 
-#: src/global.c:631
+#: src/global.c:728
 msgid "Go to next line"
 msgstr "Ir a la siguiente línea"
 
-#: src/global.c:632
+#: src/global.c:729
 msgid "Go to beginning of current line"
 msgstr "Ir al principio de la línea actual"
 
-#: src/global.c:633
+#: src/global.c:730
 msgid "Go to end of current line"
 msgstr "Ir al final de la línea actual"
 
-#: src/global.c:634
+#: src/global.c:731
 msgid "Go to previous block of text"
 msgstr "Ir al bloque de texto anterior"
 
-#: src/global.c:635
+#: src/global.c:732
 msgid "Go to next block of text"
 msgstr "Ir al siguiente bloque de texto"
 
-#: src/global.c:638
+#: src/global.c:735
 msgid "Go to beginning of paragraph; then of previous paragraph"
 msgstr "Ir al principio del párrafo; después, al del párrafo anterior"
 
-#: src/global.c:640
+#: src/global.c:737
 msgid "Go just beyond end of paragraph; then of next paragraph"
 msgstr "Ir al final del párrafo; después, al del párrafo siguiente"
 
-#: src/global.c:643
+#: src/global.c:740
 msgid "Go to first row in the viewport"
 msgstr "Ir a la primera fila de la ventana"
 
-#: src/global.c:644
+#: src/global.c:741
 msgid "Go to last row in the viewport"
 msgstr "Ir a la última fila de la ventana"
 
-#: src/global.c:645
+#: src/global.c:742
 msgid "Center the line where the cursor is"
 msgstr "Centrar la línea en la que está el cursor"
 
-#: src/global.c:646
+#: src/global.c:743
 msgid "Push the cursor line to the center, then top, then bottom"
 msgstr "Empujar la línea del cursor al centro, después arriba y después abajo"
 
-#: src/global.c:648
+#: src/global.c:745
 msgid "Go one screenful up"
 msgstr "Ir una pantalla hacia arriba"
 
-#: src/global.c:649
+#: src/global.c:746
 msgid "Go one screenful down"
 msgstr "Ir una pantalla hacia abajo"
 
-#: src/global.c:650
+#: src/global.c:747
 msgid "Go to the first line of the file"
 msgstr "Ir a la primera línea del fichero"
 
-#: src/global.c:651
+#: src/global.c:748
 msgid "Go to the last line of the file"
 msgstr "Ir a la última línea del fichero"
 
-#: src/global.c:653
+#: src/global.c:750
 msgid "Scroll the viewport a tabsize to the left"
 msgstr "Desplazar la ventana un tamaño de tabulación hacia la izquierda"
 
-#: src/global.c:654
+#: src/global.c:751
 msgid "Scroll the viewport a tabsize to the right"
 msgstr "Desplazar la ventana un tamaño de tabulación hacia la derecha"
 
-#: src/global.c:658
+#: src/global.c:755
 msgid "Scroll up one line without moving the cursor textually"
 msgstr "Remontar la ventana una línea sin mover el cursor textualmente"
 
-#: src/global.c:660
+#: src/global.c:757
 msgid "Scroll down one line without moving the cursor textually"
 msgstr "Descender la ventana una línea sin mover el cursor textualmente"
 
-#: src/global.c:663
+#: src/global.c:760
 msgid "Switch to the previous file buffer"
 msgstr "Cambiar al búfer de fichero anterior"
 
-#: src/global.c:664
+#: src/global.c:761
 msgid "Switch to the next file buffer"
 msgstr "Cambiar al siguiente búfer de fichero"
 
-#: src/global.c:666
+#: src/global.c:763
 msgid "Insert the next keystroke verbatim"
 msgstr "Insertar la próxima pulsación literalmente"
 
-#: src/global.c:667
+#: src/global.c:764
 msgid "Insert a tab at the cursor position (or indent marked lines)"
 msgstr ""
 "Insertar un carácter de tabulación en la posición del cursor (o sangrar las "
 "líneas marcadas)"
 
-#: src/global.c:668
+#: src/global.c:765
 msgid "Insert a newline at the cursor position"
 msgstr "Insertar un retorno de carro en la posición del cursor"
 
-#: src/global.c:669
+#: src/global.c:766
 msgid "Delete the character under the cursor"
 msgstr "Borrar el carácter bajo el cursor"
 
-#: src/global.c:671
+#: src/global.c:768
 msgid "Delete the character to the left of the cursor"
 msgstr "Borrar el carácter a la izquierda del cursor"
 
-#: src/global.c:674
+#: src/global.c:771
 msgid "Delete backward from cursor to word start"
 msgstr "Borrar hacia atrás desde el cursor hasta el principio de palabra"
 
-#: src/global.c:676
+#: src/global.c:773
 msgid "Delete forward from cursor to next word start"
 msgstr ""
 "Borrar hacia delante desde el cursor hasta principio de siguiente palabra"
 
-#: src/global.c:678
+#: src/global.c:775
 msgid "Cut from the cursor position to the end of the file"
 msgstr "Cortar desde el cursor hasta el final del fichero"
 
-#: src/global.c:681
+#: src/global.c:778
 msgid "Justify the current paragraph"
 msgstr "Justificar el párrafo actual"
 
-#: src/global.c:682
+#: src/global.c:779
 msgid "Justify the entire file"
 msgstr "Justificar el fichero completo"
 
-#: src/global.c:686
+#: src/global.c:783
 msgid "Count the number of lines, words, and characters"
 msgstr "Contar el número de líneas, palabras y caracteres"
 
-#: src/global.c:687
+#: src/global.c:784
 msgid "Suspend the editor (return to the shell)"
 msgstr "Suspender el editor (vuelve a la consola)"
 
-#: src/global.c:689
+#: src/global.c:786
 msgid "Refresh (redraw) the current screen"
 msgstr "Redibujar la pantalla actual"
 
-#: src/global.c:691
+#: src/global.c:788
 msgid "Try and complete the current word"
 msgstr "Intenta completar la palabra actual"
 
-#: src/global.c:695
+#: src/global.c:792
 msgid "Comment/uncomment the current line (or marked lines)"
 msgstr "Comentar/descomentar la línea actual (o las líneas marcadas)"
 
-#: src/global.c:697
+#: src/global.c:794
 msgid "Save file without prompting"
 msgstr "Guardar fichero sin preguntar"
 
-#: src/global.c:698
+#: src/global.c:795
 msgid "Search next occurrence backward"
 msgstr "Seguir buscando hacia atrás"
 
-#: src/global.c:699
+#: src/global.c:796
 msgid "Search next occurrence forward"
 msgstr "Seguir buscando hacia delante"
 
-#: src/global.c:701
+#: src/global.c:798
 msgid "Start/stop recording a macro"
 msgstr "Iniciar/parar grabación de macro"
 
-#: src/global.c:702
+#: src/global.c:799
 msgid "Run the last recorded macro"
 msgstr "Ejecutar la última macro grabada"
 
-#: src/global.c:703
+#: src/global.c:800
 msgid "Place or remove an anchor at the current line"
 msgstr "Coloca o retira un ancla en la línea actual"
 
-#: src/global.c:704
+#: src/global.c:801
 msgid "Jump backward to the nearest anchor"
 msgstr "Salta hacia atrás hasta el ancla más cercana"
 
-#: src/global.c:705
+#: src/global.c:802
 msgid "Jump forward to the nearest anchor"
 msgstr "Salta hacia delante hasta el ancla más cercana"
 
-#: src/global.c:707
+#: src/global.c:804
 msgid "Toggle the case sensitivity of the search"
 msgstr "Cambiar la distinción mayús./minús. en la búsqueda"
 
-#: src/global.c:708
+#: src/global.c:805
 msgid "Reverse the direction of the search"
 msgstr "Cambiar la dirección de búsqueda"
 
-#: src/global.c:709
+#: src/global.c:806
 msgid "Toggle the use of regular expressions"
 msgstr "Cambiar el uso de expresiones regulares"
 
-#: src/global.c:711
+#: src/global.c:808
 msgid "Recall the previous search/replace string"
 msgstr "Recuperar la cadena previa de búsqueda/reemplazo"
 
-#: src/global.c:712
+#: src/global.c:809
 msgid "Recall the next search/replace string"
 msgstr "Recuperar la siguiente cadena de búsqueda/reemplazo"
 
-#: src/global.c:715
+#: src/global.c:812
 msgid "Toggle the use of DOS format"
 msgstr "Conmutar el uso de formato DOS"
 
-#: src/global.c:716
+#: src/global.c:813
 msgid "Toggle appending"
 msgstr "Conmutar el añadir texto"
 
-#: src/global.c:717
+#: src/global.c:814
 msgid "Toggle prepending"
 msgstr "Conmutar el prefijar texto"
 
-#: src/global.c:718
+#: src/global.c:815
 msgid "Toggle backing up of the original file"
 msgstr "Conmutar la creación de ficheros de respaldo"
 
-#: src/global.c:719
+#: src/global.c:816
 msgid "Execute a function or an external command"
 msgstr "Ejecutar una función o una orden externa"
 
-#: src/global.c:721
+#: src/global.c:818
 msgid "Pipe the current buffer (or marked region) to the command"
 msgstr "Conectar el búfer actual (o la región marcada) a la orden"
 
-#: src/global.c:723
+#: src/global.c:820
 msgid "Recall the previous command"
 msgstr "Recuperar la orden previa"
 
-#: src/global.c:724
+#: src/global.c:821
 msgid "Recall the next command"
 msgstr "Recuperar la orden siguiente"
 
-#: src/global.c:726
+#: src/global.c:823
 msgid "Do not convert from DOS format"
 msgstr "No convertir desde el formato DOS"
 
-#: src/global.c:729
+#: src/global.c:826
 msgid "Toggle the use of a new buffer"
 msgstr "Conmutar el uso de nuevo búfer"
 
-#: src/global.c:731
+#: src/global.c:828
 msgid "Close buffer without saving it"
 msgstr "Cerrar el búfer sin guardarlo"
 
-#: src/global.c:733
+#: src/global.c:830
 msgid "Go to file browser"
 msgstr "Ir al navegador de ficheros"
 
-#: src/global.c:734
+#: src/global.c:831
 msgid "Exit from the file browser"
 msgstr "Salir del navegador de ficheros"
 
-#: src/global.c:735
+#: src/global.c:832
 msgid "Go to the first file in the list"
 msgstr "Ir al primer fichero de la lista"
 
-#: src/global.c:736
+#: src/global.c:833
 msgid "Go to the last file in the list"
 msgstr "Ir al último fichero de la lista"
 
-#: src/global.c:737
+#: src/global.c:834
 msgid "Go to the previous file in the list"
 msgstr "Ir al fichero anterior en la lista"
 
-#: src/global.c:738
+#: src/global.c:835
 msgid "Go to the next file in the list"
 msgstr "Ir al siguiente fichero en la lista"
 
-#: src/global.c:740
+#: src/global.c:837
 msgid "Go to lefthand column"
 msgstr "Ir a la columna de la izquierda"
 
-#: src/global.c:741
+#: src/global.c:838
 msgid "Go to righthand column"
 msgstr "Ir a la columna de la derecha"
 
-#: src/global.c:742
+#: src/global.c:839
 msgid "Go to first row in this column"
 msgstr "Ir a la primera fila de esta columna"
 
-#: src/global.c:743
+#: src/global.c:840
 msgid "Go to last row in this column"
 msgstr "Ir a la última fila de esta columna"
 
-#: src/global.c:745
+#: src/global.c:842
 msgid "Search forward for a string"
 msgstr "Buscar una cadena hacia delante"
 
-#: src/global.c:746
+#: src/global.c:843
 msgid "Search backward for a string"
 msgstr "Buscar una cadena hacia atrás"
 
-#: src/global.c:747
+#: src/global.c:844
 msgid "Refresh the file list"
 msgstr "Actualizar la lista de ficheros"
 
-#: src/global.c:748
+#: src/global.c:845
 msgid "Go to directory"
 msgstr "Ir a un directorio"
 
-#: src/global.c:751
+#: src/global.c:848
 msgid "Invoke the linter, if available"
 msgstr "Invocar el corrector de sintaxis (si está disponible)"
 
-#: src/global.c:752
+#: src/global.c:849
 msgid "Go to previous linter msg"
 msgstr "Ir al mensaje anterior del corrector"
 
-#: src/global.c:753
+#: src/global.c:850
 msgid "Go to next linter msg"
 msgstr "Ir al siguiente mensaje del corrector"
 
-#: src/global.c:757
+#: src/global.c:854
 msgid "Invoke a program to format/arrange/manipulate the buffer"
 msgstr "Invocar un programa para aplicar formato/organizar/manipular el búfer"
 
 #. TRANSLATORS: Try to keep the next thirteen strings at most 10 characters.
-#: src/global.c:779
+#: src/global.c:868
 msgid "Help"
 msgstr "Ayuda"
 
-#: src/global.c:783 src/prompt.c:706
+#: src/global.c:872 src/prompt.c:706
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: src/global.c:803
+#: src/global.c:892
 msgid "Write Out"
 msgstr "Guardar"
 
-#: src/global.c:811
+#: src/global.c:900
 msgid "Read File"
 msgstr "Leer fich."
 
-#: src/global.c:815 src/global.c:854
+#: src/global.c:904 src/global.c:943
 msgid "Justify"
 msgstr "Justificar"
 
-#: src/global.c:821 src/global.c:915 src/global.c:1131
+#: src/global.c:910 src/global.c:1004 src/global.c:1222
 msgid "Refresh"
 msgstr "Actualizar"
 
-#: src/global.c:826 src/global.c:918
+#: src/global.c:915 src/global.c:1007
 msgid "Where Is"
 msgstr "Buscar"
 
-#: src/global.c:829 src/global.c:891
+#: src/global.c:918 src/global.c:980
 msgid "Replace"
 msgstr "Reemplazar"
 
-#: src/global.c:842
+#: src/global.c:931
 msgid "Cut"
 msgstr "Cortar"
 
-#: src/global.c:845
+#: src/global.c:934
 msgid "Paste"
 msgstr "Pegar"
 
-#: src/global.c:850 src/global.c:1123
+#: src/global.c:939 src/global.c:1214
 msgid "Execute"
 msgstr "Ejecutar"
 
 #. TRANSLATORS: This refers to the position of the cursor.
-#: src/global.c:860
+#: src/global.c:949
 msgid "Location"
 msgstr "Ubicación"
 
-#: src/global.c:866 src/global.c:1033
+#: src/global.c:955 src/global.c:1122
 msgid "Go To Line"
 msgstr "Ir a línea"
 
 #. TRANSLATORS: Try to keep the next four strings at most 12 characters.
-#: src/global.c:872
+#: src/global.c:961
 msgid "Undo"
 msgstr "Deshacer"
 
-#: src/global.c:874
+#: src/global.c:963
 msgid "Redo"
 msgstr "Rehacer"
 
-#: src/global.c:877
+#: src/global.c:966
 msgid "Set Mark"
 msgstr "Poner marca"
 
-#: src/global.c:879 src/global.c:1067
+#: src/global.c:968 src/global.c:1156
 msgid "Copy"
 msgstr "Copiar"
 
 #. TRANSLATORS: Try to keep the next four strings at most 16 characters.
-#: src/global.c:884
+#: src/global.c:973
 msgid "Case sensitive"
 msgstr "Mayúsc/minúsc"
 
-#: src/global.c:886
+#: src/global.c:975
 msgid "Reg.expression"
 msgstr "Expresión reg."
 
-#: src/global.c:888
+#: src/global.c:977
 msgid "Backwards"
 msgstr "Ir atrás"
 
-#: src/global.c:893
+#: src/global.c:982
 msgid "No Replace"
 msgstr "No reemplazar"
 
 #. TRANSLATORS: Try to keep the next two strings at most 10 characters.
-#: src/global.c:898 src/global.c:903
+#: src/global.c:987 src/global.c:992
 msgid "Older"
 msgstr "Más viejo"
 
-#: src/global.c:900 src/global.c:905
+#: src/global.c:989 src/global.c:994
 msgid "Newer"
 msgstr "Más nuevo"
 
 #. TRANSLATORS: Try to keep the next four strings at most 10 characters.
-#: src/global.c:912
+#: src/global.c:1001
 msgid "Go To Dir"
 msgstr "Ir a dir"
 
 #. TRANSLATORS: This starts a backward search.
-#: src/global.c:920 src/global.c:939
+#: src/global.c:1009 src/global.c:1028
 msgid "Where Was"
 msgstr "Buscar atrás"
 
 #. TRANSLATORS: This refers to searching the preceding occurrence.
-#: src/global.c:923 src/global.c:943
+#: src/global.c:1012 src/global.c:1032
 msgid "Previous"
 msgstr "Anterior"
 
-#: src/global.c:925 src/global.c:945
+#: src/global.c:1014 src/global.c:1034
 msgid "Next"
 msgstr "Siguiente"
 
-#: src/global.c:935
+#: src/global.c:1024
 msgid "To Bracket"
 msgstr "A llave"
 
 #. TRANSLATORS: This means move the cursor one character back.
-#: src/global.c:950 src/global.c:955
+#: src/global.c:1039 src/global.c:1044
 msgid "Back"
 msgstr "Atrás"
 
-#: src/global.c:952 src/global.c:957
+#: src/global.c:1041 src/global.c:1046
 msgid "Forward"
 msgstr "Adelante"
 
 #. TRANSLATORS: Try to keep the next four strings at most 13 characters.
-#: src/global.c:963
+#: src/global.c:1052
 msgid "Prev Word"
 msgstr "Palabra ant."
 
-#: src/global.c:965
+#: src/global.c:1054
 msgid "Next Word"
 msgstr "Palabra sig."
 
 #. TRANSLATORS: These two mean: "to beginning of line", "to end of line".
-#: src/global.c:969
+#: src/global.c:1058
 msgid "Home"
 msgstr "Inicio"
 
-#: src/global.c:971
+#: src/global.c:1060
 msgid "End"
 msgstr "Fin"
 
 #. TRANSLATORS: Try to keep the next two strings at most 13 characters.
-#: src/global.c:975
+#: src/global.c:1064
 msgid "Scroll Left"
 msgstr "A la izquierda"
 
-#: src/global.c:977
+#: src/global.c:1066
 msgid "Scroll Right"
 msgstr "A la derecha"
 
 #. TRANSLATORS: Try to keep the next two strings at most 10 characters.
-#: src/global.c:982
+#: src/global.c:1071
 msgid "Prev Line"
 msgstr "Línea ant."
 
-#: src/global.c:984
+#: src/global.c:1073
 msgid "Next Line"
 msgstr "Línea sig."
 
 #. TRANSLATORS: Try to keep the next four strings at most 13 characters.
-#: src/global.c:988
+#: src/global.c:1077
 msgid "Scroll Up"
 msgstr "Remontar"
 
-#: src/global.c:990
+#: src/global.c:1079
 msgid "Scroll Down"
 msgstr "Descender"
 
-#: src/global.c:994
+#: src/global.c:1083
 msgid "Prev Block"
 msgstr "Bloque ant."
 
-#: src/global.c:996
+#: src/global.c:1085
 msgid "Next Block"
 msgstr "Bloque sig."
 
 #. TRANSLATORS: Try to keep these two strings at most 23 characters.
-#: src/global.c:1000
+#: src/global.c:1089
 msgid "Start of Paragraph"
 msgstr "Comienzo de párrafo"
 
-#: src/global.c:1002
+#: src/global.c:1091
 msgid "End of Paragraph"
 msgstr "Final de párrafo"
 
-#: src/global.c:1007 src/global.c:1230
+#: src/global.c:1096 src/global.c:1321
 msgid "Top Row"
 msgstr "Fila superior"
 
-#: src/global.c:1009 src/global.c:1232
+#: src/global.c:1098 src/global.c:1323
 msgid "Bottom Row"
 msgstr "Fila inferior"
 
 #. TRANSLATORS: Try to keep the next four strings at most 10 characters.
-#: src/global.c:1014 src/global.c:1215
+#: src/global.c:1103 src/global.c:1306
 msgid "Prev Page"
 msgstr "Pág. ant."
 
-#: src/global.c:1016 src/global.c:1217
+#: src/global.c:1105 src/global.c:1308
 msgid "Next Page"
 msgstr "Pág. sig."
 
-#: src/global.c:1019
+#: src/global.c:1108
 msgid "First Line"
 msgstr "Pri. línea"
 
-#: src/global.c:1021
+#: src/global.c:1110
 msgid "Last Line"
 msgstr "Últ. línea"
 
 #. TRANSLATORS: Try to keep these two strings at most 14 characters.
-#: src/global.c:1026
+#: src/global.c:1115
 msgid "Prev File"
 msgstr "Fich. ant."
 
-#: src/global.c:1028
+#: src/global.c:1117
 msgid "Next File"
 msgstr "Fich. sig."
 
 #. TRANSLATORS: The next four strings are names of keyboard keys.
-#: src/global.c:1038
+#: src/global.c:1127
 msgid "Tab"
 msgstr "Tab"
 
 # Intro (?). sv
 # O introducir, no encuentro el contexto...
 # Ok, es Intro (pero no se usa, parece, reportaré el bug) jm
-#: src/global.c:1040
+#: src/global.c:1129
 msgid "Enter"
 msgstr "Intro"
 
-#: src/global.c:1043
+#: src/global.c:1132
 msgid "Backspace"
 msgstr "Borrar"
 
-#: src/global.c:1045
+#: src/global.c:1134
 msgid "Delete"
 msgstr "Suprimir"
 
 #. TRANSLATORS: The next two strings refer to deleting words.
-#: src/global.c:1050
+#: src/global.c:1139
 msgid "Chop Left"
 msgstr "Cortar izquierda"
 
-#: src/global.c:1052
+#: src/global.c:1141
 msgid "Chop Right"
 msgstr "Cortar derecha"
 
-#: src/global.c:1054 src/global.c:1198
+#: src/global.c:1143 src/global.c:1289
 msgid "Cut Till End"
 msgstr "Cortar resto"
 
-#: src/global.c:1059 src/global.c:1164
+#: src/global.c:1148 src/global.c:1255
 msgid "Full Justify"
 msgstr "Justif.todo"
 
-#: src/global.c:1064
+#: src/global.c:1153
 msgid "Word Count"
 msgstr "Contar palabras"
 
-#: src/global.c:1071
+#: src/global.c:1160
 msgid "Verbatim"
 msgstr "Literal"
 
 # En español se dice sangrar. Es un término tipográfico que se usa
 # desde hace mucho, pero que la gente olvida por influencia del inglés. sv
-#: src/global.c:1078
+#: src/global.c:1167
 msgid "Indent"
 msgstr "Sangrado"
 
 # En español se dice sangrar. Es un término tipográfico que se usa
 # desde hace mucho, pero que la gente olvida por influencia del inglés. sv
-#: src/global.c:1080
+#: src/global.c:1169
 msgid "Unindent"
 msgstr "Quitar sangrado"
 
-#: src/global.c:1084
+#: src/global.c:1173
 msgid "Comment Lines"
 msgstr "Comentar"
 
-#: src/global.c:1088
+#: src/global.c:1177
 msgid "Complete"
 msgstr "Completar"
 
-#: src/global.c:1093
+#: src/global.c:1182
 msgid "Record"
 msgstr "Grabar macro"
 
-#: src/global.c:1095
+#: src/global.c:1184
 msgid "Run Macro"
 msgstr "Ejecutar macro"
 
 #. TRANSLATORS: This refers to deleting a line or marked region.
-#: src/global.c:1099
+#: src/global.c:1188
 msgid "Zap"
 msgstr "Desechar"
 
-#: src/global.c:1102
+#: src/global.c:1191
 msgid "Anchor"
 msgstr "Anclar"
 
-#: src/global.c:1104
+#: src/global.c:1193
 msgid "Up to anchor"
 msgstr "Hasta ancla arriba"
 
-#: src/global.c:1106
+#: src/global.c:1195
 msgid "Down to anchor"
 msgstr "Hasta ancla abajo"
 
 #. TRANSLATORS: Try to keep the next four strings at most 10 characters.
-#: src/global.c:1110 src/global.c:1156
+#: src/global.c:1200 src/global.c:1247
 msgid "Spell Check"
 msgstr "Ortografía"
 
-#: src/global.c:1114 src/global.c:1160
+#: src/global.c:1204 src/global.c:1251
 msgid "Linter"
 msgstr "Corrector"
 
-#: src/global.c:1118 src/global.c:1168
+#: src/global.c:1208 src/global.c:1259
 msgid "Formatter"
 msgstr "Arreglador"
 
-#: src/global.c:1126 src/global.c:1201
+#: src/global.c:1217 src/global.c:1292
 msgid "Suspend"
 msgstr "Suspender"
 
 # Intro (?). sv
 # O introducir, no encuentro el contexto...
 # Ok, es Intro (pero no se usa, parece, reportaré el bug) jm
-#: src/global.c:1135
+#: src/global.c:1226
 msgid "Center"
 msgstr "Centrar"
 
-#: src/global.c:1137
+#: src/global.c:1228
 msgid "Cycle"
 msgstr "Circular"
 
-#: src/global.c:1141
+#: src/global.c:1232
 msgid "Save"
 msgstr "Guardar"
 
-#: src/global.c:1151
+#: src/global.c:1242
 msgid "Pipe Text"
 msgstr "Conectar texto"
 
-#: src/global.c:1173
+#: src/global.c:1264
 msgid "DOS Format"
 msgstr "Formato DOS"
 
-#: src/global.c:1181
+#: src/global.c:1272
 msgid "Backup File"
 msgstr "Respaldar fichero"
 
-#: src/global.c:1184
+#: src/global.c:1275
 msgid "Append"
 msgstr "Añadir"
 
-#: src/global.c:1186
+#: src/global.c:1277
 msgid "Prepend"
 msgstr "Anteponer"
 
-#: src/global.c:1190
+#: src/global.c:1281
 msgid "No Conversion"
 msgstr "Sin convertir"
 
-#: src/global.c:1195
+#: src/global.c:1286
 msgid "Execute Command"
 msgstr "Ejecutar orden"
 
-#: src/global.c:1205
+#: src/global.c:1296
 msgid "Discard buffer"
 msgstr "Descartar búfer"
 
 #. TRANSLATORS: This invokes the file browser.
-#: src/global.c:1212
+#: src/global.c:1303
 msgid "Browse"
 msgstr "Navegar"
 
-#: src/global.c:1220
+#: src/global.c:1311
 msgid "First File"
 msgstr "Pri. fich."
 
-#: src/global.c:1222
+#: src/global.c:1313
 msgid "Last File"
 msgstr "Últ. fich."
 
-#: src/global.c:1226
+#: src/global.c:1317
 msgid "Left Column"
 msgstr "Columna izquierda"
 
-#: src/global.c:1228
+#: src/global.c:1319
 msgid "Right Column"
 msgstr "Columna derecha"
 
 #. TRANSLATORS: The next two strings may be up to 37 characters each.
-#: src/global.c:1239
+#: src/global.c:1330
 msgid "Previous Linter message"
 msgstr "Mensaje anterior del corrector"
 
-#: src/global.c:1241
+#: src/global.c:1332
 msgid "Next Linter message"
 msgstr "Mensaje siguiente del corrector"
 
 #. TRANSLATORS: The next thirteen strings are toggle descriptions;
 #. * they are best kept shorter than 40 characters, but may be longer.
-#: src/global.c:1635
+#: src/global.c:1670
 msgid "Hidden interface"
 msgstr "Interfaz oculta"
 
-#: src/global.c:1637
+#: src/global.c:1672
 msgid "Help mode"
 msgstr "Modo de ayuda"
 
-#: src/global.c:1639
+#: src/global.c:1674
 msgid "Constant cursor position display"
 msgstr "Muestra constante de la posición del cursor"
 
-#: src/global.c:1641
+#: src/global.c:1676
 msgid "Line numbering"
 msgstr "Numeración de líneas"
 
-#: src/global.c:1643
+#: src/global.c:1678
 msgid "Whitespace display"
 msgstr "Muestra blancos"
 
-#: src/global.c:1645
+#: src/global.c:1680
 msgid "Color syntax highlighting"
 msgstr "Coloreado de sintaxis"
 
-#: src/global.c:1647
+#: src/global.c:1682
 msgid "Soft wrapping of overlong lines"
 msgstr "Ajuste suave de líneas largas"
 
-#: src/global.c:1649
+#: src/global.c:1684
 msgid "Hard wrapping of overlong lines"
 msgstr "Ajuste estricto de líneas largas"
 
-#: src/global.c:1651
+#: src/global.c:1686
 msgid "Conversion of typed tabs to spaces"
 msgstr "Conversión de pulsaciones de tabulador a espacios"
 
 # En español se dice sangrar. Es un término tipográfico que se usa
 # desde hace mucho, pero que la gente olvida por influencia del inglés. sv
-#: src/global.c:1653
+#: src/global.c:1688
 msgid "Auto indent"
 msgstr "Auto-sangrado"
 
-#: src/global.c:1655
+#: src/global.c:1690
 msgid "Smart home key"
 msgstr "Tecla de inicio inteligente"
 
-#: src/global.c:1657
+#: src/global.c:1692
 msgid "Cut to end"
 msgstr "Cortado desde el cursor hasta el final de línea"
 
-#: src/global.c:1659
+#: src/global.c:1694
 msgid "Mouse support"
 msgstr "Soporte para ratón"
 
 # Specially wrapped and spaced, for esthetics. -- Benno
-#: src/help.c:54
+#: src/help.c:53
 msgid ""
 "Search Command Help Text\n"
 "\n"
@@ -1439,17 +1443,17 @@ msgid ""
 "prompt.  Hitting Enter without entering any text will perform the previous "
 "search.  "
 msgstr ""
-"Texto de ayuda de la orden de búsqueda\n"
+"===  Búsqueda  ===\n"
 "\n"
 " Introduzca las palabras o caracteres que desea buscar y pulse Intro.\n"
 " Si hay una coincidencia para el texto introducido, la pantalla se "
 "actualizará para mostrar la coincidencia más cercana de la cadena buscada.\n"
 "\n"
-" Se mostrará entre corchetes la cadena de texto de la búsqueda anterior. Si "
+" Se mostrará entre corchetes la cadena de texto de la búsqueda anterior.  Si "
 "pulsa Intro sin introducir texto, se repetirá la última búsqueda.\n"
 " "
 
-#: src/help.c:63
+#: src/help.c:62
 msgid ""
 "If you have selected text with the mark and then search to replace, only "
 "matches in the selected text will be replaced.\n"
@@ -1458,12 +1462,12 @@ msgid ""
 "\n"
 msgstr ""
 "Si ha escogido texto con el marcador y luego hace búsqueda con reemplazo, "
-"solo se modificarán las coincidencias dentro del texto seleccionado.\n"
+"sólo se modificarán las coincidencias dentro del texto seleccionado.\n"
 "\n"
 " Dispone de las siguientes teclas de función en modo Búsqueda:\n"
 "\n"
 
-#: src/help.c:69
+#: src/help.c:68
 msgid ""
 "=== Replacement ===\n"
 "\n"
@@ -1471,13 +1475,13 @@ msgid ""
 "prompt, and press Enter.\n"
 "\n"
 msgstr ""
-"=== Reemplazo ===\n"
+"===  Reemplazo  ===\n"
 "\n"
 " Teclee los caracteres que deben reemplazar lo que ha introducido en el "
 "prompt anterior, y pulse Intro.\n"
 "\n"
 
-#: src/help.c:72 src/help.c:136 src/help.c:159 src/help.c:175
+#: src/help.c:71 src/help.c:134 src/help.c:159 src/help.c:170
 msgid ""
 " The following function keys are available at this prompt:\n"
 "\n"
@@ -1485,7 +1489,7 @@ msgstr ""
 " Dispone aquí de las siguientes teclas de función:\n"
 "\n"
 
-#: src/help.c:76
+#: src/help.c:75
 msgid ""
 "Go To Line Help Text\n"
 "\n"
@@ -1496,16 +1500,16 @@ msgid ""
 " The following function keys are available in Go To Line mode:\n"
 "\n"
 msgstr ""
-"Texto de ayuda de Ir a Línea\n"
+"===  Ir a una línea  ===\n"
 "\n"
-" Introduzca el número de la línea a la que desea ir y pulse Intro. Si hay "
+" Introduzca el número de la línea a la que desea ir y pulse Intro.  Si hay "
 "menos líneas de texto que el número que ha introducido, el cursor se moverá "
 "a la última línea del fichero.\n"
 "\n"
 " Dispone de las siguientes teclas de función en el modo Ir a Línea:\n"
 "\n"
 
-#: src/help.c:85
+#: src/help.c:84
 msgid ""
 "Insert File Help Text\n"
 "\n"
@@ -1513,21 +1517,21 @@ msgid ""
 "the current cursor location.\n"
 "\n"
 " If you have compiled nano with multiple file buffer support, and enable "
-"multiple file buffers with the -F or --multibuffer command line flags, the "
-"Meta-F toggle, or a nanorc file, inserting a file will cause it to be loaded "
-"into a separate buffer (use Meta-< and > to switch between file buffers).  "
+"multiple file buffers with the -F or --multibuffer command line flags, the M-"
+"F toggle, or a nanorc file, inserting a file will cause it to be loaded into "
+"a separate buffer (use M-, and M-. to switch between file buffers).  "
 msgstr ""
-"Texto de ayuda de Insertar Fichero\n"
+"===  Insertar un fichero  ===\n"
 "\n"
 " Escriba el nombre del fichero a insertar en el búfer de fichero actual, en "
 "la posición actual del cursor.\n"
 "\n"
 " Si ha compilado nano con soporte para búfer múltiples y habilita los búfer "
-"múltiples con las opciones -F o --multibuffer, con la combinación Meta-F o "
+"múltiples con las opciones -F o --multibuffer, con la combinación M-F o "
 "usando un fichero nanorc, el fichero será insertado en un búfer diferente "
-"(use M-, y M-. para cambiar de búfers de fichero). "
+"(use M-, y M-. para cambiar de búfers).  "
 
-#: src/help.c:94
+#: src/help.c:93
 msgid ""
 "If you need another blank buffer, do not enter any filename, or type in a "
 "nonexistent filename at the prompt and press Enter.\n"
@@ -1541,7 +1545,7 @@ msgstr ""
 " Dispone de las siguientes teclas de función en el modo Insertar Fichero:\n"
 "\n"
 
-#: src/help.c:100
+#: src/help.c:99
 msgid ""
 "Write File Help Text\n"
 "\n"
@@ -1556,20 +1560,20 @@ msgid ""
 " The following function keys are available in Write File mode:\n"
 "\n"
 msgstr ""
-"Texto de ayuda de Guardar fichero\n"
+"===  Guardar un fichero  ===\n"
 "\n"
 " Escriba el nombre con el que desea guardar el fichero actual y pulse Intro "
 "para guardarlo.\n"
 "\n"
-" Si ha escogido texto marcándolo, se le preguntará si quiere guardar solo la "
-"porción marcada a un fichero diferente. Para reducir la posibilidad de "
-"sobreescribir el fichero actual con solo una parte, el nombre del fichero "
+" Si ha escogido texto marcándolo, se le preguntará si quiere guardar sólo la "
+"porción marcada a un fichero diferente.  Para reducir la posibilidad de "
+"sobrescribir el fichero actual con solo una parte, el nombre del fichero "
 "actual no es el predeterminado en este modo.\n"
 "\n"
 " Dispone de las siguientes teclas de función en el modo Guardar fichero:\n"
 "\n"
 
-#: src/help.c:114
+#: src/help.c:112
 msgid ""
 "File Browser Help Text\n"
 "\n"
@@ -1582,20 +1586,20 @@ msgid ""
 " The following function keys are available in the file browser:\n"
 "\n"
 msgstr ""
-"Texto de ayuda del Navegador de ficheros\n"
+"===  Navegador  ===\n"
 "\n"
 " El navegador de ficheros se utiliza para navegar visualmente por la "
 "estructura del directorio para seleccionar un fichero para lectura o "
-"escritura. Puede usar los cursores o Re/Av Pág para navegar por los ficheros "
-"y S o Intro para elegir el fichero seleccionado o entrar en el directorio "
-"solicitado. Para subir un nivel, seleccione el directorio \"..\" en la parte "
-"superior de la lista de ficheros.\n"
+"escritura.  Puede usar los cursores o Re/Av Pág para navegar por los "
+"ficheros y S o Intro para elegir el fichero seleccionado o entrar en el "
+"directorio solicitado.  Para subir un nivel, seleccione el directorio \"..\" "
+"en la parte superior de la lista de ficheros.\n"
 "\n"
 " Dispone de las siguientes teclas de función en el navegador de ficheros:\n"
 "\n"
 
 # Specially wrapped, for esthetics. -- Benno
-#: src/help.c:127
+#: src/help.c:125
 msgid ""
 "Browser Search Command Help Text\n"
 "\n"
@@ -1608,17 +1612,17 @@ msgid ""
 "search.\n"
 "\n"
 msgstr ""
-"Texto de ayuda de la orden Búsqueda\n"
+"===  Buscar un fichero  ===\n"
 "\n"
 " Introduzca las palabras o caracteres que desea buscar y pulse Intro.\n"
 " Si hay una coincidencia para el texto introducido, la pantalla se "
 "actualizará para mostrar la coincidencia más cercana de la cadena buscada.\n"
 "\n"
-" Se mostrará entre corchetes la cadena de texto de la búsqueda anterior. Si "
+" Se mostrará entre corchetes la cadena de texto de la búsqueda anterior.  Si "
 "pulsa Intro sin introducir texto, se repetirá la última búsqueda.\n"
 "\n"
 
-#: src/help.c:140
+#: src/help.c:138
 msgid ""
 "Browser Go To Directory Help Text\n"
 "\n"
@@ -1630,7 +1634,7 @@ msgid ""
 " The following function keys are available in Browser Go To Directory mode:\n"
 "\n"
 msgstr ""
-"Texto de ayuda de Ir a Directorio del Navegador\n"
+"===  Ir a un directorio  ===\n"
 "\n"
 " Introduzca el nombre del directorio por el que desea navegar.\n"
 "\n"
@@ -1641,26 +1645,7 @@ msgstr ""
 "Navegador:\n"
 "\n"
 
-#: src/help.c:153
-msgid ""
-"=== Spelling correction ===\n"
-"\n"
-" The spell checker has examined the spelling of all text in the current "
-"buffer or marked region.  An unknown word has been encountered -- it is "
-"highlighted and a replacement can now be edited.  After this you will be "
-"asked whether to replace each instance of that unknown word.\n"
-"\n"
-msgstr ""
-"=== Corrección ortográfica ===\n"
-"\n"
-" El corrector ortográfico ha comprobado la ortografía de todo el texto en el "
-"búfer actual o en la región marcada.  Se ha encontrado una palabra "
-"desconocida -- está resaltada y se puede editar ahora mismo para "
-"reemplazarla por otra.  Después de ello, se le preguntará si hay que "
-"reemplazar siempre esa palabra desconocida.\n"
-"\n"
-
-#: src/help.c:166
+#: src/help.c:150
 msgid ""
 "Execute Command Help Text\n"
 "\n"
@@ -1669,14 +1654,14 @@ msgid ""
 "by '|' (the pipe symbol), the current contents of the buffer (or marked "
 "region) will be piped to the command.  "
 msgstr ""
-"Texto de ayuda de ejecución de órdenes\n"
+"===  Ejecución de órdenes  ===\n"
 "\n"
 " Este modo le permite insertar la salida de la orden ejecutada en una "
 "consola en el búfer actual (o en un búfer nuevo).  Si se le antepone '|' (el "
 "símbolo de tubería) a la orden, el contenido actual del búfer (o la región "
 "marcada) se redigirá a la entrada de la orden.  "
 
-#: src/help.c:172
+#: src/help.c:156
 msgid ""
 "If you just need another blank buffer, do not enter any command.\n"
 "\n"
@@ -1690,7 +1675,26 @@ msgstr ""
 "grande del búfer, o poner en reposo el editor.\n"
 "\n"
 
-#: src/help.c:178
+#: src/help.c:164
+msgid ""
+"=== Spelling correction ===\n"
+"\n"
+" The spell checker has examined the spelling of all text in the current "
+"buffer or marked region.  An unknown word has been encountered -- it is "
+"highlighted and a replacement can now be edited.  After this you will be "
+"asked whether to replace each instance of that unknown word.\n"
+"\n"
+msgstr ""
+"===  Corrección ortográfica  ===\n"
+"\n"
+" El corrector ortográfico ha comprobado la ortografía de todo el texto en el "
+"búfer actual o en la región marcada.  Se ha encontrado una palabra "
+"desconocida -- está resaltada y se puede editar ahora mismo para "
+"reemplazarla por otra.  Después de ello, se le preguntará si hay que "
+"reemplazar siempre esa palabra desconocida.\n"
+"\n"
+
+#: src/help.c:176
 msgid ""
 "=== Linter ===\n"
 "\n"
@@ -1699,7 +1703,7 @@ msgid ""
 "PageDown you can switch to earlier and later messages.\n"
 "\n"
 msgstr ""
-"=== Analizador ===\n"
+"===  Analizador  ===\n"
 "\n"
 " En este modo la barra de estado muestra un mensaje de error o aviso y el "
 "cursor se sitúa en la posición correspondiente en el fichero.  Con Página "
@@ -1707,7 +1711,7 @@ msgstr ""
 "posteriores.\n"
 "\n"
 
-#: src/help.c:183
+#: src/help.c:181
 msgid ""
 " The following function keys are available in Linter mode:\n"
 "\n"
@@ -1715,7 +1719,7 @@ msgstr ""
 " Dispone de las siguientes teclas de función en el modo Analizador:\n"
 "\n"
 
-#: src/help.c:190
+#: src/help.c:186
 msgid ""
 "Main nano help text\n"
 "\n"
@@ -1726,16 +1730,16 @@ msgid ""
 "showing the file being edited.  The status line is the third line from the "
 "bottom and shows important messages.  "
 msgstr ""
-"Texto de ayuda principal de nano\n"
+"===  Guía breve  ===\n"
 "\n"
 " El editor nano está diseñado para emular la funcionalidad y sencillez de "
-"uso del editor de texto UW Pico. El editor cuenta con cuatro secciones "
-"principales. La línea superior muestra la versión del programa, el nombre "
-"del fichero que se está editando, y si ha sido modificado o no. La ventana "
-"principal del editor muestra lo que está siendo editado. La línea de estado "
-"es la tercera empezando por abajo y muestra mensajes importantes. "
+"uso del editor de texto UW Pico.  El editor cuenta con cuatro secciones "
+"principales.  La línea superior muestra la versión del programa, el nombre "
+"del fichero que se está editando, y si ha sido modificado o no.  La ventana "
+"principal del editor muestra lo que está siendo editado.  La línea de estado "
+"es la tercera empezando por abajo y muestra mensajes importantes.  "
 
-#: src/help.c:200
+#: src/help.c:196
 msgid ""
 "The bottom two lines show the most commonly used shortcuts in the editor.\n"
 "\n"
@@ -1753,7 +1757,7 @@ msgstr ""
 "indican con 'M-' y se pueden introducir con las teclas Alt, Cmd o Esc, "
 "dependiendo de su configuración de teclado.  "
 
-#: src/help.c:207
+#: src/help.c:203
 msgid ""
 "Also, pressing Esc twice and then typing a three-digit decimal number from "
 "000 to 255 will enter the character with the corresponding value.  The "
@@ -1762,20 +1766,17 @@ msgid ""
 "\n"
 msgstr ""
 "Además, si pulsa dos veces Esc y escribe después un código decimal de tres "
-"dígitos entre 000 y 255, introducirá el carácter de valor correspondiente. "
-"Dispone de las siguientes pulsaciones en la ventana principal del editor. "
+"dígitos entre 000 y 255, introducirá el carácter de valor correspondiente.\n"
+"\n"
+" Dispone de las siguientes pulsaciones en la ventana principal del editor.  "
 "Las pulsaciones alternativas se muestran entre paréntesis:\n"
 "\n"
 
-#: src/help.c:239 src/help.c:303
+#: src/help.c:229 src/help.c:293
 msgid "enable/disable"
 msgstr "activar/desactivar"
 
-#: src/help.c:584 src/nano.c:1660
-msgid "^W = Ctrl+W    M-W = Alt+W"
-msgstr "^W = Ctrl+W    M-W = Alt+W"
-
-#: src/history.c:238
+#: src/history.c:239
 #, c-format
 msgid ""
 "Unable to create directory %s: %s\n"
@@ -1785,7 +1786,7 @@ msgstr ""
 "Se necesita para guardar/cargar el histórico de búsquedas o las posiciones "
 "del cursor.\n"
 
-#: src/history.c:245
+#: src/history.c:246
 #, c-format
 msgid ""
 "Path %s is not a directory and needs to be.\n"
@@ -1795,7 +1796,7 @@ msgstr ""
 "Nano no podrá cargar ni guardar el histórico de búsquedas ni las posiciones "
 "del cursor.\n"
 
-#: src/history.c:338 src/history.c:476
+#: src/history.c:339 src/history.c:477
 #, c-format
 msgid "Cannot limit permissions on %s: %s"
 msgstr "No se pueden limitar los permisos en %s: %s"
@@ -2107,7 +2108,7 @@ msgstr "Habilitar el uso del ratón"
 
 #: src/nano.c:603
 msgid "Do not read the file (only write it)"
-msgstr "No leer el fichero (solo escribirlo)"
+msgstr "No leer el fichero (sólo escribirlo)"
 
 #: src/nano.c:606
 msgid "-o <dir>"
@@ -2118,8 +2119,8 @@ msgid "--operatingdir=<dir>"
 msgstr "--operatingdir=<dir>"
 
 #: src/nano.c:607
-msgid "Set operating directory"
-msgstr "Establecer el directorio de operación"
+msgid "Stay within this directory"
+msgstr "Permanecer dentro de este directorio"
 
 #: src/nano.c:609
 msgid "Preserve XON (^Q) and XOFF (^S) keys"
@@ -2163,7 +2164,7 @@ msgstr "Guardar fichero en formato Unix por omisión"
 
 #: src/nano.c:626
 msgid "View mode (read-only)"
-msgstr "Modo de visualización (solo lectura)"
+msgstr "Modo de visualización (sólo lectura)"
 
 #: src/nano.c:628
 msgid "Don't hard-wrap long lines [default]"
@@ -2280,7 +2281,7 @@ msgstr "deshabilitado"
 msgid "Unknown sequence"
 msgstr "Secuencia desconocida"
 
-#: src/nano.c:1293 src/rcfile.c:819
+#: src/nano.c:1293 src/rcfile.c:871
 #, c-format
 msgid "Unknown function: %s"
 msgstr "Función desconocida: %s"
@@ -2317,65 +2318,65 @@ msgstr "Tecla no asociable: ^["
 msgid "Flawed paste"
 msgstr "Pegado defectuoso"
 
-#: src/nano.c:1926 src/rcfile.c:1667
+#: src/nano.c:1918 src/rcfile.c:1678
 #, c-format
 msgid "Guide column \"%s\" is invalid"
 msgstr "La columna de guía «%s» no es válida"
 
-#: src/nano.c:1972 src/rcfile.c:1672
+#: src/nano.c:1964 src/rcfile.c:1683
 #, c-format
 msgid "Requested tab size \"%s\" is invalid"
 msgstr "El tamaño «%s» de tabulador no es válido"
 
-#: src/nano.c:2076 src/rcfile.c:1617
+#: src/nano.c:2068 src/rcfile.c:1666
 #, c-format
 msgid "Requested fill size \"%s\" is invalid"
 msgstr "El tamaño «%s» de llenado no es válido"
 
-#: src/nano.c:2151
+#: src/nano.c:2143
 #, c-format
 msgid "Type '%s -h' for a list of available options.\n"
 msgstr "Teclee «%s -h» para la lista de opciones.\n"
 
-#: src/nano.c:2162
+#: src/nano.c:2154
 msgid "Standard output is not a terminal\n"
 msgstr "La salida estándar no es un terminal\n"
 
-#: src/nano.c:2357
+#: src/nano.c:2349
 #, c-format
 msgid "Bad quoting regex \"%s\": %s\n"
 msgstr "Expresión regular con comillas incorrectas «%s»: %s\n"
 
-#: src/nano.c:2534
+#: src/nano.c:2527
 #, c-format
 msgid "Invalid search modifier '%c'"
 msgstr "Modificador de búsqueda '%c' no válido"
 
-#: src/nano.c:2545
+#: src/nano.c:2538
 msgid "Empty search string"
 msgstr "Cadena de búsqueda vacía"
 
-#: src/nano.c:2554 src/search.c:804
+#: src/nano.c:2547 src/search.c:804
 msgid "Invalid line or column number"
 msgstr "Número de línea o columna no válido"
 
-#: src/nano.c:2590
+#: src/nano.c:2584
 msgid "Invalid number\n"
 msgstr "Número no válido\n"
 
-#: src/nano.c:2636
+#: src/nano.c:2633
 msgid "Standard input is not a terminal\n"
 msgstr "La entrada estándar no es un terminal\n"
 
-#: src/nano.c:2655
+#: src/nano.c:2652
 msgid "Can open just one file\n"
 msgstr "Solo puede abrir un fichero\n"
 
-#: src/nano.c:2673
+#: src/nano.c:2670
 msgid "Welcome to nano.  For basic help, type Ctrl+G."
 msgstr "Bienvenido a nano.  Para obtener ayuda básica, pulse Ctrl+G."
 
-#: src/nano.c:2720
+#: src/nano.c:2717
 msgid "Byte Order Mark"
 msgstr "Marca de orden de bytes"
 
@@ -2406,218 +2407,219 @@ msgstr "No"
 msgid "All"
 msgstr "Todas"
 
-#: src/rcfile.c:193
+#: src/rcfile.c:245
 #, c-format
 msgid "Mistakes in '%s'"
 msgstr "Errores en «%s»"
 
-#: src/rcfile.c:197
+#: src/rcfile.c:249
 msgid "Problems with history file"
 msgstr "Problemas con el fichero histórico"
 
-#: src/rcfile.c:201
+#: src/rcfile.c:253
 #, c-format
 msgid "Error in %s on line %zu: "
 msgstr "Error en %s en la línea %zu: "
 
-#: src/rcfile.c:568
+#: src/rcfile.c:620
 #, c-format
 msgid "Argument '%s' has an unterminated \""
 msgstr "El argumento «%s» tiene una \" sin terminar"
 
-#: src/rcfile.c:589 src/rcfile.c:599
+#: src/rcfile.c:641 src/rcfile.c:651
 msgid "Regex strings must begin and end with a \" character"
 msgstr "Las cadenas de regex han de empezar y acabar con un carácter \""
 
-#: src/rcfile.c:604
+#: src/rcfile.c:656
 msgid "Empty regex string"
 msgstr "Cadena regex vacía"
 
-#: src/rcfile.c:629 src/search.c:45
+#: src/rcfile.c:681 src/search.c:45
 #, c-format
 msgid "Bad regex \"%s\": %s"
 msgstr "Regex «%s» incorrecta: %s"
 
-#: src/rcfile.c:649
+#: src/rcfile.c:701
 msgid "Missing syntax name"
 msgstr "Falta el nombre para la sintaxis"
 
-#: src/rcfile.c:657
+#: src/rcfile.c:709
 msgid "Unpaired quote in syntax name"
 msgstr "Comillas sin cerrar en el nombre de la sintaxis"
 
-#: src/rcfile.c:669
+#: src/rcfile.c:721
 msgid "The \"none\" syntax is reserved"
 msgstr "La sintaxis «none» está reservada"
 
-#: src/rcfile.c:700
+#: src/rcfile.c:752
 msgid "The \"default\" syntax does not accept extensions"
 msgstr "La sintaxis «default» no admite extensiones"
 
-#: src/rcfile.c:718
+#: src/rcfile.c:770
 #, c-format
 msgid "Syntax \"%s\" has no color commands"
 msgstr "La sintaxis «%s» no tiene órdenes de color"
 
-#: src/rcfile.c:751
+#: src/rcfile.c:803
 msgid "Missing key name"
 msgstr "Falta el nombre de la combinación"
 
-#: src/rcfile.c:768 src/rcfile.c:775
+#: src/rcfile.c:820 src/rcfile.c:827
 #, c-format
 msgid "Key name %s is invalid"
 msgstr "El nombre de combinación «%s» no es válido"
 
-#: src/rcfile.c:784
+#: src/rcfile.c:836
 msgid "Must specify a function to bind the key to"
 msgstr "Debe especificar una función a la cual vincular la tecla"
 
 #. TRANSLATORS: Do not translate the word "all".
-#: src/rcfile.c:795
+#: src/rcfile.c:847
 msgid "Must specify a menu (or \"all\") in which to bind/unbind the key"
 msgstr ""
 "Debe especificar un menú (o «all») en el cual vincular/desvincular la tecla"
 
-#: src/rcfile.c:801
+#: src/rcfile.c:853
 #, c-format
 msgid "Unknown menu: %s"
 msgstr "Menú desconocido: %s"
 
-#: src/rcfile.c:858
+#: src/rcfile.c:910
 #, c-format
 msgid "Function '%s' does not exist in menu '%s'"
 msgstr "La función «%s» no existe en el menú «%s»"
 
-#: src/rcfile.c:868
+#: src/rcfile.c:920
 #, c-format
 msgid "Keystroke %s may not be rebound"
 msgstr "La combinación %s no puede ser revinculada"
 
-#: src/rcfile.c:950 src/rcfile.c:1520
+#: src/rcfile.c:1004 src/rcfile.c:1595
 #, c-format
-msgid "Command \"%s\" not understood"
+msgid "Command '%s' not understood"
 msgstr "Orden «%s» no reconocida"
 
-#: src/rcfile.c:978
+#: src/rcfile.c:1032
 msgid "Path is too long"
 msgstr "La ruta es demasiado larga"
 
-#: src/rcfile.c:992
+#: src/rcfile.c:1046
 #, c-format
 msgid "Error expanding %s: %s"
 msgstr "Error al expandir «%s»: %s"
 
-#: src/rcfile.c:1062 src/rcfile.c:1073
+#: src/rcfile.c:1116 src/rcfile.c:1127
 #, c-format
 msgid "Color '%s' takes no prefix"
 msgstr "El color «%s» no toma prefijo"
 
-#: src/rcfile.c:1081
+#: src/rcfile.c:1135
 #, c-format
 msgid "Color \"%s\" not understood"
 msgstr "Color «%s» no reconocido"
 
-#: src/rcfile.c:1097 src/rcfile.c:1108
+#: src/rcfile.c:1151 src/rcfile.c:1162
 msgid "An attribute requires a subsequent comma"
 msgstr "Los atributos deben ir seguidos de coma"
 
-#: src/rcfile.c:1152
+#: src/rcfile.c:1206
 msgid "Missing color name"
 msgstr "Falta un nombre de color"
 
-#: src/rcfile.c:1163 src/rcfile.c:1263
+#: src/rcfile.c:1217 src/rcfile.c:1317
 #, c-format
 msgid "Missing regex string after '%s' command"
 msgstr "Falta una cadena regex detrás de la orden «%s»"
 
-#: src/rcfile.c:1189
+#: src/rcfile.c:1243
 msgid "\"start=\" requires a corresponding \"end=\""
 msgstr "«start=» requiere su «end=» correspondiente"
 
-#: src/rcfile.c:1252 src/rcfile.c:1501
+#: src/rcfile.c:1306 src/rcfile.c:1576
 #, c-format
 msgid "A '%s' command requires a preceding 'syntax' command"
 msgstr "La orden «%s» requiere una orden «syntax» que lo preceda"
 
-#: src/rcfile.c:1258
+#: src/rcfile.c:1312
 #, c-format
 msgid "The \"default\" syntax does not accept '%s' regexes"
 msgstr "La sintaxis «default» no admite regex «%s»"
 
-#: src/rcfile.c:1305
+#: src/rcfile.c:1359
 #, c-format
 msgid "Missing argument after '%s'"
 msgstr "Falta un argumento después de «%s»"
 
-#: src/rcfile.c:1315
+#: src/rcfile.c:1369
 #, c-format
 msgid "Argument of '%s' lacks closing \""
 msgstr "Al argumento «%s» le falta una \" de cierre"
 
-#: src/rcfile.c:1365
+#: src/rcfile.c:1419
 #, c-format
 msgid "No key is bound to function '%s' in menu '%s'.  Exiting.\n"
 msgstr ""
 "No hay ninguna tecla vinculada a la función «%s» en el menú «%s».  "
 "Terminando.\n"
 
-#: src/rcfile.c:1367
+#: src/rcfile.c:1421
 msgid ""
 "If needed, use nano with the -I option to adjust your nanorc settings.\n"
 msgstr ""
 "Si es necesario, use nano con la opción -I para ajustar su configuración "
 "nanorc.\n"
 
-#: src/rcfile.c:1434
+#: src/rcfile.c:1509
 #, c-format
 msgid "Could not find syntax \"%s\" to extend"
 msgstr "No se pudo encontrar la sintaxis «%s» para extender"
 
-#: src/rcfile.c:1491
+#: src/rcfile.c:1566
 #, c-format
-msgid "Command \"%s\" not allowed in included file"
+msgid "Command '%s' not allowed in included file"
 msgstr "No se admite la orden «%s» en el fichero incluido"
 
-#: src/rcfile.c:1532
+#: src/rcfile.c:1607
 msgid "Missing option"
 msgstr "Falta una opción"
 
-#: src/rcfile.c:1546
+#: src/rcfile.c:1617
 #, c-format
 msgid "Unknown option: %s"
 msgstr "Opción desconocida: %s"
 
-#: src/rcfile.c:1561
+#: src/rcfile.c:1625
 #, c-format
-msgid "Cannot unset option \"%s\""
+msgid "Put '%s %s' before first 'bind' command"
+msgstr "Ponga «%s %s» antes de la primera orden «bind»"
+
+#: src/rcfile.c:1643
+#, c-format
+msgid "Cannot unset option '%s'"
 msgstr "No es posible desactivar la opción «%s»"
 
-#: src/rcfile.c:1566
+#: src/rcfile.c:1648
 #, c-format
-msgid "Option \"%s\" requires an argument"
+msgid "Option '%s' requires an argument"
 msgstr "La opción «%s» precisa un argumento"
 
-#: src/rcfile.c:1578
-msgid "Argument is not a valid multibyte string"
-msgstr "El argumento no es una cadena multibyte válida"
-
-#: src/rcfile.c:1625 src/rcfile.c:1643 src/rcfile.c:1648
+#: src/rcfile.c:1688 src/rcfile.c:1699 src/rcfile.c:1704
 msgid "Non-blank characters required"
 msgstr "Se precisan caracteres que no sean blancos"
 
-#: src/rcfile.c:1627
+#: src/rcfile.c:1690
 msgid "Even number of characters required"
 msgstr "Se precisa un número par de caracteres"
 
-#: src/rcfile.c:1632
+#: src/rcfile.c:1721
 msgid "Two single-column characters required"
 msgstr "Se precisan dos caracteres de una sola columna"
 
-#: src/rcfile.c:1723
+#: src/rcfile.c:1773
 msgid "Specified rcfile does not exist\n"
 msgstr "El fichero de configuración especificado no existe\n"
 
-#: src/rcfile.c:1742
+#: src/rcfile.c:1792
 msgid "I can't find my home directory!  Wah!"
 msgstr "No se encontró el directorio del usuario.  ¡Ay!"
 
@@ -2822,7 +2824,7 @@ msgid "Invoking formatter..."
 msgstr "Invocando el formateador..."
 
 #: src/text.c:2183 src/text.c:2534 src/text.c:2536 src/text.c:2538
-#: src/text.c:2786
+#: src/text.c:2787
 #, c-format
 msgid "Error invoking '%s'"
 msgstr "Error al invocar «%s»"
@@ -2872,102 +2874,101 @@ msgstr "Siguiente palabra..."
 msgid "Invoking spell checker..."
 msgstr "Invocando el corrector ortográfico..."
 
-#: src/text.c:2454 src/text.c:2692
+#: src/text.c:2454 src/text.c:2693
 msgid "Could not get size of pipe buffer"
 msgstr "No se pudo obtener el tamaño del búfer de la tubería («pipe»)"
 
-#: src/text.c:2540 src/text.c:2791
+#: src/text.c:2540 src/text.c:2792
 #, c-format
 msgid "Error reading pipe: %s"
 msgstr "Error al leer tubería («pipe»): %s"
 
-#: src/text.c:2627
+#: src/text.c:2628
 msgid "No linter is defined for this type of file"
 msgstr "No se ha definido un corrector de sintaxis para este tipo de fichero"
 
-#: src/text.c:2637
+#: src/text.c:2638
 msgid "Save modified buffer before linting?"
 msgstr "¿Guardar el búfer modificado antes de invocar el corrector?"
 
-#: src/text.c:2654
+#: src/text.c:2655
 msgid "Invoking linter..."
 msgstr "Invocando el corrector de sintaxis..."
 
-#: src/text.c:2796
+#: src/text.c:2797
 #, c-format
 msgid "Zero messages from '%s'"
 msgstr "Ningún mensaje de «%s»"
 
-#: src/text.c:2834
+#: src/text.c:2832
 #, c-format
-msgid "This message is for unopened file %s, open it in a new buffer?"
-msgstr ""
-"Este mensaje es para el fichero no abierto %s; ¿abrirlo en un nuevo búfer?"
+msgid "Message for '%s'. Open this file? "
+msgstr "Mensaje para «%s». ¿Abrir este fichero? "
 
-#: src/text.c:2869
+#: src/text.c:2868
 msgid "No messages for this file"
 msgstr "No hay mensajes para este fichero"
 
-#: src/text.c:2919
+#: src/text.c:2918
 msgid "At first message"
 msgstr "Este es el primer mensaje"
 
-#: src/text.c:2929
+#: src/text.c:2928
 msgid "At last message"
 msgstr "Este es el último mensaje"
 
-#: src/text.c:2969
+#: src/text.c:2970
 msgid "No formatter is defined for this type of file"
 msgstr "No se ha definido un formateador para este tipo de fichero"
 
-#: src/text.c:3044
+#: src/text.c:3045
 #, c-format
 msgid "%s%zd %s,  %zu %s,  %zu %s"
 msgstr "%s%zd %s,  %zu %s,  %zu %s"
 
-#: src/text.c:3045
+#: src/text.c:3046
 msgid "In Selection:  "
 msgstr "En la selección: "
 
-#: src/text.c:3046
+#: src/text.c:3047
 msgid "line"
 msgid_plural "lines"
 msgstr[0] "línea"
 msgstr[1] "líneas"
 
-#: src/text.c:3047
+#: src/text.c:3048
 msgid "word"
 msgid_plural "words"
 msgstr[0] "palabra"
 msgstr[1] "palabras"
 
-#: src/text.c:3048
+#: src/text.c:3049
 msgid "character"
 msgid_plural "characters"
 msgstr[0] "carácter"
 msgstr[1] "caracteres"
 
 #. TRANSLATORS: Shown when the next keystroke will be inserted verbatim.
-#: src/text.c:3066
+#: src/text.c:3067
 msgid "Verbatim Input"
 msgstr "Entrada literal"
 
 #. TRANSLATORS: An invalid verbatim Unicode code was typed.
-#: src/text.c:3090
+#: src/text.c:3091
 msgid "Invalid code"
 msgstr "Código no válido"
 
 #. TRANSLATORS: Shown when no text is directly left of the cursor.
-#: src/text.c:3177
+#: src/text.c:3178
 msgid "No word fragment"
 msgstr "No es fragmento de palabra"
 
-#: src/text.c:3280
+#: src/text.c:3281
 msgid "No further matches"
 msgstr "No hay más coincidencias"
 
 #. TRANSLATORS: Shown when there are zero possible completions.
-#: src/text.c:3283
+#: src/text.c:3284
 msgid "No matches"
 msgstr "No hay coincidencias"
 
@@ -3002,88 +3003,88 @@ msgstr "Demasiados errores de stdin\n"
 
 #. TRANSLATORS: This is shown while a six-digit hexadecimal
 #. * Unicode character code (%s) is being typed in.
-#: src/winio.c:1421
+#: src/winio.c:1420
 #, c-format
 msgid "Unicode Input: %s"
 msgstr "Entrada de Unicode: %s"
 
 #. TRANSLATORS: The next five are "labels" in the title bar.
-#: src/winio.c:2035
+#: src/winio.c:2034
 msgid "Linting --"
 msgstr "Analizando --"
 
-#: src/winio.c:2041
+#: src/winio.c:2040
 msgid "DIR:"
 msgstr "DIR:"
 
-#: src/winio.c:2061
+#: src/winio.c:2060
 msgid "View"
 msgstr "Ver"
 
-#: src/winio.c:2067 src/winio.c:2071
+#: src/winio.c:2066 src/winio.c:2070
 msgid "Modified"
 msgstr "Modificado"
 
-#: src/winio.c:2069
+#: src/winio.c:2068
 msgid "Restricted"
 msgstr "Restringido"
 
-#: src/winio.c:2166
+#: src/winio.c:2165
 msgid "(nameless)"
 msgstr "(sin nombre)"
 
-#: src/winio.c:2200
+#: src/winio.c:2199
 #, c-format
 msgid " (%zu line)"
 msgid_plural " (%zu lines)"
 msgstr[0] " (%zu línea)"
 msgstr[1] " (%zu líneas)"
 
-#: src/winio.c:2202
+#: src/winio.c:2201
 #, c-format
 msgid " (%zu line, %s)"
 msgid_plural " (%zu lines, %s)"
 msgstr[0] " (%zu línea, %s)"
 msgstr[1] " (%zu líneas, %s)"
 
-#: src/winio.c:3511
+#: src/winio.c:3510
 #, c-format
 msgid "line %*zd/%zd (%2d%%), col %2zu/%2zu (%3d%%), char %*zu/%zu (%2d%%)"
 msgstr "línea %*zd/%zd (%2d%%), col %2zu/%2zu (%3d%%), car %*zu/%zu (%2d%%)"
 
-#: src/winio.c:3665
+#: src/winio.c:3664
 msgid "The nano text editor"
 msgstr "El editor de textos GNU nano"
 
-#: src/winio.c:3666
+#: src/winio.c:3665
 msgid "version"
 msgstr "versión"
 
-#: src/winio.c:3667
+#: src/winio.c:3666
 msgid "Brought to you by:"
 msgstr "Por cortesía de:"
 
-#: src/winio.c:3668
+#: src/winio.c:3667
 msgid "Special thanks to:"
 msgstr "Agradecimientos especiales para:"
 
-#: src/winio.c:3669
+#: src/winio.c:3668
 msgid "The Free Software Foundation"
 msgstr "La Free Software Foundation"
 
-#: src/winio.c:3670
+#: src/winio.c:3669
 msgid "the many translators and the TP"
 msgstr "los traductores y el TP"
 
-#: src/winio.c:3671
+#: src/winio.c:3670
 msgid "For ncurses:"
 msgstr "Por ncurses:"
 
-#: src/winio.c:3672
+#: src/winio.c:3671
 msgid "and anyone else we forgot..."
 msgstr "y cualquiera de quien nos hayamos olvidado..."
 
-#: src/winio.c:3673
+#: src/winio.c:3672
 msgid "Thank you for using nano!"
 msgstr "Gracias por usar nano."
 
@@ -3190,6 +3191,6 @@ msgstr "Expresión regular demasiado grande"
 msgid "Unmatched ) or \\)"
 msgstr ") o \\) desemparejado"
 
-#: lib/regcomp.c:669
+#: lib/regcomp.c:680
 msgid "No previous regular expression"
 msgstr "No hay expresión regular previa"
