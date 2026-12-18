@@ -1237,19 +1237,16 @@ void terminal_init(void)
 #endif
 }
 
-/* Ask ncurses for a keycode, or assign a default one. */
+/* Tell ncurses which keycode to assign to the given capability. */
 int get_keycode(const char *keyname, const int standard)
 {
-#ifdef HAVE_KEY_DEFINED
+#ifdef HAVE_DEFINE_KEY
 	const char *keyvalue = tigetstr(keyname);
 
-	if (keyvalue != 0 && keyvalue != (char *)-1 && key_defined(keyvalue))
-		return key_defined(keyvalue);
+	if (keyvalue && keyvalue != (char *)-1)
+		define_key(keyvalue, standard);
 #endif
-#ifdef DEBUG
-	if (!ISSET(RAW_SEQUENCES))
-		fprintf(stderr, "Using fallback keycode for %s\n", keyname);
-#endif
+
 	return standard;
 }
 
