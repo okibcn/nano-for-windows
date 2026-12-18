@@ -1238,16 +1238,16 @@ void terminal_init(void)
 }
 
 /* Tell ncurses which keycode to assign to the given capability. */
-int get_keycode(const char *keyname, const int standard)
+int get_keycode(const char *capability, const int keycode)
 {
 #ifdef HAVE_DEFINE_KEY
-	const char *keyvalue = tigetstr(keyname);
+	const char *sequence = tigetstr(capability);
 
-	if (keyvalue && keyvalue != (char *)-1)
-		define_key(keyvalue, standard);
+	if (sequence && sequence != (char *)-1)
+		define_key(sequence, keycode);
 #endif
 
-	return standard;
+	return keycode;
 }
 
 #ifdef ENABLE_LINENUMBERS
