@@ -1238,7 +1238,7 @@ void terminal_init(void)
 }
 
 /* Tell ncurses which keycode to assign to the given capability. */
-int get_keycode(const char *capability, const int keycode)
+void set_keycode_for(const char *capability, const int keycode)
 {
 #ifdef HAVE_DEFINE_KEY
 	const char *sequence = tigetstr(capability);
@@ -1246,8 +1246,6 @@ int get_keycode(const char *capability, const int keycode)
 	if (sequence && sequence != (char *)-1)
 		define_key(sequence, keycode);
 #endif
-
-	return keycode;
 }
 
 #ifdef ENABLE_LINENUMBERS
@@ -2439,45 +2437,45 @@ int main(int argc, char **argv)
 	mouse_init();
 #endif
 
-	/* Ask ncurses for the key codes for most modified editing keys. */
-	controlleft = get_keycode("kLFT5", CONTROL_LEFT);
-	controlright = get_keycode("kRIT5", CONTROL_RIGHT);
-	controlup = get_keycode("kUP5", CONTROL_UP);
-	controldown = get_keycode("kDN5", CONTROL_DOWN);
+	/* Tell ncurses the key codes for most modified editing keys. */
+	set_keycode_for("kLFT5", CONTROL_LEFT);
+	set_keycode_for("kRIT5", CONTROL_RIGHT);
+	set_keycode_for("kUP5", CONTROL_UP);
+	set_keycode_for("kDN5", CONTROL_DOWN);
 
-	controlhome = get_keycode("kHOM5", CONTROL_HOME);
-	controlend = get_keycode("kEND5", CONTROL_END);
+	set_keycode_for("kHOM5", CONTROL_HOME);
+	set_keycode_for("kEND5", CONTROL_END);
 #ifndef NANO_TINY
-	controldelete = get_keycode("kDC5", CONTROL_DELETE);
-	controlshiftdelete = get_keycode("kDC6", CONTROL_SHIFT_DELETE);
+	set_keycode_for("kDC5", CONTROL_DELETE);
+	set_keycode_for("kDC6", CONTROL_SHIFT_DELETE);
 
-	shiftup = get_keycode("kUP", SHIFT_UP);
-	shiftdown = get_keycode("kDN", SHIFT_DOWN);
+	set_keycode_for("kUP", SHIFT_UP);
+	set_keycode_for("kDN", SHIFT_DOWN);
 
-	shiftcontrolleft = get_keycode("kLFT6", SHIFT_CONTROL_LEFT);
-	shiftcontrolright = get_keycode("kRIT6", SHIFT_CONTROL_RIGHT);
-	shiftcontrolup = get_keycode("kUP6", SHIFT_CONTROL_UP);
-	shiftcontroldown = get_keycode("kDN6", SHIFT_CONTROL_DOWN);
+	set_keycode_for("kLFT6", SHIFT_CONTROL_LEFT);
+	set_keycode_for("kRIT6", SHIFT_CONTROL_RIGHT);
+	set_keycode_for("kUP6", SHIFT_CONTROL_UP);
+	set_keycode_for("kDN6", SHIFT_CONTROL_DOWN);
 
-	shiftcontrolhome = get_keycode("kHOM6", SHIFT_CONTROL_HOME);
-	shiftcontrolend = get_keycode("kEND6", SHIFT_CONTROL_END);
+	set_keycode_for("kHOM6", SHIFT_CONTROL_HOME);
+	set_keycode_for("kEND6", SHIFT_CONTROL_END);
 
-	altleft = get_keycode("kLFT3", ALT_LEFT);
-	altright = get_keycode("kRIT3", ALT_RIGHT);
-	altup = get_keycode("kUP3", ALT_UP);
-	altdown = get_keycode("kDN3", ALT_DOWN);
+	set_keycode_for("kLFT3", ALT_LEFT);
+	set_keycode_for("kRIT3", ALT_RIGHT);
+	set_keycode_for("kUP3", ALT_UP);
+	set_keycode_for("kDN3", ALT_DOWN);
 
-	althome = get_keycode("kHOM3", ALT_HOME);
-	altend = get_keycode("kEND3", ALT_END);
-	altpageup = get_keycode("kPRV3", ALT_PAGEUP);
-	altpagedown = get_keycode("kNXT3", ALT_PAGEDOWN);
-	altinsert = get_keycode("kIC3", ALT_INSERT);
-	altdelete = get_keycode("kDC3", ALT_DELETE);
+	set_keycode_for("kHOM3", ALT_HOME);
+	set_keycode_for("kEND3", ALT_END);
+	set_keycode_for("kPRV3", ALT_PAGEUP);
+	set_keycode_for("kNXT3", ALT_PAGEDOWN);
+	set_keycode_for("kIC3", ALT_INSERT);
+	set_keycode_for("kDC3", ALT_DELETE);
 
-	shiftaltleft = get_keycode("kLFT4", SHIFT_ALT_LEFT);
-	shiftaltright = get_keycode("kRIT4", SHIFT_ALT_RIGHT);
-	shiftaltup = get_keycode("kUP4", SHIFT_ALT_UP);
-	shiftaltdown = get_keycode("kDN4", SHIFT_ALT_DOWN);
+	set_keycode_for("kLFT4", SHIFT_ALT_LEFT);
+	set_keycode_for("kRIT4", SHIFT_ALT_RIGHT);
+	set_keycode_for("kUP4", SHIFT_ALT_UP);
+	set_keycode_for("kDN4", SHIFT_ALT_DOWN);
 
 #ifdef HAVE_DEFINE_KEY
 	/* Tell ncurses to transform bracketed-paste sequences into keycodes. */
@@ -2486,10 +2484,10 @@ int main(int argc, char **argv)
 #endif
 #endif /* NANO_TINY */
 
-	operatorslash = get_keycode("kpDIV", ERR);
-	operatorstar  = get_keycode("kpMUL", ERR);
-	operatorminus = get_keycode("kpSUB", ERR);
-	operatorplus  = get_keycode("kpADD", ERR);
+	set_keycode_for("kpDIV", OPERATOR_SLASH);
+	set_keycode_for("kpMUL", OPERATOR_STAR);
+	set_keycode_for("kpSUB", OPERATOR_MINUS);
+	set_keycode_for("kpADD", OPERATOR_PLUS);
 
 	/* Disable the type-ahead checking that ncurses normally does. */
 	typeahead(-1);

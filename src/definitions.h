@@ -214,6 +214,11 @@
 #define SHIFT_DELETE    0x45D
 #define SHIFT_TAB       0x45F
 
+#define OPERATOR_SLASH  0x4A1
+#define OPERATOR_STAR   0x4A4
+#define OPERATOR_MINUS  0x4A9
+#define OPERATOR_PLUS   0x4AA
+
 /* Custom keycodes for signaling the start and end of a bracketed paste. */
 #define START_OF_PASTE  0x4B5
 #define END_OF_PASTE    0x4BE

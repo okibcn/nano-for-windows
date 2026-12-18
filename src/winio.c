@@ -1130,77 +1130,41 @@ int parse_kbinput(WINDOW *frame)
 		}
 	}
 
-	if (keycode == controlleft)
-		return CONTROL_LEFT;
-	else if (keycode == controlright)
-		return CONTROL_RIGHT;
-	else if (keycode == controlup)
-		return CONTROL_UP;
-	else if (keycode == controldown)
-		return CONTROL_DOWN;
-	else if (keycode == controlhome)
-		return CONTROL_HOME;
-	else if (keycode == controlend)
-		return CONTROL_END;
 #ifndef NANO_TINY
-	else if (keycode == controldelete)
-		return CONTROL_DELETE;
-	else if (keycode == controlshiftdelete)
-		return CONTROL_SHIFT_DELETE;
-	else if (keycode == shiftup) {
+	if (keycode == SHIFT_UP) {
 		shift_held = TRUE;
 		return KEY_UP;
-	} else if (keycode == shiftdown) {
+	} else if (keycode == SHIFT_DOWN) {
 		shift_held = TRUE;
 		return KEY_DOWN;
-	} else if (keycode == shiftcontrolleft) {
+	} else if (keycode == SHIFT_CONTROL_LEFT) {
 		shift_held = TRUE;
 		return CONTROL_LEFT;
-	} else if (keycode == shiftcontrolright) {
+	} else if (keycode == SHIFT_CONTROL_RIGHT) {
 		shift_held = TRUE;
 		return CONTROL_RIGHT;
-	} else if (keycode == shiftcontrolup) {
+	} else if (keycode == SHIFT_CONTROL_UP) {
 		shift_held = TRUE;
 		return CONTROL_UP;
-	} else if (keycode == shiftcontroldown) {
+	} else if (keycode == SHIFT_CONTROL_DOWN) {
 		shift_held = TRUE;
 		return CONTROL_DOWN;
-	} else if (keycode == shiftcontrolhome) {
+	} else if (keycode == SHIFT_CONTROL_HOME) {
 		shift_held = TRUE;
 		return CONTROL_HOME;
-	} else if (keycode == shiftcontrolend) {
+	} else if (keycode == SHIFT_CONTROL_END) {
 		shift_held = TRUE;
 		return CONTROL_END;
-	} else if (keycode == altleft)
-		return ALT_LEFT;
-	else if (keycode == altright)
-		return ALT_RIGHT;
-	else if (keycode == altup)
-		return ALT_UP;
-	else if (keycode == altdown)
-		return ALT_DOWN;
-	else if (keycode == althome)
-		return ALT_HOME;
-	else if (keycode == altend)
-		return ALT_END;
-	else if (keycode == altpageup)
-		return ALT_PAGEUP;
-	else if (keycode == altpagedown)
-		return ALT_PAGEDOWN;
-	else if (keycode == altinsert)
-		return ALT_INSERT;
-	else if (keycode == altdelete)
-		return ALT_DELETE;
-	else if (keycode == shiftaltleft) {
+	} else if (keycode == SHIFT_ALT_LEFT) {
 		shift_held = TRUE;
 		return KEY_HOME;
-	} else if (keycode == shiftaltright) {
+	} else if (keycode == SHIFT_ALT_RIGHT) {
 		shift_held = TRUE;
 		return KEY_END;
-	} else if (keycode == shiftaltup) {
+	} else if (keycode == SHIFT_ALT_UP) {
 		shift_held = TRUE;
 		return KEY_PPAGE;
-	} else if (keycode == shiftaltdown) {
+	} else if (keycode == SHIFT_ALT_DOWN) {
 		shift_held = TRUE;
 		return KEY_NPAGE;
 	} else if ((KEY_F0 + 24) < keycode && keycode < (KEY_F0 + 64))
@@ -1338,10 +1302,10 @@ int parse_kbinput(WINDOW *frame)
 			return ERR;    /* Ignore this keystroke. */
 
 		default:
-			if (keycode == operatorslash)  return '/';
-			if (keycode == operatorstar)   return '*';
-			if (keycode == operatorminus)  return '-';
-			if (keycode == operatorplus)   return '+';
+			if (keycode == OPERATOR_SLASH)  return '/';
+			if (keycode == OPERATOR_STAR)   return '*';
+			if (keycode == OPERATOR_MINUS)  return '-';
+			if (keycode == OPERATOR_PLUS)   return '+';
 	}
 
 	return keycode;

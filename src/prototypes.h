@@ -70,26 +70,6 @@ extern char *present_path;
 
 extern unsigned flags[4];
 
-extern int controlleft, controlright;
-extern int controlup, controldown;
-extern int controlhome, controlend;
-#ifndef NANO_TINY
-extern int controldelete, controlshiftdelete;
-extern int shiftup, shiftdown;
-extern int shiftcontrolleft, shiftcontrolright;
-extern int shiftcontrolup, shiftcontroldown;
-extern int shiftcontrolhome, shiftcontrolend;
-extern int altleft, altright;
-extern int altup, altdown;
-extern int althome, altend;
-extern int altpageup, altpagedown;
-extern int altinsert, altdelete;
-extern int shiftaltleft, shiftaltright;
-extern int shiftaltup, shiftaltdown;
-#endif
-extern int operatorslash, operatorstar;
-extern int operatorminus, operatorplus;
-
 #ifdef ENABLED_WRAPORJUSTIFY
 extern ssize_t fill;
 extern size_t wrap_at;
