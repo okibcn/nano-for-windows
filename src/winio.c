@@ -676,20 +676,22 @@ int convert_CSI_sequence(const int *seq, size_t length, int *consumed)
 						}
 						break;
 					case '6':
+						shift_held = TRUE;
 						switch (seq[3]) {
 							case 'A': /* Esc [ 1 ; 6 A == Shift-Ctrl-Up on xterm. */
-								return shiftcontrolup;
+								return CONTROL_UP;
 							case 'B': /* Esc [ 1 ; 6 B == Shift-Ctrl-Down on xterm. */
-								return shiftcontroldown;
+								return CONTROL_DOWN;
 							case 'C': /* Esc [ 1 ; 6 C == Shift-Ctrl-Right on xterm. */
-								return shiftcontrolright;
+								return CONTROL_RIGHT;
 							case 'D': /* Esc [ 1 ; 6 D == Shift-Ctrl-Left on xterm. */
-								return shiftcontrolleft;
+								return CONTROL_LEFT;
 							case 'F': /* Esc [ 1 ; 6 F == Shift-Ctrl-End on xterm. */
-								return shiftcontrolend;
+								return CONTROL_END;
 							case 'H': /* Esc [ 1 ; 6 H == Shift-Ctrl-Home on xterm. */
-								return shiftcontrolhome;
+								return CONTROL_HOME;
 						}
+						shift_held = FALSE;
 						break;
 				}
 #endif /* !NANO-TINY */
@@ -765,7 +767,7 @@ int convert_CSI_sequence(const int *seq, size_t length, int *consumed)
 					return CONTROL_DELETE;
 				if (seq[2] == '6')
 					/* Esc [ 3 ; 6 ~ == Ctrl-Shift-Delete on xterm. */
-					return controlshiftdelete;
+					return CONTROL_SHIFT_DELETE;
 #endif
 			}
 #ifndef NANO_TINY
@@ -777,7 +779,7 @@ int convert_CSI_sequence(const int *seq, size_t length, int *consumed)
 				return CONTROL_DELETE;
 			if (length > 1 && seq[1] == '@')
 				/* Esc [ 3 @ == Ctrl-Shift-Delete on urxvt. */
-				return controlshiftdelete;
+				return CONTROL_SHIFT_DELETE;
 			if (length > 2 && seq[2] == '~')
 				/* Esc [ 3 n ~ == F17...F20 on some terminals. */
 				*consumed = 3;
@@ -795,8 +797,10 @@ int convert_CSI_sequence(const int *seq, size_t length, int *consumed)
 			else if (length > 3 && seq[1] == ';' && seq[3] == '~') {
 				*consumed = 4;
 #ifndef NANO_TINY
-				if (seq[2] == '2')
-					return shiftaltup;
+				if (seq[2] == '2') {
+					shift_held = TRUE;
+					return KEY_PPAGE;
+				}
 				if (seq[2] == '3')
 					return ALT_PAGEUP;
 #endif
@@ -809,8 +813,10 @@ int convert_CSI_sequence(const int *seq, size_t length, int *consumed)
 			else if (length > 3 && seq[1] == ';' && seq[3] == '~') {
 				*consumed = 4;
 #ifndef NANO_TINY
-				if (seq[2] == '2')
-					return shiftaltdown;
+				if (seq[2] == '2') {
+					shift_held = TRUE;
+					return KEY_NPAGE;
+				}
 				if (seq[2] == '3')
 					return ALT_PAGEDOWN;
 #endif
@@ -827,8 +833,10 @@ int convert_CSI_sequence(const int *seq, size_t length, int *consumed)
 			else if (length > 1 && seq[1] == '^')
 				return CONTROL_HOME;
 #ifndef NANO_TINY
-			else if (length > 1 && seq[1] == '@')
-				return shiftcontrolhome;
+			else if (length > 1 && seq[1] == '@') {
+				shift_held = TRUE;
+				return CONTROL_HOME;
+			}
 #endif
 			break;
 		case '8': /* Esc [ 8 ~ == End on Eterm/rxvt;
@@ -842,8 +850,10 @@ int convert_CSI_sequence(const int *seq, size_t length, int *consumed)
 			else if (length > 1 && seq[1] == '^')
 				return CONTROL_END;
 #ifndef NANO_TINY
-			else if (length > 1 && seq[1] == '@')
-				return shiftcontrolend;
+			else if (length > 1 && seq[1] == '@') {
+				shift_held = TRUE;
+				return CONTROL_END;
+			}
 #endif
 			break;
 		case '9': /* Esc [ 9 == Delete on Mach console. */
