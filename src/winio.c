@@ -1262,16 +1262,16 @@ int parse_kbinput(WINDOW *frame)
 		case KEY_SRIGHT:
 			shift_held = TRUE;
 			return KEY_RIGHT;
-#ifdef KEY_SUP  /* Ncurses doesn't know Shift+Up. */
-		case KEY_SUP:
+#ifdef KEY_SUP
+		case KEY_SUP:    /* Shift+Up in PDcurses. */
 #endif
-		case KEY_SR:    /* Scroll backward, on Xfce4-terminal. */
+		case KEY_SR:     /* Scroll backward, on VTE-based terminals. */
 			shift_held = TRUE;
 			return KEY_UP;
-#ifdef KEY_SDOWN  /* Ncurses doesn't know Shift+Down. */
-		case KEY_SDOWN:
+#ifdef KEY_SDOWN
+		case KEY_SDOWN:  /* Shift+Down in PDcurses. */
 #endif
-		case KEY_SF:    /* Scroll forward, on Xfce4-terminal. */
+		case KEY_SF:     /* Scroll forward, on VTE-based terminals. */
 			shift_held = TRUE;
 			return KEY_DOWN;
 		case KEY_SHOME:
