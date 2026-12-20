@@ -1262,22 +1262,18 @@ int parse_kbinput(WINDOW *frame)
 		case KEY_SRIGHT:
 			shift_held = TRUE;
 			return KEY_RIGHT;
-#ifdef KEY_SR
 #ifdef KEY_SUP  /* Ncurses doesn't know Shift+Up. */
 		case KEY_SUP:
 #endif
 		case KEY_SR:    /* Scroll backward, on Xfce4-terminal. */
 			shift_held = TRUE;
 			return KEY_UP;
-#endif
-#ifdef KEY_SF
 #ifdef KEY_SDOWN  /* Ncurses doesn't know Shift+Down. */
 		case KEY_SDOWN:
 #endif
 		case KEY_SF:    /* Scroll forward, on Xfce4-terminal. */
 			shift_held = TRUE;
 			return KEY_DOWN;
-#endif
 		case KEY_SHOME:
 		case SHIFT_HOME:
 			shift_held = TRUE;
@@ -1293,18 +1289,14 @@ int parse_kbinput(WINDOW *frame)
 			return CONTROL_END;
 #endif
 #ifndef NANO_TINY
-#ifdef KEY_SPREVIOUS
 		case KEY_SPREVIOUS:
-#endif
 		case SHIFT_PAGEUP:    /* Fake key, from Shift+Alt+Up. */
 			shift_held = TRUE;
 #endif
 		case KEY_A3:    /* PageUp (9) on keypad with NumLock off. */
 			return KEY_PPAGE;
 #ifndef NANO_TINY
-#ifdef KEY_SNEXT
 		case KEY_SNEXT:
-#endif
 		case SHIFT_PAGEDOWN:    /* Fake key, from Shift+Alt+Down. */
 			shift_held = TRUE;
 #endif
