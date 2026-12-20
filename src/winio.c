@@ -1337,9 +1337,7 @@ int parse_kbinput(WINDOW *frame)
 		case KEY_ALT_L:
 		case KEY_ALT_R:
 #endif
-#ifdef KEY_RESIZE  /* SunOS 5.7-5.9 doesn't know KEY_RESIZE. */
 		case KEY_RESIZE:
-#endif
 #ifndef NANO_TINY
 		case KEY_FRESH:
 #endif
