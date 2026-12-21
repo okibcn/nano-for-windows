@@ -1284,18 +1284,14 @@ int parse_kbinput(WINDOW *frame)
 			shift_held = TRUE;
 		case KEY_C1:    /* End (1) on keypad with NumLock off. */
 			return KEY_END;
-#ifndef NANO_TINY
 		case KEY_SPREVIOUS:
 		case SHIFT_PAGEUP:    /* Fake key, from Shift+Alt+Up. */
 			shift_held = TRUE;
-#endif
 		case KEY_A3:    /* PageUp (9) on keypad with NumLock off. */
 			return KEY_PPAGE;
-#ifndef NANO_TINY
 		case KEY_SNEXT:
 		case SHIFT_PAGEDOWN:    /* Fake key, from Shift+Alt+Down. */
 			shift_held = TRUE;
-#endif
 		case KEY_C3:    /* PageDown (3) on keypad with NumLock off. */
 			return KEY_NPAGE;
 		/* When requested, swap meanings of keycodes for <Bsp> and <Del>. */
