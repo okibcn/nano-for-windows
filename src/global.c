@@ -122,7 +122,6 @@ int althome, altend, altpageup, altpagedown;
 int altinsert, altdelete;
 int shiftaltleft, shiftaltright, shiftaltup, shiftaltdown;
 #endif
-int mousefocusin, mousefocusout;
 int operatorslash, operatorstar;
 int operatorminus, operatorplus;
 

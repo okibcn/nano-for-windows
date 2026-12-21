@@ -87,7 +87,6 @@ extern int altinsert, altdelete;
 extern int shiftaltleft, shiftaltright;
 extern int shiftaltup, shiftaltdown;
 #endif
-extern int mousefocusin, mousefocusout;
 extern int operatorslash, operatorstar;
 extern int operatorminus, operatorplus;
 

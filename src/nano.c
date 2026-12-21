@@ -2489,10 +2489,6 @@ int main(int argc, char **argv)
 #endif
 #endif /* NANO_TINY */
 
-#if (NCURSES_VERSION_PATCH > 20230506) && (NCURSES_VERSION_PATCH < 20231028)
-	mousefocusin = get_keycode("kxIN", ERR);
-	mousefocusout = get_keycode("kxOUT", ERR);
-#endif
 	operatorslash = get_keycode("kpDIV", ERR);
 	operatorstar  = get_keycode("kpMUL", ERR);
 	operatorminus = get_keycode("kpSUB", ERR);
