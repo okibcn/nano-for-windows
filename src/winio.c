@@ -1284,10 +1284,6 @@ int parse_kbinput(WINDOW *frame)
 			shift_held = TRUE;
 		case KEY_C1:    /* End (1) on keypad with NumLock off. */
 			return KEY_END;
-#ifdef KEY_EOL
-		case KEY_EOL:    /* Ctrl+End on rxvt-unicode. */
-			return CONTROL_END;
-#endif
 #ifndef NANO_TINY
 		case KEY_SPREVIOUS:
 		case SHIFT_PAGEUP:    /* Fake key, from Shift+Alt+Up. */
