@@ -1130,11 +1130,6 @@ int parse_kbinput(WINDOW *frame)
 		}
 	}
 
-#ifndef NANO_TINY
-	if ((KEY_F0 + 24) < keycode && keycode < (KEY_F0 + 64))
-		return FOREIGN_SEQUENCE;
-#endif
-
 	switch (keycode) {
 		case KEY_SLEFT:
 			shift_held = TRUE;
@@ -1286,6 +1281,11 @@ int parse_kbinput(WINDOW *frame)
 		}
 	}
 #endif /* __linux__ */
+
+#ifndef NANO_TINY
+	if ((KEY_F0 + 24) < keycode && keycode < (KEY_F0 + 64))
+		return FOREIGN_SEQUENCE;
+#endif
 
 	return keycode;
 }
