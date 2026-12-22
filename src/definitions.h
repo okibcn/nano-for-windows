@@ -205,12 +205,12 @@
 #define SHIFT_ALT_RIGHT  0x432
 #define SHIFT_ALT_UP     0x433
 #define SHIFT_ALT_DOWN   0x434
-#define SHIFT_UP        0x453
-#define SHIFT_DOWN      0x454
-#define SHIFT_HOME      0x455
-#define SHIFT_END       0x456
-#define SHIFT_DELETE    0x45D
-#define SHIFT_TAB       0x45F
+#define SHIFT_UP      0x453
+#define SHIFT_DOWN    0x454
+#define SHIFT_HOME    0x455
+#define SHIFT_END     0x456
+#define SHIFT_DELETE  0x45D
+#define SHIFT_TAB     0x45F
 
 #define OPERATOR_SLASH  0x4A1
 #define OPERATOR_STAR   0x4A4
