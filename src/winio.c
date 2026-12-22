@@ -648,9 +648,9 @@ int convert_CSI_sequence(const int *seq, size_t length, int *consumed)
 						 * act as if they are Home/End/PgUp/PgDown with Shift. */
 						switch (seq[3]) {
 							case 'A': /* Esc [ 1 ; 4 A == Shift-Alt-Up on xterm. */
-								return SHIFT_PAGEUP;
+								return SHIFT_ALT_UP;
 							case 'B': /* Esc [ 1 ; 4 B == Shift-Alt-Down on xterm. */
-								return SHIFT_PAGEDOWN;
+								return SHIFT_ALT_DOWN;
 							case 'C': /* Esc [ 1 ; 4 C == Shift-Alt-Right on xterm. */
 								return SHIFT_END;
 							case 'D': /* Esc [ 1 ; 4 D == Shift-Alt-Left on xterm. */
@@ -1161,12 +1161,6 @@ int parse_kbinput(WINDOW *frame)
 	} else if (keycode == SHIFT_ALT_RIGHT) {
 		shift_held = TRUE;
 		return KEY_END;
-	} else if (keycode == SHIFT_ALT_UP) {
-		shift_held = TRUE;
-		return KEY_PPAGE;
-	} else if (keycode == SHIFT_ALT_DOWN) {
-		shift_held = TRUE;
-		return KEY_NPAGE;
 	} else if ((KEY_F0 + 24) < keycode && keycode < (KEY_F0 + 64))
 		return FOREIGN_SEQUENCE;
 #endif
@@ -1204,12 +1198,12 @@ int parse_kbinput(WINDOW *frame)
 			return KEY_END;
 
 		case KEY_SPREVIOUS:
-		case SHIFT_PAGEUP:    /* Fake key, from Shift+Alt+Up. */
+		case SHIFT_ALT_UP:
 			shift_held = TRUE;
 		case KEY_A3:    /* PageUp (9) on keypad with NumLock off. */
 			return KEY_PPAGE;
 		case KEY_SNEXT:
-		case SHIFT_PAGEDOWN:    /* Fake key, from Shift+Alt+Down. */
+		case SHIFT_ALT_DOWN:
 			shift_held = TRUE;
 		case KEY_C3:    /* PageDown (3) on keypad with NumLock off. */
 			return KEY_NPAGE;
