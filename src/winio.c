@@ -652,9 +652,9 @@ int convert_CSI_sequence(const int *seq, size_t length, int *consumed)
 							case 'B': /* Esc [ 1 ; 4 B == Shift-Alt-Down on xterm. */
 								return SHIFT_ALT_DOWN;
 							case 'C': /* Esc [ 1 ; 4 C == Shift-Alt-Right on xterm. */
-								return SHIFT_END;
+								return SHIFT_ALT_RIGHT;
 							case 'D': /* Esc [ 1 ; 4 D == Shift-Alt-Left on xterm. */
-								return SHIFT_HOME;
+								return SHIFT_ALT_LEFT;
 						}
 						break;
 					case '5':
@@ -1155,12 +1155,6 @@ int parse_kbinput(WINDOW *frame)
 	} else if (keycode == SHIFT_CONTROL_END) {
 		shift_held = TRUE;
 		return CONTROL_END;
-	} else if (keycode == SHIFT_ALT_LEFT) {
-		shift_held = TRUE;
-		return KEY_HOME;
-	} else if (keycode == SHIFT_ALT_RIGHT) {
-		shift_held = TRUE;
-		return KEY_END;
 	} else if ((KEY_F0 + 24) < keycode && keycode < (KEY_F0 + 64))
 		return FOREIGN_SEQUENCE;
 #endif
@@ -1187,11 +1181,13 @@ int parse_kbinput(WINDOW *frame)
 			return KEY_DOWN;
 
 		case KEY_SHOME:
+		case SHIFT_ALT_LEFT:
 		case SHIFT_HOME:
 			shift_held = TRUE;
 		case KEY_A1:    /* Home (7) on keypad with NumLock off. */
 			return KEY_HOME;
 		case KEY_SEND:
+		case SHIFT_ALT_RIGHT:
 		case SHIFT_END:
 			shift_held = TRUE;
 		case KEY_C1:    /* End (1) on keypad with NumLock off. */
