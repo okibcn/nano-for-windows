@@ -1141,14 +1141,14 @@ int parse_kbinput(WINDOW *frame)
 #ifdef KEY_SUP
 		case KEY_SUP:    /* Shift+Up in PDcurses. */
 #endif
-		case KEY_SR:     /* Scroll backward, on VTE-based terminals. */
+		case KEY_SR:     /* Shift+Up on VTE-based terminals. */
 		case SHIFT_UP:
 			shift_held = TRUE;
 			return KEY_UP;
 #ifdef KEY_SDOWN
 		case KEY_SDOWN:  /* Shift+Down in PDcurses. */
 #endif
-		case KEY_SF:     /* Scroll forward, on VTE-based terminals. */
+		case KEY_SF:     /* Shift+Down on VTE-based terminals. */
 		case SHIFT_DOWN:
 			shift_held = TRUE;
 			return KEY_DOWN;
