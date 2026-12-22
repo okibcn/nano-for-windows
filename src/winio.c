@@ -1236,6 +1236,7 @@ int parse_kbinput(WINDOW *frame)
 		case KEY_SRIGHT:
 			shift_held = TRUE;
 			return KEY_RIGHT;
+
 #ifdef KEY_SUP
 		case KEY_SUP:    /* Shift+Up in PDcurses. */
 #endif
@@ -1248,6 +1249,7 @@ int parse_kbinput(WINDOW *frame)
 		case KEY_SF:     /* Scroll forward, on VTE-based terminals. */
 			shift_held = TRUE;
 			return KEY_DOWN;
+
 		case KEY_SHOME:
 		case SHIFT_HOME:
 			shift_held = TRUE;
@@ -1258,6 +1260,7 @@ int parse_kbinput(WINDOW *frame)
 			shift_held = TRUE;
 		case KEY_C1:    /* End (1) on keypad with NumLock off. */
 			return KEY_END;
+
 		case KEY_SPREVIOUS:
 		case SHIFT_PAGEUP:    /* Fake key, from Shift+Alt+Up. */
 			shift_held = TRUE;
@@ -1268,6 +1271,7 @@ int parse_kbinput(WINDOW *frame)
 			shift_held = TRUE;
 		case KEY_C3:    /* PageDown (3) on keypad with NumLock off. */
 			return KEY_NPAGE;
+
 		/* When requested, swap meanings of keycodes for <Bsp> and <Del>. */
 		case DEL_CODE:
 		case KEY_BACKSPACE:
@@ -1276,6 +1280,7 @@ int parse_kbinput(WINDOW *frame)
 			return (ISSET(REBIND_DELETE) ? KEY_BACKSPACE : KEY_DC);
 		case KEY_SDC:
 			return SHIFT_DELETE;
+
 		case KEY_SCANCEL:
 			return KEY_CANCEL;
 		case KEY_SSUSPEND:
