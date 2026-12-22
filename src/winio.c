@@ -1202,6 +1202,15 @@ int parse_kbinput(WINDOW *frame)
 				case KEY_IC:    return ALT_INSERT;
 			}
 		}
+		/* Are both Shift and Alt being held? */
+		if (modifiers == 0x09) {
+			switch (keycode) {
+				case KEY_UP:    return KEY_PPAGE;
+				case KEY_DOWN:  return KEY_NPAGE;
+				case KEY_LEFT:  return KEY_HOME;
+				case KEY_RIGHT: return KEY_END;
+			}
+		}
 #endif
 		/* Is Ctrl being held? */
 		if (modifiers & 0x04) {
@@ -1215,17 +1224,6 @@ int parse_kbinput(WINDOW *frame)
 				case KEY_DC:    return CONTROL_DELETE;
 			}
 		}
-#ifndef NANO_TINY
-		/* Are both Shift and Alt being held? */
-		if ((modifiers & 0x09) == 0x09) {
-			switch (keycode) {
-				case KEY_UP:    return KEY_PPAGE;
-				case KEY_DOWN:  return KEY_NPAGE;
-				case KEY_LEFT:  return KEY_HOME;
-				case KEY_RIGHT: return KEY_END;
-			}
-		}
-#endif
 	}
 #endif /* __linux__ */
 
