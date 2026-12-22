@@ -1208,6 +1208,11 @@ int parse_kbinput(WINDOW *frame)
 		case KEY_BTAB:
 			return SHIFT_TAB;
 
+		case OPERATOR_SLASH:  return '/';
+		case OPERATOR_STAR:   return '*';
+		case OPERATOR_MINUS:  return '-';
+		case OPERATOR_PLUS:   return '+';
+
 		case KEY_SBEG:
 		case KEY_BEG:
 		case KEY_B2:    /* Center (5) on keypad with NumLock off. */
@@ -1224,12 +1229,6 @@ int parse_kbinput(WINDOW *frame)
 		case KEY_FRESH:
 #endif
 			return ERR;    /* Ignore this keystroke. */
-
-		default:
-			if (keycode == OPERATOR_SLASH)  return '/';
-			if (keycode == OPERATOR_STAR)   return '*';
-			if (keycode == OPERATOR_MINUS)  return '-';
-			if (keycode == OPERATOR_PLUS)   return '+';
 	}
 
 #ifdef __linux__
