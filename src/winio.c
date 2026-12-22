@@ -1171,62 +1171,6 @@ int parse_kbinput(WINDOW *frame)
 		return FOREIGN_SEQUENCE;
 #endif
 
-#ifdef __linux__
-	unsigned char modifiers = 6;  /* Subcode for getting kernel's `shift_state`. */
-
-	/* When running on a VT, check whether Shift/Ctrl/Alt are being held.
-	 * Modifiers are: Shift (1), Ctrl (4), and Alt (8). */
-	if (on_a_vt && !mute_modifiers && ioctl(0, TIOCLINUX, &modifiers) >= 0) {
-#ifndef NANO_TINY
-		/* Is Shift being held? */
-		if (modifiers & 0x01) {
-			if (keycode == '\t')
-				return SHIFT_TAB;
-			if (keycode == KEY_DC && modifiers == 0x01)
-				return SHIFT_DELETE;
-			if (keycode == KEY_DC && modifiers == 0x05)
-				return CONTROL_SHIFT_DELETE;
-			if (!meta_key)
-				shift_held = TRUE;
-		}
-		/* Is only Alt being held? */
-		if (modifiers == 0x08) {
-			switch (keycode) {
-				case KEY_UP:    return ALT_UP;
-				case KEY_DOWN:  return ALT_DOWN;
-				case KEY_HOME:  return ALT_HOME;
-				case KEY_END:   return ALT_END;
-				case KEY_PPAGE: return ALT_PAGEUP;
-				case KEY_NPAGE: return ALT_PAGEDOWN;
-				case KEY_DC:    return ALT_DELETE;
-				case KEY_IC:    return ALT_INSERT;
-			}
-		}
-		/* Are both Shift and Alt being held? */
-		if (modifiers == 0x09) {
-			switch (keycode) {
-				case KEY_UP:    return KEY_PPAGE;
-				case KEY_DOWN:  return KEY_NPAGE;
-				case KEY_LEFT:  return KEY_HOME;
-				case KEY_RIGHT: return KEY_END;
-			}
-		}
-#endif
-		/* Is Ctrl being held? */
-		if (modifiers & 0x04) {
-			switch (keycode) {
-				case KEY_UP:    return CONTROL_UP;
-				case KEY_DOWN:  return CONTROL_DOWN;
-				case KEY_LEFT:  return CONTROL_LEFT;
-				case KEY_RIGHT: return CONTROL_RIGHT;
-				case KEY_HOME:  return CONTROL_HOME;
-				case KEY_END:   return CONTROL_END;
-				case KEY_DC:    return CONTROL_DELETE;
-			}
-		}
-	}
-#endif /* __linux__ */
-
 	switch (keycode) {
 		case KEY_SLEFT:
 			shift_held = TRUE;
@@ -1310,6 +1254,62 @@ int parse_kbinput(WINDOW *frame)
 			if (keycode == OPERATOR_MINUS)  return '-';
 			if (keycode == OPERATOR_PLUS)   return '+';
 	}
+
+#ifdef __linux__
+	unsigned char modifiers = 6;  /* Subcode for getting kernel's `shift_state`. */
+
+	/* When running on a VT, check whether Shift/Ctrl/Alt are being held.
+	 * Modifiers are: Shift (1), Ctrl (4), and Alt (8). */
+	if (on_a_vt && !mute_modifiers && ioctl(0, TIOCLINUX, &modifiers) >= 0) {
+#ifndef NANO_TINY
+		/* Is Shift being held? */
+		if (modifiers & 0x01) {
+			if (keycode == '\t')
+				return SHIFT_TAB;
+			if (keycode == KEY_DC && modifiers == 0x01)
+				return SHIFT_DELETE;
+			if (keycode == KEY_DC && modifiers == 0x05)
+				return CONTROL_SHIFT_DELETE;
+			if (!meta_key)
+				shift_held = TRUE;
+		}
+		/* Is only Alt being held? */
+		if (modifiers == 0x08) {
+			switch (keycode) {
+				case KEY_UP:    return ALT_UP;
+				case KEY_DOWN:  return ALT_DOWN;
+				case KEY_HOME:  return ALT_HOME;
+				case KEY_END:   return ALT_END;
+				case KEY_PPAGE: return ALT_PAGEUP;
+				case KEY_NPAGE: return ALT_PAGEDOWN;
+				case KEY_DC:    return ALT_DELETE;
+				case KEY_IC:    return ALT_INSERT;
+			}
+		}
+		/* Are both Shift and Alt being held? */
+		if (modifiers == 0x09) {
+			switch (keycode) {
+				case KEY_UP:    return KEY_PPAGE;
+				case KEY_DOWN:  return KEY_NPAGE;
+				case KEY_LEFT:  return KEY_HOME;
+				case KEY_RIGHT: return KEY_END;
+			}
+		}
+#endif
+		/* Is Ctrl being held? */
+		if (modifiers & 0x04) {
+			switch (keycode) {
+				case KEY_UP:    return CONTROL_UP;
+				case KEY_DOWN:  return CONTROL_DOWN;
+				case KEY_LEFT:  return CONTROL_LEFT;
+				case KEY_RIGHT: return CONTROL_RIGHT;
+				case KEY_HOME:  return CONTROL_HOME;
+				case KEY_END:   return CONTROL_END;
+				case KEY_DC:    return CONTROL_DELETE;
+			}
+		}
+	}
+#endif /* __linux__ */
 
 	return keycode;
 }
