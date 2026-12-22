@@ -1131,25 +1131,7 @@ int parse_kbinput(WINDOW *frame)
 	}
 
 #ifndef NANO_TINY
-	if (keycode == SHIFT_CONTROL_LEFT) {
-		shift_held = TRUE;
-		return CONTROL_LEFT;
-	} else if (keycode == SHIFT_CONTROL_RIGHT) {
-		shift_held = TRUE;
-		return CONTROL_RIGHT;
-	} else if (keycode == SHIFT_CONTROL_UP) {
-		shift_held = TRUE;
-		return CONTROL_UP;
-	} else if (keycode == SHIFT_CONTROL_DOWN) {
-		shift_held = TRUE;
-		return CONTROL_DOWN;
-	} else if (keycode == SHIFT_CONTROL_HOME) {
-		shift_held = TRUE;
-		return CONTROL_HOME;
-	} else if (keycode == SHIFT_CONTROL_END) {
-		shift_held = TRUE;
-		return CONTROL_END;
-	} else if ((KEY_F0 + 24) < keycode && keycode < (KEY_F0 + 64))
+	if ((KEY_F0 + 24) < keycode && keycode < (KEY_F0 + 64))
 		return FOREIGN_SEQUENCE;
 #endif
 
@@ -1199,6 +1181,15 @@ int parse_kbinput(WINDOW *frame)
 			shift_held = TRUE;
 		case KEY_C3:    /* PageDown (3) on keypad with NumLock off. */
 			return KEY_NPAGE;
+
+#ifndef NANO_TINY
+		case SHIFT_CONTROL_LEFT:  shift_held = TRUE; return CONTROL_LEFT;
+		case SHIFT_CONTROL_RIGHT: shift_held = TRUE; return CONTROL_RIGHT;
+		case SHIFT_CONTROL_UP:    shift_held = TRUE; return CONTROL_UP;
+		case SHIFT_CONTROL_DOWN:  shift_held = TRUE; return CONTROL_DOWN;
+		case SHIFT_CONTROL_HOME:  shift_held = TRUE; return CONTROL_HOME;
+		case SHIFT_CONTROL_END:   shift_held = TRUE; return CONTROL_END;
+#endif
 
 		/* When requested, swap meanings of keycodes for <Bsp> and <Del>. */
 		case DEL_CODE:
