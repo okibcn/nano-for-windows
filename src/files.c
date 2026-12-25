@@ -1955,6 +1955,11 @@ bool write_file(const char *filename, FILE *thefile, writing_type method, bool a
 		titlebar(NULL);
 	}
 
+#ifdef ENABLE_HISTORIES
+	if (ISSET(POSITIONLOG) && method == OVERWRITE) {
+		update_positions_register();
+	}
+#endif
 #ifndef NANO_TINY
 	if (ISSET(MINIBAR) && !ISSET(ZERO) && LINES > 1 && annotate)
 		report_size = TRUE;

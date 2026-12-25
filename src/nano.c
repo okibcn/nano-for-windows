@@ -270,10 +270,6 @@ void close_and_go(void)
 	if (openfile->lockfilename)
 		delete_lockfile(openfile->lockfilename);
 #endif
-#ifdef ENABLE_HISTORIES
-	if (ISSET(POSITIONLOG) && openfile->filename[0])
-		update_positions_register();
-#endif
 #ifdef ENABLE_MULTIBUFFER
 	/* If there is another buffer, close this one; otherwise just terminate. */
 	if (openfile != openfile->next) {
@@ -303,9 +299,13 @@ void do_exit(void)
 
 	/* When unmodified, simply close.  Else, when doing automatic saving
 	 * and the file has a name, simply save.  Otherwise, ask the user. */
-	if (!openfile->modified || ISSET(VIEW_MODE))
+	if (!openfile->modified || ISSET(VIEW_MODE)) {
+#ifdef ENABLE_HISTORIES
+		if (ISSET(POSITIONLOG))
+			update_positions_register();
+#endif
 		choice = NO;
-	else if (ISSET(SAVE_ON_EXIT) && openfile->filename[0])
+	} else if (ISSET(SAVE_ON_EXIT) && openfile->filename[0])
 		choice = YES;
 	else {
 		if (ISSET(SAVE_ON_EXIT))
