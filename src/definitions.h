@@ -289,7 +289,7 @@ typedef enum {
 } message_type;
 
 typedef enum {
-	OVERWRITE, APPEND, PREPEND, SPECIAL
+	OVERWRITE, PARTIALWRITE, APPEND, PREPEND, SPECIAL
 } writing_type;
 
 typedef enum {

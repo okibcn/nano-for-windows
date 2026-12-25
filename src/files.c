@@ -1997,6 +1997,10 @@ bool write_region_to_file(const char *name, FILE *stream, writing_type method)
 	birthline = openfile->filetop;
 	openfile->filetop = topline;
 
+	/* Distinguish writing a region from writing an entire buffer. */
+	if (method == OVERWRITE)
+		method = PARTIALWRITE;
+
 	retval = write_file(name, stream, method, NONOTES);
 
 	/* Restore the proper state of the buffer. */
