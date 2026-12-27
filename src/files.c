@@ -1957,6 +1957,8 @@ bool write_file(const char *filename, FILE *thefile, writing_type method, bool a
 
 #ifdef ENABLE_HISTORIES
 	if (ISSET(POSITIONLOG) && method == OVERWRITE) {
+		if (!openfile->fullname)
+			openfile->fullname = get_full_path(filename);
 		update_positions_register();
 	}
 #endif
