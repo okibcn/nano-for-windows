@@ -1337,7 +1337,7 @@ char *get_full_path(const char *origpath)
 	char *untilded, *target, *slash;
 	struct stat fileinfo;
 
-	if (origpath == NULL)
+	if (*origpath == '\0')
 		return NULL;
 
 	untilded = expand_leading_tilde(origpath);
