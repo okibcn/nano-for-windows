@@ -394,8 +394,16 @@ void restore_anchors(char *string)
 void load_positions_register(void)
 {
 	FILE *registry = fopen(registername, "rb");
+	char *stanza, *lineptr, *columnptr;
+	positionstruct *lastitem = NULL;
+	positionstruct *newitem;
+	struct stat fileinfo;
+	char *phrase = NULL;
+	size_t dummy = 0;
+	ssize_t length;
+	int count = 0;
 
-	/* If reading an existing file failed, don't save the register when we quit. */
+	/* If opening the existing file failed, don't save the register when we quit. */
 	if (registry == NULL && errno != ENOENT) {
 		jot_error(N_("Error reading %s: %s"), registername, strerror(errno));
 		UNSET(POSITIONLOG);
@@ -404,16 +412,7 @@ void load_positions_register(void)
 	if (registry == NULL)
 		return;
 
-	positionstruct *lastitem = NULL;
-	positionstruct *newitem;
-	char *stanza, *lineptr, *columnptr;
-	char *phrase = NULL;
-	struct stat fileinfo;
-	size_t dummy = 0;
-	int count = 0;
-	ssize_t length;
-
-	/* Read and parse each line, and store the extracted data. */
+	/* Read and parse each line, and absorb the extracted data. */
 	while (count++ < 200 && (length = getline(&phrase, &dummy, registry)) > 1) {
 		stanza = strchr(phrase, '/');
 		if (stanza == NULL)
