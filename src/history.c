@@ -416,7 +416,9 @@ void load_positions_register(void)
 	/* Read and parse each line, and store the extracted data. */
 	while (count++ < 200 && (length = getline(&phrase, &dummy, registry)) > 1) {
 		stanza = strchr(phrase, '/');
-		length -= (stanza ? stanza - phrase : 0);
+		if (stanza == NULL)
+			continue;
+		length -= (stanza - phrase);
 
 		/* Decode NULs as embedded newlines. */
 		recode_NUL_to_LF(stanza, length);
