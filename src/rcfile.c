@@ -1132,7 +1132,7 @@ short color_to_short(const char *colorname, bool *vivid, bool *thick)
 				return indices[index];
 		}
 
-	jot_error(N_("Color \"%s\" not understood"), colorname);
+	jot_error(N_("Color '%s' not understood"), colorname);
 	return BAD_COLOR;
 }
 
